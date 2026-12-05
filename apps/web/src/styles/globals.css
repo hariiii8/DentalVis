@@ -84,19 +84,19 @@
 .liquid-glass-primary {
   position: relative;
   background: radial-gradient(
-      120% 120% at 20% 10%,
-      rgba(245, 250, 249, 0.72) 0%,
-      rgba(232, 247, 246, 0.52) 45%,
-      rgba(221, 245, 241, 0.38) 85%,
-      rgba(220, 239, 245, 0.30) 100%
+      125% 125% at 18% 8%,
+      rgba(255, 255, 255, 0.72) 0%,
+      rgba(234, 245, 248, 0.54) 42%,
+      rgba(164, 230, 213, 0.24) 82%,
+      rgba(220, 234, 236, 0.28) 100%
     );
-  backdrop-filter: blur(28px) saturate(190%) contrast(104%);
-  -webkit-backdrop-filter: blur(28px) saturate(190%) contrast(104%);
-  border: 1px solid rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(30px) saturate(210%) contrast(104%);
+  -webkit-backdrop-filter: blur(30px) saturate(210%) contrast(104%);
+  border: 1px solid rgba(255, 255, 255, 0.90);
   box-shadow:
-    0 24px 60px -12px rgba(20, 91, 89, 0.12),
-    0 8px 24px -4px rgba(22, 75, 80, 0.05),
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.95);
+    0 24px 56px -14px rgba(22, 75, 80, 0.14),
+    0 8px 24px -4px rgba(32, 178, 170, 0.08),
+    inset 0 1.5px 0 0 rgba(255, 255, 255, 0.96);
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -104,18 +104,18 @@
 .liquid-glass-secondary {
   position: relative;
   background: linear-gradient(
-      135deg,
-      rgba(245, 250, 249, 0.65) 0%,
-      rgba(232, 247, 246, 0.48) 55%,
-      rgba(220, 239, 245, 0.32) 100%
+      138deg,
+      rgba(255, 255, 255, 0.66) 0%,
+      rgba(234, 245, 248, 0.48) 55%,
+      rgba(164, 230, 213, 0.22) 100%
     );
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
-  border: 1px solid rgba(200, 231, 227, 0.85);
+  backdrop-filter: blur(24px) saturate(195%);
+  -webkit-backdrop-filter: blur(24px) saturate(195%);
+  border: 1px solid rgba(255, 255, 255, 0.84);
   box-shadow:
-    0 16px 40px -10px rgba(20, 91, 89, 0.09),
-    0 4px 14px -2px rgba(22, 75, 80, 0.04),
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.9);
+    0 16px 38px -10px rgba(22, 75, 80, 0.10),
+    0 4px 14px -2px rgba(32, 178, 170, 0.06),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.94);
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
 }
 
@@ -123,19 +123,19 @@
 .liquid-glass-floating {
   position: relative;
   background: radial-gradient(
-      110% 110% at 25% 15%,
-      rgba(245, 250, 249, 0.68) 0%,
-      rgba(232, 247, 246, 0.50) 45%,
-      rgba(191, 233, 226, 0.28) 85%,
-      rgba(220, 239, 245, 0.22) 100%
+      115% 115% at 24% 14%,
+      rgba(255, 255, 255, 0.74) 0%,
+      rgba(234, 245, 248, 0.52) 45%,
+      rgba(164, 230, 213, 0.28) 85%,
+      rgba(220, 234, 236, 0.24) 100%
     );
-  backdrop-filter: blur(32px) saturate(210%) contrast(105%);
-  -webkit-backdrop-filter: blur(32px) saturate(210%) contrast(105%);
+  backdrop-filter: blur(34px) saturate(215%) contrast(105%);
+  -webkit-backdrop-filter: blur(34px) saturate(215%) contrast(105%);
   border: 1.5px solid rgba(255, 255, 255, 0.95);
   box-shadow:
-    0 32px 75px -15px rgba(32, 178, 170, 0.24),
-    0 12px 30px -6px rgba(20, 91, 89, 0.10),
-    inset 0 1.5px 0 0 rgba(255, 255, 255, 0.95);
+    0 32px 72px -16px rgba(32, 178, 170, 0.22),
+    0 12px 28px -6px rgba(22, 75, 80, 0.10),
+    inset 0 1.5px 0 0 rgba(255, 255, 255, 0.98);
 }
 
 /* 4. Interactive Liquid Glass (Responsive to cursor coordinates & touch) */
@@ -143,18 +143,18 @@
   position: relative;
   background: radial-gradient(
       circle at var(--liquid-mouse-x, 35%) var(--liquid-mouse-y, 25%),
-      rgba(255, 255, 255, 0.82) 0%,
-      rgba(245, 250, 249, 0.70) 20%,
-      rgba(232, 247, 246, 0.50) 50%,
-      rgba(220, 239, 245, 0.34) 100%
+      rgba(255, 255, 255, 0.86) 0%,
+      rgba(234, 245, 248, 0.64) 24%,
+      rgba(220, 234, 236, 0.44) 60%,
+      rgba(164, 230, 213, 0.24) 100%
     );
-  backdrop-filter: blur(24px) saturate(190%);
-  -webkit-backdrop-filter: blur(24px) saturate(190%);
-  border: 1px solid rgba(200, 231, 227, 0.88);
+  backdrop-filter: blur(26px) saturate(200%);
+  -webkit-backdrop-filter: blur(26px) saturate(200%);
+  border: 1px solid rgba(255, 255, 255, 0.88);
   box-shadow:
-    0 18px 48px -10px rgba(20, 91, 89, 0.10),
-    0 6px 18px -3px rgba(22, 75, 80, 0.05),
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.95);
+    0 18px 46px -10px rgba(22, 75, 80, 0.11),
+    0 6px 18px -3px rgba(32, 178, 170, 0.07),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.96);
   cursor: pointer;
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
 }
@@ -163,27 +163,27 @@
   transform: translateY(-4px) scale(1.006);
   border-color: rgba(255, 255, 255, 0.98);
   box-shadow:
-    0 32px 72px -12px rgba(32, 178, 170, 0.26),
-    0 12px 28px -4px rgba(20, 91, 89, 0.10),
+    0 28px 64px -12px rgba(32, 178, 170, 0.24),
+    0 12px 26px -4px rgba(22, 75, 80, 0.10),
     inset 0 1.5px 0 0 rgba(255, 255, 255, 1);
 }
 
-/* 5. Liquid Lens (Pills, badges, floating tags) */
+/* 5. Liquid Lens (Pills, badges, floating tags, search surfaces) */
 .liquid-glass-lens {
   position: relative;
   background: linear-gradient(
       135deg,
-      rgba(245, 250, 249, 0.78) 0%,
-      rgba(232, 247, 246, 0.60) 50%,
-      rgba(191, 233, 226, 0.38) 100%
+      rgba(255, 255, 255, 0.78) 0%,
+      rgba(234, 245, 248, 0.58) 52%,
+      rgba(164, 230, 213, 0.32) 100%
     );
-  backdrop-filter: blur(18px) saturate(175%);
-  -webkit-backdrop-filter: blur(18px) saturate(175%);
-  border: 1px solid rgba(200, 231, 227, 0.92);
+  backdrop-filter: blur(20px) saturate(190%);
+  -webkit-backdrop-filter: blur(20px) saturate(190%);
+  border: 1px solid rgba(255, 255, 255, 0.92);
   box-shadow:
-    0 10px 28px -6px rgba(20, 91, 89, 0.12),
+    0 10px 26px -6px rgba(22, 75, 80, 0.11),
     inset 0 1.2px 0.5px rgba(255, 255, 255, 0.98),
-    inset 0 -1px 0.5px rgba(32, 178, 170, 0.22);
+    inset 0 -1px 0.5px rgba(32, 178, 170, 0.18);
 }
 
 /* 6. Optical Refractive Rim (Edge light-catching chromatic border) */

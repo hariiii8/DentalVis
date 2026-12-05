@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Container, Badge, ClinicalDisclaimerBanner, LiquidGlassSurface } from '@dentalvis/ui';
 import { ProcedureDetail } from '@dentalvis/common';
 import { CheckCircle2, Clock, ShieldCheck, HeartPulse, Sparkles, HelpCircle, ArrowLeft } from 'lucide-react';
@@ -1566,39 +1567,34 @@ export default function ProcedureDetailClientView({
                 />
               ) : (
                 <div className="rounded-2xl overflow-hidden border border-teal-100 bg-white shadow-md transition-all">
-                  <div className="relative aspect-video w-full bg-slate-900 overflow-hidden group">
-                    <img
+                  <div className="relative aspect-video w-full bg-[#EAF5F8] overflow-hidden group">
+                    <Image
                       src={coverImageSrc}
                       alt={title}
-                      className="object-cover w-full h-full opacity-80"
+                      fill
+                      priority
+                      className="object-cover"
+                      sizes="(max-width: 1024px) 100vw, 50vw"
                     />
-                    <div className="absolute inset-0 bg-[#134E4A]/85 backdrop-blur-[2px] flex flex-col justify-between p-6">
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#164B50]/90 via-[#164B50]/45 to-transparent flex flex-col justify-between p-6">
                       <div className="flex items-center justify-between">
-                        <Badge variant="mint" className="text-xs">
-                          {isTamil ? 'மருத்துவக் கல்வி வீடியோ' : 'Educational Clinical Video'}
+                        <Badge variant="mint" className="text-xs liquid-glass-lens">
+                          {isTamil ? 'மருத்துவக் கல்வி வரைபடம்' : 'Clinical Visual Reference'}
                         </Badge>
-                        <span className="text-xs font-medium text-white/80 bg-black/40 backdrop-blur-sm px-2.5 py-1 rounded-full">
-                          {isTamil ? 'தயாரிப்பில் உள்ளது' : 'In Preparation'}
+                        <span className="text-xs font-medium text-white/95 bg-[#164B50]/75 backdrop-blur-sm px-2.5 py-1 rounded-full border border-white/25">
+                          {isTamil ? 'வீடியோ தயாரிப்பில்' : 'Video in Preparation'}
                         </span>
                       </div>
 
-                      <div className="flex flex-col items-center justify-center my-auto text-center px-4">
-                        <div className="w-14 h-14 rounded-full bg-white/10 border border-white/20 text-teal-200 flex items-center justify-center mb-3">
-                          <Sparkles className="w-7 h-7 text-teal-300" />
-                        </div>
+                      <div className="flex flex-col items-start justify-end mt-auto text-left">
                         <p className="text-base font-bold text-white drop-shadow">
-                          {isTamil ? 'வீடியோ விளக்கம் தயாரிப்பில் உள்ளது' : 'Clinical Video in Production'}
+                          {isTamil ? 'வீடியோ விளக்கம் தயாரிப்பில் உள்ளது' : 'Clinical Animation in Preparation'}
                         </p>
-                        <p className="text-xs text-teal-100/90 max-w-sm mt-1.5 leading-relaxed">
+                        <p className="text-xs text-teal-50/95 max-w-md mt-1 leading-relaxed">
                           {isTamil
-                            ? 'இச்சிகிச்சைக்கான துல்லியமான மருத்துவக் கல்வி வீடியோ மதிப்பாய்வில் உள்ளது. கீழே உள்ள 3D உடற்கூறியல் மற்றும் சிகிச்சை படிகளை ஆய்வு செய்யவும்.'
-                            : 'An authoritative, accredited clinical animation for this procedure is currently undergoing editorial review. Explore the 3D anatomical model and clinical steps below.'}
+                            ? 'இச்சிகிச்சைக்கான மருத்துவக் கல்வி வீடியோ மதிப்பாய்வில் உள்ளது. கீழே உள்ள 3D உடற்கூறியல் மற்றும் சிகிச்சை படிகளை ஆய்வு செய்யவும்.'
+                            : 'An accredited clinical video for this procedure is undergoing editorial review. Explore the visual illustration, 3D anatomy, and step breakdown below.'}
                         </p>
-                      </div>
-
-                      <div className="flex items-center gap-2 text-white/70 text-xs">
-                        <ShieldCheck className="w-3.5 h-3.5 text-teal-200" />
-                        <span>{isTamil ? 'மருத்துவ வழிகாட்டல் மட்டுமே' : 'Evidence-based clinical guide'}</span>
                       </div>
                     </div>
                   </div>

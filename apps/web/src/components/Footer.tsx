@@ -20,7 +20,7 @@ export function Footer() {
   const isTamil = language === 'ta';
 
   return (
-    <footer className="bg-gradient-to-b from-[#EAF5F8] to-[#D9F0ED]/60 border-t border-[#DCEAEC] pt-12 pb-8 mt-14">
+    <footer className="bg-gradient-to-b from-[#EAF5F8]/80 to-[#D9F0ED]/70 backdrop-blur-xl border-t border-[#DCEAEC] pt-14 pb-10 mt-20">
       <Container>
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 pb-10">
           {/* Brand Column */}

@@ -66,11 +66,24 @@ const KNOWN_PROCEDURE_SVG_SLUGS = new Set([
   'recurrent-aphthous-ulcer-care',
 ]);
 
+const CATEGORY_JPG_MAP: Record<string, string> = {
+  'pain-and-sensitivity': '/images/departments/endodontics.jpg',
+  'broken-or-chipped-teeth': '/images/departments/restorative-dentistry.jpg',
+  'gums-and-bleeding': '/images/departments/periodontics.jpg',
+  'missing-teeth': '/images/departments/prosthodontics.jpg',
+  'tooth-alignment': '/images/departments/orthodontics.jpg',
+  'dental-appearance': '/images/procedures/dental-crowns.jpg',
+};
+
 export function getDepartmentImageSrc(slug: string): string {
   if (DEPARTMENT_JPG_SLUGS.has(slug)) {
     return `/images/departments/${slug}.jpg`;
   }
   return `/images/departments/${slug}.svg`;
+}
+
+export function getCategoryImageSrc(slug: string): string {
+  return CATEGORY_JPG_MAP[slug] || `/images/categories/${slug}.svg`;
 }
 
 export function getProcedureImageSrc(slug: string): string {

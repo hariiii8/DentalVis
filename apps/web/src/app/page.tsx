@@ -104,12 +104,12 @@ export default function WelcomePage() {
             {/* Ambient depth glow */}
             <div className="absolute inset-0 bg-gradient-to-tr from-[#BFE9E2]/50 via-[#20B2AA]/20 to-[#DCEFF5]/70 rounded-3xl blur-2xl transform -rotate-2 scale-95" />
 
-            {/* Elegant Primary Liquid Glass Presentation Panel */}
+            {/* Elegant Floating Liquid Glass Presentation Panel */}
             <LiquidGlassSurface
-              variant="primary"
+              variant="floating"
               specular
               refractiveRim
-              className="p-5 sm:p-6 space-y-3.5 isolate shadow-md w-full max-w-sm lg:max-w-md"
+              className="p-5 sm:p-6 space-y-3.5 isolate w-full max-w-sm lg:max-w-md"
             >
               {/* Card Header inside glass */}
               <div className="flex items-center justify-between pb-2.5 border-b border-[#C8E7E3]/60 relative z-10">
@@ -138,11 +138,15 @@ export default function WelcomePage() {
                 </Badge>
               </div>
 
-              {/* Medical Artwork Viewport */}
-              <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-gradient-to-br from-[#F5FAF9] to-[#DCEFF5]/60 border border-white/80 shadow-inner relative z-10">
+              {/* Real Anatomical 3D Artwork Viewport */}
+              <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-gradient-to-br from-[#EAF5F8] to-[#DCEAEC]/70 border border-white/90 shadow-inner relative z-10">
                 <Image
-                  src="/images/procedures/root-canal-treatment.svg"
-                  alt="Tooth Anatomy Cross Section"
+                  src="/images/procedures/root-canal-treatment.jpg"
+                  alt={
+                    isTamil
+                      ? 'பல் உடற்கூறியல் குறுக்குவெட்டு - எனாமல், டென்டின் மற்றும் நரம்பு'
+                      : 'Anatomical Tooth Cross-Section showing Enamel, Dentin & Pulp Chamber'
+                  }
                   fill
                   priority
                   className="object-cover hover:scale-105 transition-transform duration-700"
