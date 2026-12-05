@@ -78,7 +78,7 @@ export function DepartmentCard({ department, procedureCount, lang = 'en' }: Depa
         <div className="p-6 sm:p-7 pt-0 relative z-10">
           <div className="text-xs font-bold text-[#20B2AA] flex items-center justify-between pt-3 border-t border-[#C8E7E3]/70 group-hover:translate-x-0.5 transition-transform">
             <span>
-              {isTamil ? 'பிரிவு சிகிச்சைகளைக் காண்க' : 'Explore Clinical Department'}
+              {isTamil ? 'சிகிச்சைகளைக் காண்க' : 'View Procedures'}
             </span>
             <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
           </div>

@@ -1,15 +1,26 @@
 'use client';
 
-import React from 'react';
+import React, { useState, useMemo, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Container, Badge } from '@dentalvis/ui';
+import { Container, Badge, LiquidGlassSurface, Button } from '@dentalvis/ui';
 import { DepartmentDto, ExploreCategory, ProcedureDetail } from '@dentalvis/common';
-import { ArrowLeft, Stethoscope, Compass, Info, Sparkles, Video, AlertTriangle } from 'lucide-react';
+import {
+  ArrowLeft,
+  Stethoscope,
+  Compass,
+  Info,
+  Sparkles,
+  Video,
+  AlertTriangle,
+  Search,
+  X,
+} from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 import { ProcedureCard } from '@/components/ProcedureCard';
 import { YouTubeClickToLoadPlayer } from '@/components/YouTubeClickToLoadPlayer';
 import { getDepartmentImageSrc, getCategoryImageSrc } from '@/lib/mediaAssets';
+import { matchesProcedureQuery } from '@/lib/procedureSearch';
 
 interface DepartmentViewProps {
   itemType: 'department';
@@ -30,6 +41,8 @@ type DepartmentOrCategoryClientViewProps = DepartmentViewProps | CategoryViewPro
 export default function DepartmentOrCategoryClientView(props: DepartmentOrCategoryClientViewProps) {
   const { language } = useLanguage();
   const isTamil = language === 'ta';
+  const [searchQuery, setSearchQuery] = useState('');
+  const searchInputRef = useRef<HTMLInputElement>(null);
 
   let title = '';
   let secondaryTitle = '';
@@ -54,10 +67,21 @@ export default function DepartmentOrCategoryClientView(props: DepartmentOrCatego
 
   const isDepartment = props.itemType === 'department';
 
+  // Scoped search strictly within the procedures belonging to this selected category
+  const filteredProcedures = useMemo(() => {
+    if (!searchQuery.trim()) return props.relatedProcedures;
+    return props.relatedProcedures.filter((proc) => matchesProcedureQuery(proc, searchQuery));
+  }, [props.relatedProcedures, searchQuery]);
+
+  const handleClearSearch = () => {
+    setSearchQuery('');
+    searchInputRef.current?.focus();
+  };
+
   return (
     <div className="py-10 space-y-12 relative overflow-hidden">
       {/* Background Ambience in Soft Mint & Powder Blue */}
-      <div className="absolute top-10 right-10 w-96 h-96 bg-[#BFE9E2]/55 rounded-full blur-3xl pointer-events-none -z-10" />
+      <div className="absolute top-10 right-10 w-96 h-96 bg-[#A4E6D5]/45 rounded-full blur-3xl pointer-events-none -z-10" />
       <div className="absolute bottom-10 left-10 w-[30rem] h-[30rem] bg-[#20B2AA]/20 rounded-full blur-3xl pointer-events-none -z-10" />
 
       <Container>
@@ -74,22 +98,22 @@ export default function DepartmentOrCategoryClientView(props: DepartmentOrCatego
             href="/explore"
             className="hover:text-[#20B2AA] transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-[#20B2AA] rounded"
           >
-            {isTamil ? 'சிகிச்சைகள்' : 'Explore'}
+            {isTamil ? 'சிகிச்சைகள்' : 'Procedures'}
           </Link>
           <span aria-hidden="true" className="text-[#C8E7E3] font-bold">/</span>
-          <span aria-current="page" className="text-[#145B59] font-bold line-clamp-1 max-w-[200px] sm:max-w-none">
+          <span aria-current="page" className="text-[#164B50] font-bold line-clamp-1 max-w-[200px] sm:max-w-none">
             {title}
           </span>
         </nav>
 
-        {/* Back Link */}
+        {/* Back to Categories Action */}
         <Link
           href="/explore"
-          className="inline-flex items-center gap-2 text-sm text-[#20B2AA] font-bold hover:underline mb-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#20B2AA] rounded"
+          className="inline-flex items-center gap-2 text-sm text-[#247F83] font-bold hover:text-[#164B50] hover:underline mb-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#20B2AA] rounded"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>
-            {isTamil ? 'அனைத்து மருத்துவத் துறைகளுக்கும் திரும்பு' : 'Back to All Clinical Departments'}
+            {isTamil ? 'அனைத்து பிரிவுகளுக்கும் திரும்பு' : 'Back to Categories'}
           </span>
         </Link>
 
@@ -105,7 +129,7 @@ export default function DepartmentOrCategoryClientView(props: DepartmentOrCatego
                   {isDepartment ? (
                     <>
                       <Stethoscope className="w-3.5 h-3.5 text-[#20B2AA]" />
-                      <span>{isTamil ? 'மருத்துவத் துறை' : 'Clinical Specialty'}</span>
+                      <span>{isTamil ? 'சிகிச்சை பிரிவு' : 'Procedure Category'}</span>
                     </>
                   ) : (
                     <>
@@ -115,13 +139,13 @@ export default function DepartmentOrCategoryClientView(props: DepartmentOrCatego
                   )}
                 </Badge>
                 {code && (
-                  <span className="px-2 py-0.5 rounded-lg liquid-glass-lens text-xs font-black tracking-wider text-[#145B59] uppercase shadow-xs">
+                  <span className="px-2 py-0.5 rounded-lg liquid-glass-lens text-xs font-black tracking-wider text-[#164B50] uppercase shadow-xs">
                     {code}
                   </span>
                 )}
               </div>
 
-              <h1 className="text-3xl sm:text-5xl font-black text-[#145B59] tracking-tight">
+              <h1 className="text-3xl sm:text-5xl font-black text-[#164B50] tracking-tight">
                 {title}
               </h1>
               <p className="text-sm font-semibold text-[#20B2AA]">
@@ -132,7 +156,7 @@ export default function DepartmentOrCategoryClientView(props: DepartmentOrCatego
                 {description}
               </p>
 
-              <div className="liquid-glass-secondary p-3.5 rounded-2xl flex items-center gap-2 text-xs text-[#145B59]">
+              <div className="liquid-glass-secondary p-3.5 rounded-2xl flex items-center gap-2 text-xs text-[#164B50]">
                 <Info className="w-4 h-4 text-[#20B2AA] shrink-0" />
                 <span>
                   {isTamil
@@ -142,9 +166,9 @@ export default function DepartmentOrCategoryClientView(props: DepartmentOrCatego
               </div>
             </div>
 
-            {/* Department / Category Artwork Image */}
+            {/* Category Hero Visual */}
             <div className="lg:col-span-5">
-              <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-white/80 shadow-sm bg-gradient-to-br from-[#F5FAF9] to-[#DCEFF5]/60">
+              <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-white/85 shadow-sm bg-gradient-to-br from-[#F5FAF9] to-[#DCEFF5]/60">
                 <Image
                   src={imageSrc}
                   alt={isTamil ? `${title} விளக்கப்படம்` : `${title} illustration`}
@@ -169,7 +193,7 @@ export default function DepartmentOrCategoryClientView(props: DepartmentOrCatego
                   <Video className="w-3.5 h-3.5 text-[#20B2AA]" />
                   <span>{isTamil ? 'அவசர முதலுதவி வீடியோ' : 'Emergency First Aid Video'}</span>
                 </Badge>
-                <h2 className="text-2xl sm:text-3xl font-black text-[#145B59] tracking-tight">
+                <h2 className="text-2xl sm:text-3xl font-black text-[#164B50] tracking-tight">
                   {isTamil
                     ? 'பல் அதிர்ச்சி முதலுதவி — எலும்பு முறிவுகள் & கழன்ற பற்கள்'
                     : 'Dental Trauma First Aid — Fractures and Knocked-Out Teeth'}
@@ -179,7 +203,7 @@ export default function DepartmentOrCategoryClientView(props: DepartmentOrCatego
                     ? 'விபத்து அல்லது விளையாட்டின் போது பல் உடைந்துவிட்டால் அல்லது வேரோடு கழன்று விழுந்துவிட்டால் அடுத்த 30 நிமிடங்களுக்குள் செய்ய வேண்டிய முக்கிய முதலுதவி வழிமுறைகளைக் காட்டும் கல்வி வீடியோ.'
                     : 'Critical first-aid protocols for acute dental trauma: handling avulsed teeth by the crown, proper liquid storage mediums (cold milk or saliva), and emergency stabilization steps.'}
                 </p>
-                <div className="p-3.5 rounded-2xl liquid-glass-secondary flex items-center gap-2 text-xs text-[#145B59]">
+                <div className="p-3.5 rounded-2xl liquid-glass-secondary flex items-center gap-2 text-xs text-[#164B50]">
                   <AlertTriangle className="w-4 h-4 text-[#20B2AA] shrink-0" />
                   <span>
                     {isTamil
@@ -206,40 +230,120 @@ export default function DepartmentOrCategoryClientView(props: DepartmentOrCatego
           </div>
         )}
 
-        {/* Procedures Section */}
+        {/* Procedures Within Selected Category + Scoped Category Search */}
         <div className="space-y-6">
-          <div className="liquid-glass-secondary rounded-2xl px-6 py-4 flex items-center justify-between isolate relative">
-            <div className="liquid-refractive-rim absolute inset-0 rounded-2xl pointer-events-none" />
-            <div className="relative z-10">
-              <h2 className="text-2xl font-bold text-[#145B59]">
-                {isTamil ? 'இப்பிரிவில் உள்ள சிகிச்சைகள்' : 'Procedures in This Department'}
-              </h2>
-              <p className="text-xs text-[#587477] mt-1">
-                {isTamil
-                  ? 'கீழே உள்ள வழிகாட்டியைத் தேர்ந்தெடுத்து சிகிச்சை பற்றிய விரிவான காட்சி விளக்கங்களைக் காணவும்.'
-                  : 'Select an educational guide below to view clear procedural steps, timelines, and recovery.'}
-              </p>
-            </div>
-            <Badge variant="mint" className="text-xs font-bold liquid-glass-lens relative z-10">
-              {props.relatedProcedures.length}{' '}
-              {isTamil
-                ? props.relatedProcedures.length === 1 ? 'வழிகாட்டி' : 'வழிகாட்டிகள்'
-                : props.relatedProcedures.length === 1 ? 'Guide' : 'Guides'}
-            </Badge>
-          </div>
+          <LiquidGlassSurface
+            variant="secondary"
+            specular={false}
+            refractiveRim
+            className="rounded-2xl p-5 sm:p-6"
+          >
+            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div className="relative z-10">
+                <div className="flex items-center gap-2.5 flex-wrap">
+                  <h2 className="text-2xl font-bold text-[#164B50]">
+                    {isTamil ? 'இப்பிரிவில் உள்ள சிகிச்சைகள்' : 'Procedures in This Category'}
+                  </h2>
+                  <Badge variant="mint" className="text-xs font-bold liquid-glass-lens">
+                    {filteredProcedures.length}{' '}
+                    {searchQuery.trim()
+                      ? isTamil
+                        ? `/ ${props.relatedProcedures.length}`
+                        : `of ${props.relatedProcedures.length}`
+                      : ''}{' '}
+                    {isTamil
+                      ? props.relatedProcedures.length === 1 ? 'வழிகாட்டி' : 'வழிகாட்டிகள்'
+                      : filteredProcedures.length === 1 ? 'Procedure' : 'Procedures'}
+                  </Badge>
+                </div>
+                <p className="text-xs text-[#587477] mt-1">
+                  {isTamil
+                    ? 'இப்பிரிவில் உள்ள சிகிச்சைகளைத் தேடலாம் அல்லது கீழே உள்ள வழிகாட்டியைத் தேர்ந்தெடுக்கலாம்.'
+                    : 'Search procedures within this category or select a guide below to view clinical steps.'}
+                </p>
+              </div>
 
-          {props.relatedProcedures.length > 0 ? (
+              {/* Scoped Search Bar (Searches Only Within Selected Category) */}
+              {props.relatedProcedures.length > 0 && (
+                <div role="search" className="relative w-full lg:w-80 z-10">
+                  <label htmlFor="category-procedure-search" className="sr-only">
+                    {isTamil ? `${title} பிரிவில் தேடுக` : `Search procedures in ${title}`}
+                  </label>
+                  <Search className="w-4 h-4 text-[#247F83] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true" />
+                  <input
+                    ref={searchInputRef}
+                    id="category-procedure-search"
+                    type="text"
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Escape' && searchQuery) {
+                        handleClearSearch();
+                      }
+                    }}
+                    placeholder={
+                      isTamil
+                        ? 'இப்பிரிவில் தேடுக...'
+                        : 'Search in this category...'
+                    }
+                    className="w-full min-h-[42px] pl-10 pr-10 py-2 rounded-xl text-base sm:text-sm liquid-glass-lens bg-white/85 border border-white text-[#164B50] placeholder-[#587477]/70 focus:outline-none focus:ring-2 focus:ring-[#20B2AA] transition-all"
+                  />
+                  {searchQuery && (
+                    <button
+                      type="button"
+                      onClick={handleClearSearch}
+                      aria-label={isTamil ? 'தேடலை அழி' : 'Clear search'}
+                      className="absolute right-2.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-md hover:bg-slate-200/70 flex items-center justify-center text-[#587477] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#20B2AA]"
+                    >
+                      <X className="w-3.5 h-3.5" />
+                    </button>
+                  )}
+                </div>
+              )}
+            </div>
+          </LiquidGlassSurface>
+
+          {filteredProcedures.length > 0 ? (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {props.relatedProcedures.map((proc) => (
+              {filteredProcedures.map((proc) => (
                 <ProcedureCard key={proc.slug} procedure={proc} lang={language} />
               ))}
             </div>
+          ) : props.relatedProcedures.length > 0 ? (
+            <LiquidGlassSurface
+              variant="primary"
+              specular={false}
+              refractiveRim
+              className="p-10 text-center space-y-4"
+            >
+              <div className="w-12 h-12 rounded-full bg-[#20B2AA]/15 text-[#20B2AA] flex items-center justify-center mx-auto">
+                <Search className="w-6 h-6" />
+              </div>
+              <h3 className="text-xl font-bold text-[#164B50]">
+                {isTamil ? 'இப்பிரிவில் பொருத்தமான சிகிச்சைகள் இல்லை' : 'No Matching Procedures in This Category'}
+              </h3>
+              <p className="text-sm text-[#587477] max-w-lg mx-auto">
+                {isTamil
+                  ? `"${searchQuery}" என்ற தேடலுக்கு "${title}" பிரிவில் சிகிச்சைகள் எதுவும் பொருந்தவில்லை.`
+                  : `No procedures in "${title}" matched "${searchQuery}".`}
+              </p>
+              <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                <Button size="sm" variant="mint" onClick={handleClearSearch} className="font-bold text-[#164B50]">
+                  {isTamil ? 'தேடலை அழி' : 'Clear Search'}
+                </Button>
+                <Link href="/explore">
+                  <Button size="sm" variant="outline" className="font-bold">
+                    {isTamil ? 'அனைத்து பிரிவுகளுக்கும் திரும்பு' : 'Back to Categories'}
+                  </Button>
+                </Link>
+              </div>
+            </LiquidGlassSurface>
           ) : (
             <div className="liquid-glass-secondary rounded-3xl p-12 text-center border border-[#C8E7E3]/60">
               <div className="w-12 h-12 rounded-2xl liquid-glass-lens text-[#20B2AA] mx-auto mb-4 flex items-center justify-center">
                 <Sparkles className="w-6 h-6" />
               </div>
-              <h3 className="text-lg font-bold text-[#145B59] mb-1">
+              <h3 className="text-lg font-bold text-[#164B50] mb-1">
                 {isTamil ? 'சிகிச்சைகள் தயாரிப்பில் உள்ளன' : 'Curated Guides in Preparation'}
               </h3>
               <p className="text-[#587477] text-sm max-w-md mx-auto">
