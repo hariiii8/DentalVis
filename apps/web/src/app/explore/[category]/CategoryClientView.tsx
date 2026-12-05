@@ -9,6 +9,7 @@ import { ArrowLeft, Stethoscope, Compass, Info, Sparkles, Video, AlertTriangle }
 import { useLanguage } from '@/context/LanguageContext';
 import { ProcedureCard } from '@/components/ProcedureCard';
 import { YouTubeClickToLoadPlayer } from '@/components/YouTubeClickToLoadPlayer';
+import { getDepartmentImageSrc } from '@/lib/mediaAssets';
 
 interface DepartmentViewProps {
   itemType: 'department';
@@ -41,7 +42,7 @@ export default function DepartmentOrCategoryClientView(props: DepartmentOrCatego
     title = isTamil ? department.nameTa : department.nameEn;
     secondaryTitle = isTamil ? department.nameEn : department.nameTa;
     description = isTamil ? department.descriptionTa : department.descriptionEn;
-    imageSrc = `/images/departments/${department.slug}.svg`;
+    imageSrc = getDepartmentImageSrc(department.slug);
     code = department.code;
   } else {
     const { category } = props;

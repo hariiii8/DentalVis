@@ -9,6 +9,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import { YouTubeClickToLoadPlayer } from '@/components/YouTubeClickToLoadPlayer';
 import { ProcedureCard } from '@/components/ProcedureCard';
 import { ProcedureAnatomy3D } from '@/components/3d';
+import { getProcedureImageSrc } from '@/lib/mediaAssets';
 
 interface ProcedureDetailClientViewProps {
   procedure: ProcedureDetail;
@@ -26,62 +27,7 @@ export default function ProcedureDetailClientView({
   const secondaryTitle = isTamil ? procedure.titleEn : procedure.titleTa;
   const summary = isTamil ? procedure.summaryTa : procedure.summaryEn;
   const overviewHtml = isTamil ? procedure.overviewHtmlTa : procedure.overviewHtmlEn;
-  const KNOWN_PROCEDURE_IMAGES = new Set([
-    'root-canal-treatment',
-    'dental-crowns',
-    'deep-cleaning-scaling',
-    'single-dental-implant',
-    'composite-dental-fillings',
-    'routine-dental-cleaning-polishing',
-    'routine-tooth-extraction',
-    'wisdom-tooth-extraction',
-    'fixed-orthodontic-braces',
-    'professional-teeth-whitening',
-    'dental-sealants',
-    'topical-fluoride-treatment',
-    'custom-night-guard-bruxism',
-    'sports-mouthguard-trauma-prevention',
-    'inlays-and-onlays',
-    'direct-composite-bonding',
-    'pulp-capping',
-    'endodontic-retreatment',
-    'apicoectomy',
-    'internal-tooth-bleaching',
-    // Batch 3 procedures
-    'gingival-flap-surgery',
-    'gum-grafting',
-    'crown-lengthening',
-    'frenectomy',
-    'socket-preservation-bone-graft',
-    'alveolar-ridge-augmentation',
-    'sinus-lift',
-    'dental-abscess-management',
-    'implant-supported-bridge',
-    'full-arch-implant-restoration',
-    // Batch 4 procedures
-    'complete-removable-dentures',
-    'removable-partial-dentures',
-    'full-mouth-rehabilitation',
-    'clear-aligners',
-    'palatal-expander',
-    'orthodontic-retainers',
-    'pediatric-pulpotomy',
-    'pediatric-stainless-steel-crowns',
-    'pediatric-space-maintainers',
-    // Batch 5 procedures
-    'porcelain-veneers',
-    'gingival-recontouring',
-    'knocked-out-tooth-avulsion',
-    'emergency-broken-tooth-repair',
-    'recement-dislodged-crown-bridge',
-    'nitrous-oxide-inhalation-sedation',
-    'oral-sedation',
-    'intravenous-dental-sedation',
-    'recurrent-aphthous-ulcer-care',
-  ]);
-  const coverImageSrc = KNOWN_PROCEDURE_IMAGES.has(procedure.slug)
-    ? `/images/procedures/${procedure.slug}.svg`
-    : '/images/procedures/default-procedure.svg';
+  const coverImageSrc = getProcedureImageSrc(procedure.slug);
 
   // Curated clinical step breakdowns per procedure
   const getSteps = () => {

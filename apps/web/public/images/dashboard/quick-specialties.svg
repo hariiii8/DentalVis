@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="shieldAura" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#A4E6D5" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#EAF5F8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shieldGrad" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#2AC7BD"/>
+      <stop offset="45%" stop-color="#198F89"/>
+      <stop offset="100%" stop-color="#105252"/>
+    </linearGradient>
+    <linearGradient id="shieldGloss" x1="10%" y1="0%" x2="65%" y2="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="whiteTooth" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D9F5F1"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="11" stdDeviation="9" flood-color="#145B59" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <circle cx="100" cy="100" r="80" fill="url(#shieldAura)"/>
+  <ellipse cx="100" cy="172" rx="38" ry="7" fill="#145B59" fill-opacity="0.14"/>
+
+  <g filter="url(#shadow)">
+    <!-- 3D Medical Shield -->
+    <path d="M100 28 C126 36, 148 40, 158 44 C159 102, 142 146, 100 168 C58 146, 41 102, 42 44 C52 40, 74 36, 100 28 Z"
+          fill="url(#shieldGrad)" stroke="#BFF2E9" stroke-width="2.5"/>
+
+    <!-- Inner Bevel Rim -->
+    <path d="M100 35 C122 42, 141 46, 150 49 C151 99, 136 138, 100 158 C64 138, 49 99, 50 49 C59 46, 78 42, 100 35 Z"
+          fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.5"/>
+
+    <!-- Specular Top Gloss -->
+    <path d="M100 30 C124 37, 144 41, 154 45 C154 68, 132 82, 100 84 C68 82, 46 68, 46 45 C56 41, 76 37, 100 30 Z"
+          fill="url(#shieldGloss)"/>
+
+    <!-- Crisp 3D White Molar Emblem -->
+    <path d="M78 82 C73 67, 86 60, 96 65 C99 67, 101 67, 104 65 C114 60, 127 67, 122 82 C119 92, 117 104, 115 117 C113 128, 107 130, 104 119 C102 112, 101 108, 100 108 C99 108, 98 112, 96 119 C93 130, 87 128, 85 117 C83 104, 81 92, 78 82 Z"
+          fill="url(#whiteTooth)"/>
+  </g>
+</svg>

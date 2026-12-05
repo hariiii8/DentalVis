@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="white3d" x1="20%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#EBF9F8"/>
+      <stop offset="100%" stop-color="#B8ECE7"/>
+    </linearGradient>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0E4B4B" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#softGlow)">
+    <path d="M31 44 C25 25, 42 15, 56 22 C59 24, 61 24, 64 22 C78 15, 95 25, 89 44 C85 56, 82 70, 80 87 C78 101, 70 103, 66 90 C63 80, 62 74, 60 74 C58 74, 57 80, 54 90 C50 103, 42 101, 40 87 C38 70, 35 56, 31 44 Z"
+          fill="url(#white3d)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <ellipse cx="44" cy="32" rx="7" ry="3.5" transform="rotate(-22 44 32)" fill="#FFFFFF" fill-opacity="0.8"/>
+    <path d="M47 32 Q60 37 73 32" fill="none" stroke="#8ADBD5" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

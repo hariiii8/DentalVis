@@ -32,9 +32,13 @@ export default function RootLayout({
           >
             Skip to main content
           </a>
-          <Navbar />
-          <main id="main-content" className="flex-1 relative z-10">{children}</main>
-          <Footer />
+          <div className="flex flex-col lg:flex-row min-h-screen w-full">
+            <Navbar />
+            <div className="flex-1 flex flex-col min-w-0">
+              <main id="main-content" className="flex-1 relative z-10">{children}</main>
+              <Footer />
+            </div>
+          </div>
         </LanguageProvider>
       </body>
     </html>

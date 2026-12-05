@@ -4,7 +4,7 @@
 
 'use client';
 
-import React, { useMemo, useState, useCallback } from 'react';
+import React, { useMemo, useState, useCallback, useEffect, useRef } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { Container, Badge, LiquidGlassSurface, Button } from '@dentalvis/ui';
 import { DepartmentDto, ProcedureDetail } from '@dentalvis/common';
@@ -20,6 +20,7 @@ import {
 import { useLanguage } from '@/context/LanguageContext';
 import { DepartmentCard } from '@/components/DepartmentCard';
 import { ProcedureCard } from '@/components/ProcedureCard';
+import { matchesProcedureQuery } from '@/lib/procedureSearch';
 
 export interface ExploreClientViewProps {
   departments: DepartmentDto[];
@@ -47,6 +48,28 @@ export default function ExploreClientView({
   const [searchQuery, setSearchQuery] = useState(initialQuery);
   const [selectedDeptCode, setSelectedDeptCode] = useState<string | 'ALL'>(initialDept);
   const [sortOrder, setSortOrder] = useState<SortOrder>(initialSort);
+  const searchInputRef = useRef<HTMLInputElement>(null);
+
+  // Sync URL search parameters cleanly when navigating from Dashboard or browser history
+  useEffect(() => {
+    const qParam = searchParams?.get('q') || '';
+    const deptParam = searchParams?.get('dept') || 'ALL';
+    const sortParam = (searchParams?.get('sort') as SortOrder) || 'canonical';
+
+    setSearchQuery(qParam);
+    setSelectedDeptCode(deptParam);
+    setSortOrder(sortParam);
+  }, [searchParams]);
+
+  // Auto-scroll to directory when arriving with an explicit query
+  useEffect(() => {
+    if (initialQuery.trim()) {
+      const dirEl = document.getElementById('directory');
+      if (dirEl) {
+        dirEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+  }, [initialQuery]);
 
   // Sync state changes with URL query parameters for back/forward navigation and shareable links
   const updateUrl = useCallback(
@@ -57,7 +80,7 @@ export default function ExploreClientView({
       if (sort !== 'canonical') params.set('sort', sort);
 
       const qs = params.toString();
-      const newPath = qs ? `/explore?${qs}` : '/explore';
+      const newPath = qs ? `/explore?${qs}#directory` : '/explore';
       router.replace(newPath, { scroll: false });
     },
     [router]
@@ -66,6 +89,12 @@ export default function ExploreClientView({
   const handleSearchChange = (val: string) => {
     setSearchQuery(val);
     updateUrl(val, selectedDeptCode, sortOrder);
+  };
+
+  const handleClearSearchOnly = () => {
+    setSearchQuery('');
+    updateUrl('', selectedDeptCode, sortOrder);
+    searchInputRef.current?.focus();
   };
 
   const handleDeptChange = (code: string | 'ALL') => {
@@ -85,14 +114,11 @@ export default function ExploreClientView({
     updateUrl('', 'ALL', 'canonical');
   };
 
-  // Filter and sort procedures deterministically
+  // Filter and sort procedures deterministically using shared bilingual matcher
   const filteredAndSortedProcedures = useMemo(() => {
-    const rawQuery = searchQuery.trim().toLowerCase();
-    const normalizedQuery = rawQuery.replace(/\s+/g, ' ');
-
     // 1. Filter
     const matched = procedures.filter((proc) => {
-      // Specialty Filter
+      // Specialty Filter (independent of search query)
       if (selectedDeptCode !== 'ALL') {
         const matchesPrimary = proc.primaryDepartmentCode === selectedDeptCode;
         const matchesSecondary = proc.secondaryDepartmentCodes?.includes(selectedDeptCode);
@@ -101,32 +127,8 @@ export default function ExploreClientView({
         }
       }
 
-      // Query Filter
-      if (!normalizedQuery) return true;
-
-      const titleEn = (proc.titleEn || '').toLowerCase();
-      const titleTa = (proc.titleTa || '').toLowerCase();
-      const summaryEn = (proc.summaryEn || '').toLowerCase();
-      const summaryTa = (proc.summaryTa || '').toLowerCase();
-      const deptNameEn = (proc.primaryDepartmentName || '').toLowerCase();
-      const primaryCode = (proc.primaryDepartmentCode || '').toLowerCase();
-      const secondaryCodes = (proc.secondaryDepartmentCodes || []).map((c) => c.toLowerCase());
-      const slug = (proc.slug || '').toLowerCase();
-      const code = (proc.code || '').toLowerCase();
-      const exploreCategories = (proc.exploreCategorySlugs || []).map((c) => c.toLowerCase());
-
-      return (
-        titleEn.includes(normalizedQuery) ||
-        titleTa.includes(normalizedQuery) ||
-        summaryEn.includes(normalizedQuery) ||
-        summaryTa.includes(normalizedQuery) ||
-        deptNameEn.includes(normalizedQuery) ||
-        primaryCode.includes(normalizedQuery) ||
-        secondaryCodes.some((sc) => sc.includes(normalizedQuery)) ||
-        slug.includes(normalizedQuery) ||
-        code.includes(normalizedQuery) ||
-        exploreCategories.some((cat) => cat.includes(normalizedQuery))
-      );
+      // Bilingual Query Filter (English, Tamil, keywords/aliases, whitespace-normalized)
+      return matchesProcedureQuery(proc, searchQuery);
     });
 
     // 2. Deterministic Sorting
@@ -184,7 +186,7 @@ export default function ExploreClientView({
         </LiquidGlassSurface>
 
         {/* 15 Clinical Dental Departments Grid */}
-        <div className="space-y-6 mb-20">
+        <div className="space-y-6 mb-20 scroll-mt-6" id="specialties">
           <LiquidGlassSurface
             variant="secondary"
             specular={false}
@@ -219,7 +221,7 @@ export default function ExploreClientView({
         </div>
 
         {/* Complete Available Procedures Directory */}
-        <div className="pt-8 space-y-8" id="directory">
+        <div className="pt-8 space-y-8 scroll-mt-6" id="directory">
           <LiquidGlassSurface
             variant="secondary"
             specular={false}
@@ -246,25 +248,35 @@ export default function ExploreClientView({
               {/* Search Field & Sort Dropdown */}
               <div className="relative z-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full lg:w-auto">
                 {/* Search Bar */}
-                <div className="relative flex-1 sm:w-80">
-                  <Search className="w-4 h-4 text-[#587477] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+                <div role="search" className="relative flex-1 sm:w-80">
+                  <label htmlFor="explore-procedure-search" className="sr-only">
+                    {isTamil ? 'சிகிச்சைகளைத் தேடுக' : 'Search dental procedures'}
+                  </label>
+                  <Search className="w-4 h-4 text-[#587477] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true" />
                   <input
+                    ref={searchInputRef}
+                    id="explore-procedure-search"
                     type="text"
                     value={searchQuery}
                     onChange={(e) => handleSearchChange(e.target.value)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Escape' && searchQuery) {
+                        handleClearSearchOnly();
+                      }
+                    }}
                     placeholder={
                       isTamil
                         ? 'சிகிச்சை, துறை அல்லது முக்கிய சொல் தேடுக...'
                         : 'Search procedures, specialties, or keywords...'
                     }
-                    className="w-full pl-9 pr-9 py-2.5 rounded-xl text-sm bg-white/90 border border-[#20B2AA]/30 text-[#145B59] placeholder-[#587477]/60 focus:outline-none focus:ring-2 focus:ring-[#20B2AA] transition-all"
+                    className="w-full min-h-[42px] pl-10 pr-10 py-2 rounded-xl text-base sm:text-sm bg-white/95 border border-[#20B2AA]/35 text-[#145B59] placeholder-[#587477]/65 focus:outline-none focus:ring-2 focus:ring-[#20B2AA] transition-all"
                   />
                   {searchQuery && (
                     <button
                       type="button"
-                      onClick={() => handleSearchChange('')}
+                      onClick={handleClearSearchOnly}
                       aria-label={isTamil ? 'தேடலை அழி' : 'Clear search'}
-                      className="absolute right-2.5 top-1/2 -translate-y-1/2 w-5 h-5 rounded-md hover:bg-slate-200/60 flex items-center justify-center text-[#587477]"
+                      className="absolute right-2.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-md hover:bg-slate-200/70 flex items-center justify-center text-[#587477] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#20B2AA]"
                     >
                       <X className="w-3.5 h-3.5" />
                     </button>
@@ -323,7 +335,7 @@ export default function ExploreClientView({
 
             {/* Active Filters Summary Strip */}
             <div className="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-[#C8E7E3]/60 relative z-10 text-xs">
-              <div className="flex items-center gap-2 text-[#587477]">
+              <div className="flex items-center gap-2 text-[#587477]" aria-live="polite">
                 <span>
                   {isTamil
                     ? `காட்டப்படும் சிகிச்சைகள்: ${filteredAndSortedProcedures.length} / ${procedures.length}`

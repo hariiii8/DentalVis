@@ -3,7 +3,8 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Badge, LiquidGlassSurface } from '@dentalvis/ui';
 import { ProcedureDetail } from '@dentalvis/common';
-import { ArrowRight, Box, Clock } from 'lucide-react';
+import { ArrowRight, Box, Clock, Play } from 'lucide-react';
+import { getProcedureImageSrc } from '@/lib/mediaAssets';
 
 interface ProcedureCardProps {
   procedure: ProcedureDetail;
@@ -16,7 +17,8 @@ export function ProcedureCard({ procedure, lang = 'en', coverImagePath }: Proced
   const title = isTamil ? procedure.titleTa : procedure.titleEn;
   const secondaryTitle = isTamil ? procedure.titleEn : procedure.titleTa;
   const summary = isTamil ? procedure.summaryTa : procedure.summaryEn;
-  const imageSrc = coverImagePath || `/images/procedures/${procedure.slug}.svg`;
+  const imageSrc = coverImagePath || getProcedureImageSrc(procedure.slug);
+  const hasVideo = Boolean(procedure.videoId);
 
   return (
     <LiquidGlassSurface
@@ -34,15 +36,26 @@ export function ProcedureCard({ procedure, lang = 'en', coverImagePath }: Proced
           className="object-cover group-hover:scale-105 transition-transform duration-500"
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         />
-        <div className="absolute top-3 left-3 flex items-center gap-1.5 z-10">
-          <Badge variant="glass" className="text-[10px] font-bold uppercase tracking-wider liquid-glass-lens text-[#145B59] shadow-xs">
-            {procedure.primaryDepartmentName}
-          </Badge>
-          {procedure.has3DModel && (
-            <Badge variant="default" className="text-[10px] gap-1 bg-[#20B2AA] text-white shadow-xs">
-              <Box className="w-3 h-3" />
-              <span>3D</span>
+        <div className="absolute top-3 left-3 right-3 flex items-center justify-between gap-1.5 z-10">
+          <div className="flex items-center gap-1.5 min-w-0">
+            <Badge variant="glass" className="text-[10px] font-bold uppercase tracking-wider liquid-glass-lens text-[#145B59] shadow-xs truncate max-w-[175px]">
+              {procedure.primaryDepartmentName}
             </Badge>
+            {procedure.has3DModel && (
+              <Badge variant="default" className="text-[10px] gap-1 bg-[#20B2AA] text-white shadow-xs shrink-0">
+                <Box className="w-3 h-3" />
+                <span>3D</span>
+              </Badge>
+            )}
+          </div>
+          {hasVideo && (
+            <span
+              className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#164B50]/85 text-white text-[10px] font-semibold backdrop-blur-sm shadow-xs shrink-0"
+              title={isTamil ? 'கல்வி வீடியோ உள்ளது' : 'Educational video available'}
+            >
+              <Play className="w-2.5 h-2.5 fill-white" />
+              <span>{procedure.videoDurationText || (isTamil ? 'வீடியோ' : 'Video')}</span>
+            </span>
           )}
         </div>
       </div>

@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { DepartmentDto } from '@dentalvis/common';
 import { LiquidGlassSurface, Badge } from '@dentalvis/ui';
 import { ArrowRight, Stethoscope } from 'lucide-react';
+import { getDepartmentImageSrc } from '@/lib/mediaAssets';
 
 interface DepartmentCardProps {
   department: DepartmentDto;
@@ -16,7 +17,7 @@ export function DepartmentCard({ department, procedureCount, lang = 'en' }: Depa
   const title = isTamil ? department.nameTa : department.nameEn;
   const secondaryTitle = isTamil ? department.nameEn : department.nameTa;
   const description = isTamil ? department.descriptionTa : department.descriptionEn;
-  const imageSrc = `/images/departments/${department.slug}.svg`;
+  const imageSrc = getDepartmentImageSrc(department.slug);
 
   return (
     <Link

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="sympAura" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#9BE3DF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#EAF5F8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sympShield" x1="20%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#48D4CB"/>
+      <stop offset="45%" stop-color="#20A9A2"/>
+      <stop offset="100%" stop-color="#146567"/>
+    </linearGradient>
+    <linearGradient id="sympGloss" x1="15%" y1="0%" x2="70%" y2="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="11" stdDeviation="9" flood-color="#145B59" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+
+  <circle cx="100" cy="100" r="80" fill="url(#sympAura)"/>
+  <ellipse cx="100" cy="172" rx="38" ry="7" fill="#145B59" fill-opacity="0.14"/>
+
+  <g filter="url(#shadow)">
+    <!-- 3D Medical Diagnostic Shield -->
+    <path d="M100 28 C126 36, 148 40, 158 44 C159 102, 142 146, 100 168 C58 146, 41 102, 42 44 C52 40, 74 36, 100 28 Z"
+          fill="url(#sympShield)" stroke="#D4F7F3" stroke-width="2.5"/>
+
+    <path d="M100 30 C124 37, 144 41, 154 45 C154 68, 132 82, 100 84 C68 82, 46 68, 46 45 C56 41, 76 37, 100 30 Z"
+          fill="url(#sympGloss)"/>
+
+    <!-- Crisp Elevated White Medical Cross -->
+    <rect x="90" y="66" width="20" height="58" rx="6" fill="#FFFFFF"/>
+    <rect x="71" y="85" width="58" height="20" rx="6" fill="#FFFFFF"/>
+    <rect x="92" y="68" width="16" height="10" rx="4" fill="#E8FFFC" fill-opacity="0.6"/>
+  </g>
+</svg>
