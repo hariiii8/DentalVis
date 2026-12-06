@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 27,
+  "procedureSlug": "sinus-lift",
+  "clinicalCode": "OMFS-SNS-01",
+  "category": "oral-surgery",
+  "department": "Oral & Maxillofacial Surgery",
+  "titleEn": "Sinus Lift (Sinus Augmentation)",
+  "titleTa": "மேல் தாடை சைனஸ் எலும்பு ஏற்ற சிகிச்சை (Sinus Lift)",
+  "jawScope": "Posterior Maxillary Jaw Segment with Maxillary Sinus Cavity",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      2.606,
+      3.11,
+      3.812
+    ],
+    "boundingBoxDimensionsMm": [
+      26.1,
+      31.1,
+      38.1
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-27-sinus-lift.glb",
+    "glbRelativePath": "models/procedure-27-sinus-lift.glb",
+    "webPublicPath": "/models/procedure-27-sinus-lift.glb",
+    "sourceLabGlbPath": "models/oral-surgery/sinus-lift.glb",
+    "previewImage": "previews/sinus-lift-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        5.4,
+        1.4,
+        2.4
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": true,
+    "blendMaterials": [
+      "Mat_Collagen_Membrane"
+    ],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Elevated_Schneiderian_Membrane",
+      "targetType": "MESH",
+      "meshOrGroupName": "Elevated_Schneiderian_Membrane",
+      "layerGroup": "pulp_neurovascular_pathology",
+      "procedure": "sinus-lift",
+      "labelEn": "Elevated Schneiderian Membrane",
+      "labelTa": "உயர்த்தப்பட்ட சைனஸ் சவ்வு",
+      "descriptionEn": "Elevated Schneiderian Membrane within the Sinus Lift (Sinus Augmentation) anatomical scene (Posterior Maxillary Jaw Segment with Maxillary Sinus Cavity).",
+      "descriptionTa": "மேல் தாடை சைனஸ் எலும்பு ஏற்ற சிகிச்சை (Sinus Lift) சிகிச்சை மாதிரியில் உள்ள உயர்த்தப்பட்ட சைனஸ் சவ்வு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.309,
+        0.673,
+        -0.303
+      ],
+      "cameraPosition": [
+        1.71,
+        1.47,
+        2.1
+      ],
+      "cameraTarget": [
+        0.309,
+        0.673,
+        -0.303
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "SubAntral_Bone_Graft_Bed",
+      "targetType": "MESH",
+      "meshOrGroupName": "SubAntral_Bone_Graft_Bed",
+      "layerGroup": "alveolar_bone",
+      "procedure": "sinus-lift",
+      "labelEn": "Sub-Antral Bone Graft",
+      "labelTa": "சைனஸ் அடிப்பகுதி எலும்பு ஒட்டு",
+      "descriptionEn": "Sub-Antral Bone Graft within the Sinus Lift (Sinus Augmentation) anatomical scene (Posterior Maxillary Jaw Segment with Maxillary Sinus Cavity).",
+      "descriptionTa": "மேல் தாடை சைனஸ் எலும்பு ஏற்ற சிகிச்சை (Sinus Lift) சிகிச்சை மாதிரியில் உள்ள சைனஸ் அடிப்பகுதி எலும்பு ஒட்டு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.345,
+        0.143,
+        -0.287
+      ],
+      "cameraPosition": [
+        1.75,
+        0.94,
+        2.11
+      ],
+      "cameraTarget": [
+        0.345,
+        0.143,
+        -0.287
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Alveolar_Bone_Cortical",
+      "targetType": "MESH",
+      "meshOrGroupName": "Alveolar_Bone_Cortical",
+      "layerGroup": "alveolar_bone",
+      "procedure": "sinus-lift",
+      "labelEn": "Lateral Maxillary Sinus Window",
+      "labelTa": "மேல் தாடை எலும்பு சாளரம்",
+      "descriptionEn": "Lateral Maxillary Sinus Window within the Sinus Lift (Sinus Augmentation) anatomical scene (Posterior Maxillary Jaw Segment with Maxillary Sinus Cavity).",
+      "descriptionTa": "மேல் தாடை சைனஸ் எலும்பு ஏற்ற சிகிச்சை (Sinus Lift) சிகிச்சை மாதிரியில் உள்ள மேல் தாடை எலும்பு சாளரம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.044,
+        0.566,
+        -0.111
+      ],
+      "cameraPosition": [
+        1.44,
+        1.37,
+        2.29
+      ],
+      "cameraTarget": [
+        0.044,
+        0.566,
+        -0.111
+      ]
+    }
+  ]
+}

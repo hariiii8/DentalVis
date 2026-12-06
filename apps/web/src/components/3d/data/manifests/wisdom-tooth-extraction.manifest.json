@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 8,
+  "procedureSlug": "wisdom-tooth-extraction",
+  "clinicalCode": "OMFS-WIS-01",
+  "category": "oral-surgery",
+  "department": "Oral & Maxillofacial Surgery",
+  "titleEn": "Surgical Wisdom Tooth Extraction",
+  "titleTa": "ஞானப்பல் அறுவை சிகிச்சை (Wisdom Tooth Surgery)",
+  "jawScope": "Posterior Mandibular Jaw + Ascending Ramus",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      2.85,
+      3.617,
+      5.271
+    ],
+    "boundingBoxDimensionsMm": [
+      28.5,
+      36.2,
+      52.7
+    ],
+    "boundingBoxCenter": [
+      -0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-08-wisdom-tooth-extraction.glb",
+    "glbRelativePath": "models/procedure-08-wisdom-tooth-extraction.glb",
+    "webPublicPath": "/models/procedure-08-wisdom-tooth-extraction.glb",
+    "sourceLabGlbPath": "models/oral-surgery/wisdom-tooth-extraction.glb",
+    "previewImage": "previews/wisdom-tooth-extraction-preview.png",
+    "extraPreviews": [
+      "previews/wisdom-tooth-extraction-detail.png"
+    ]
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        5.8,
+        2.0,
+        1.8
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        3.4,
+        0.4,
+        0.8
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Impacted_Wisdom_38_Crown_Enamel",
+      "targetType": "MESH",
+      "meshOrGroupName": "Impacted_Wisdom_38_Crown_Enamel",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "wisdom-tooth-extraction",
+      "labelEn": "Impacted Wisdom Tooth (#38)",
+      "labelTa": "தாக்கமுற்ற ஞானப்பல் (#38)",
+      "descriptionEn": "Impacted Wisdom Tooth (#38) within the Surgical Wisdom Tooth Extraction anatomical scene (Posterior Mandibular Jaw + Ascending Ramus).",
+      "descriptionTa": "ஞானப்பல் அறுவை சிகிச்சை (Wisdom Tooth Surgery) சிகிச்சை மாதிரியில் உள்ள தாக்கமுற்ற ஞானப்பல் (#38) உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.651,
+        0.254,
+        -1.171
+      ],
+      "cameraPosition": [
+        2.05,
+        1.05,
+        1.23
+      ],
+      "cameraTarget": [
+        0.651,
+        0.254,
+        -1.171
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Tooth_37_Crown_Enamel",
+      "targetType": "MESH",
+      "meshOrGroupName": "Tooth_37_Crown_Enamel",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "wisdom-tooth-extraction",
+      "labelEn": "Adjacent Second Molar (#37)",
+      "labelTa": "அருகிலுள்ள இரண்டாவது கடைவாய்ப்பல்",
+      "descriptionEn": "Adjacent Second Molar (#37) within the Surgical Wisdom Tooth Extraction anatomical scene (Posterior Mandibular Jaw + Ascending Ramus).",
+      "descriptionTa": "ஞானப்பல் அறுவை சிகிச்சை (Wisdom Tooth Surgery) சிகிச்சை மாதிரியில் உள்ள அருகிலுள்ள இரண்டாவது கடைவாய்ப்பல் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.563,
+        0.754,
+        -0.631
+      ],
+      "cameraPosition": [
+        1.96,
+        1.55,
+        1.77
+      ],
+      "cameraTarget": [
+        0.563,
+        0.754,
+        -0.631
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Alveolar_Bone_Cortical",
+      "targetType": "MESH",
+      "meshOrGroupName": "Alveolar_Bone_Cortical",
+      "layerGroup": "alveolar_bone",
+      "procedure": "wisdom-tooth-extraction",
+      "labelEn": "Mandibular Body & Ramus",
+      "labelTa": "கீழ்த்தாடை எலும்பு மற்றும் ரேமஸ்",
+      "descriptionEn": "Mandibular Body & Ramus within the Surgical Wisdom Tooth Extraction anatomical scene (Posterior Mandibular Jaw + Ascending Ramus).",
+      "descriptionTa": "ஞானப்பல் அறுவை சிகிச்சை (Wisdom Tooth Surgery) சிகிச்சை மாதிரியில் உள்ள கீழ்த்தாடை எலும்பு மற்றும் ரேமஸ் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.162,
+        -0.742,
+        -0.078
+      ],
+      "cameraPosition": [
+        1.56,
+        0.06,
+        2.32
+      ],
+      "cameraTarget": [
+        0.162,
+        -0.742,
+        -0.078
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Inferior_Alveolar_Nerve",
+      "targetType": "MESH",
+      "meshOrGroupName": "Inferior_Alveolar_Nerve",
+      "layerGroup": "pulp_neurovascular_pathology",
+      "procedure": "wisdom-tooth-extraction",
+      "labelEn": "Inferior Alveolar Nerve",
+      "labelTa": "கீழ்த்தாடை நரம்பு கால்வாய்",
+      "descriptionEn": "Inferior Alveolar Nerve within the Surgical Wisdom Tooth Extraction anatomical scene (Posterior Mandibular Jaw + Ascending Ramus).",
+      "descriptionTa": "ஞானப்பல் அறுவை சிகிச்சை (Wisdom Tooth Surgery) சிகிச்சை மாதிரியில் உள்ள கீழ்த்தாடை நரம்பு கால்வாய் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.253,
+        -1.31,
+        -0.049
+      ],
+      "cameraPosition": [
+        1.65,
+        -0.51,
+        2.35
+      ],
+      "cameraTarget": [
+        0.253,
+        -1.31,
+        -0.049
+      ]
+    },
+    {
+      "id": "struct-05",
+      "order": 5,
+      "highlightTarget": "Gingival_Operculum_Flap",
+      "targetType": "MESH",
+      "meshOrGroupName": "Gingival_Operculum_Flap",
+      "layerGroup": "periodontium_soft_tissue",
+      "procedure": "wisdom-tooth-extraction",
+      "labelEn": "Overlying Operculum Gum",
+      "labelTa": "மேற்புற ஈறு மடிப்பு",
+      "descriptionEn": "Overlying Operculum Gum within the Surgical Wisdom Tooth Extraction anatomical scene (Posterior Mandibular Jaw + Ascending Ramus).",
+      "descriptionTa": "ஞானப்பல் அறுவை சிகிச்சை (Wisdom Tooth Surgery) சிகிச்சை மாதிரியில் உள்ள மேற்புற ஈறு மடிப்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.719,
+        0.399,
+        -1.608
+      ],
+      "cameraPosition": [
+        2.12,
+        1.2,
+        0.79
+      ],
+      "cameraTarget": [
+        0.719,
+        0.399,
+        -1.608
+      ]
+    }
+  ]
+}

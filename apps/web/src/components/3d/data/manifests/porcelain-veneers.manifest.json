@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 40,
+  "procedureSlug": "porcelain-veneers",
+  "clinicalCode": "COSM-VEN-01",
+  "category": "other",
+  "department": "Cosmetic Dentistry – Smile Enhancement",
+  "titleEn": "Custom Porcelain Veneers",
+  "titleTa": "பீங்கான் வெனியர்கள் (Custom Porcelain Veneers)",
+  "jawScope": "Anterior Maxillary Jaw Segment (#13–#23)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      5.032,
+      2.802,
+      2.247
+    ],
+    "boundingBoxDimensionsMm": [
+      50.3,
+      28.0,
+      22.5
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-40-porcelain-veneers.glb",
+    "glbRelativePath": "models/procedure-40-porcelain-veneers.glb",
+    "webPublicPath": "/models/procedure-40-porcelain-veneers.glb",
+    "sourceLabGlbPath": "models/other/porcelain-veneers.glb",
+    "previewImage": "previews/porcelain-veneers-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        1.4,
+        0.6,
+        6.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Porcelain_Veneers",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Porcelain_Veneers",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "porcelain-veneers",
+      "labelEn": "Ultra-Thin Porcelain Veneer Shells",
+      "labelTa": "மெல்லிய போர்சிலின் வீனியர்கள்",
+      "descriptionEn": "Ultra-Thin Porcelain Veneer Shells within the Custom Porcelain Veneers anatomical scene (Anterior Maxillary Jaw Segment (#13–#23)).",
+      "descriptionTa": "பீங்கான் வெனியர்கள் (Custom Porcelain Veneers) சிகிச்சை மாதிரியில் உள்ள மெல்லிய போர்சிலின் வீனியர்கள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        -0.742,
+        0.831
+      ],
+      "cameraPosition": [
+        1.4,
+        0.06,
+        3.23
+      ],
+      "cameraTarget": [
+        0.002,
+        -0.742,
+        0.831
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Prepared_Anterior_Enamel",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Prepared_Anterior_Enamel",
+      "layerGroup": "appliances_instruments",
+      "procedure": "porcelain-veneers",
+      "labelEn": "Conservative 0.5mm Enamel Prep",
+      "labelTa": "தயார் செய்யப்பட்ட பற்கள்",
+      "descriptionEn": "Conservative 0.5mm Enamel Prep within the Custom Porcelain Veneers anatomical scene (Anterior Maxillary Jaw Segment (#13–#23)).",
+      "descriptionTa": "பீங்கான் வெனியர்கள் (Custom Porcelain Veneers) சிகிச்சை மாதிரியில் உள்ள தயார் செய்யப்பட்ட பற்கள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.001,
+        -0.765,
+        0.21
+      ],
+      "cameraPosition": [
+        1.4,
+        0.04,
+        2.61
+      ],
+      "cameraTarget": [
+        0.001,
+        -0.765,
+        0.21
+      ]
+    }
+  ]
+}

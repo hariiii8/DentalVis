@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 38,
+  "procedureSlug": "pediatric-stainless-steel-crowns",
+  "clinicalCode": "PEDO-SSC-01",
+  "category": "other",
+  "department": "Pediatric Dentistry – Milk Teeth & Children",
+  "titleEn": "Pediatric Stainless Steel Crowns",
+  "titleTa": "குழந்தைகளுக்கான எஃகு மகுடம் (Stainless Steel Crowns)",
+  "jawScope": "Pediatric Primary Mandibular Quadrant",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      2.911,
+      3.477,
+      3.494
+    ],
+    "boundingBoxDimensionsMm": [
+      29.1,
+      34.8,
+      34.9
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-38-pediatric-stainless-steel-crowns.glb",
+    "glbRelativePath": "models/procedure-38-pediatric-stainless-steel-crowns.glb",
+    "webPublicPath": "/models/procedure-38-pediatric-stainless-steel-crowns.glb",
+    "sourceLabGlbPath": "models/other/pediatric-stainless-steel-crowns.glb",
+    "previewImage": "previews/pediatric-stainless-steel-crowns-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        4.6,
+        2.2,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Preformed_Stainless_Steel_Crown",
+      "targetType": "MESH",
+      "meshOrGroupName": "Preformed_Stainless_Steel_Crown",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "pediatric-stainless-steel-crowns",
+      "labelEn": "Stainless Steel Crown (SSC)",
+      "labelTa": "ஸ்டெயின்லெஸ் ஸ்டீல் பல் கிரீடம்",
+      "descriptionEn": "Stainless Steel Crown (SSC) within the Pediatric Stainless Steel Crowns anatomical scene (Pediatric Primary Mandibular Quadrant).",
+      "descriptionTa": "குழந்தைகளுக்கான எஃகு மகுடம் (Stainless Steel Crowns) சிகிச்சை மாதிரியில் உள்ள ஸ்டெயின்லெஸ் ஸ்டீல் பல் கிரீடம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.22,
+        1.252,
+        -0.206
+      ],
+      "cameraPosition": [
+        1.62,
+        2.05,
+        2.19
+      ],
+      "cameraTarget": [
+        0.22,
+        1.252,
+        -0.206
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Prepared_Primary_Molar_Stump",
+      "targetType": "MESH",
+      "meshOrGroupName": "Prepared_Primary_Molar_Stump",
+      "layerGroup": "dental_anatomy",
+      "procedure": "pediatric-stainless-steel-crowns",
+      "labelEn": "Prepared Primary Molar",
+      "labelTa": "தயார் செய்யப்பட்ட பால் பல்",
+      "descriptionEn": "Prepared Primary Molar within the Pediatric Stainless Steel Crowns anatomical scene (Pediatric Primary Mandibular Quadrant).",
+      "descriptionTa": "குழந்தைகளுக்கான எஃகு மகுடம் (Stainless Steel Crowns) சிகிச்சை மாதிரியில் உள்ள தயார் செய்யப்பட்ட பால் பல் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.218,
+        0.491,
+        -0.207
+      ],
+      "cameraPosition": [
+        1.62,
+        1.29,
+        2.19
+      ],
+      "cameraTarget": [
+        0.218,
+        0.491,
+        -0.207
+      ]
+    }
+  ]
+}

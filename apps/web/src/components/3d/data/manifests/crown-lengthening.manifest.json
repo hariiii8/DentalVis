@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 23,
+  "procedureSlug": "crown-lengthening",
+  "clinicalCode": "PERIO-CRW-01",
+  "category": "periodontics",
+  "department": "Periodontics – Gum Treatments",
+  "titleEn": "Crown Lengthening",
+  "titleTa": "பல் நீட்டிப்பு சிகிச்சை (Crown Lengthening)",
+  "jawScope": "Anterior-Premolar Maxillary Jaw Segment",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      3.582,
+      3.043,
+      3.313
+    ],
+    "boundingBoxDimensionsMm": [
+      35.8,
+      30.4,
+      33.1
+    ],
+    "boundingBoxCenter": [
+      -0.0,
+      0.0,
+      -0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-23-crown-lengthening.glb",
+    "glbRelativePath": "models/procedure-23-crown-lengthening.glb",
+    "webPublicPath": "/models/procedure-23-crown-lengthening.glb",
+    "sourceLabGlbPath": "models/periodontics/crown-lengthening.glb",
+    "previewImage": "previews/crown-lengthening-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        3.8,
+        1.2,
+        6.6
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Lengthened_Tooth_23_Core",
+      "targetType": "MESH",
+      "meshOrGroupName": "Lengthened_Tooth_23_Core",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "crown-lengthening",
+      "labelEn": "Exposed Clinical Crown Core",
+      "labelTa": "நீட்டிக்கப்பட்ட பல் அடித்தளம்",
+      "descriptionEn": "Exposed Clinical Crown Core within the Crown Lengthening anatomical scene (Anterior-Premolar Maxillary Jaw Segment).",
+      "descriptionTa": "பல் நீட்டிப்பு சிகிச்சை (Crown Lengthening) சிகிச்சை மாதிரியில் உள்ள நீட்டிக்கப்பட்ட பல் அடித்தளம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.075,
+        -0.872,
+        0.25
+      ],
+      "cameraPosition": [
+        1.48,
+        -0.07,
+        2.65
+      ],
+      "cameraTarget": [
+        0.075,
+        -0.872,
+        0.25
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Alveolar_Bone_Cortical",
+      "targetType": "MESH",
+      "meshOrGroupName": "Alveolar_Bone_Cortical",
+      "layerGroup": "alveolar_bone",
+      "procedure": "crown-lengthening",
+      "labelEn": "Resected Ostectomy Bone Crest",
+      "labelTa": "சீரமைக்கப்பட்ட எலும்பு விளிம்பு",
+      "descriptionEn": "Resected Ostectomy Bone Crest within the Crown Lengthening anatomical scene (Anterior-Premolar Maxillary Jaw Segment).",
+      "descriptionTa": "பல் நீட்டிப்பு சிகிச்சை (Crown Lengthening) சிகிச்சை மாதிரியில் உள்ள சீரமைக்கப்பட்ட எலும்பு விளிம்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.069,
+        0.58,
+        0.106
+      ],
+      "cameraPosition": [
+        1.33,
+        1.38,
+        2.51
+      ],
+      "cameraTarget": [
+        -0.069,
+        0.58,
+        0.106
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Gingiva_Mesial_Segment",
+      "targetType": "MESH",
+      "meshOrGroupName": "Gingiva_Mesial_Segment",
+      "layerGroup": "periodontium_soft_tissue",
+      "procedure": "crown-lengthening",
+      "labelEn": "Recontoured Gingival Collar",
+      "labelTa": "சீரமைக்கப்பட்ட ஈறு",
+      "descriptionEn": "Recontoured Gingival Collar within the Crown Lengthening anatomical scene (Anterior-Premolar Maxillary Jaw Segment).",
+      "descriptionTa": "பல் நீட்டிப்பு சிகிச்சை (Crown Lengthening) சிகிச்சை மாதிரியில் உள்ள சீரமைக்கப்பட்ட ஈறு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -1.0,
+        -0.248,
+        0.865
+      ],
+      "cameraPosition": [
+        0.4,
+        0.55,
+        3.27
+      ],
+      "cameraTarget": [
+        -1.0,
+        -0.248,
+        0.865
+      ]
+    }
+  ]
+}

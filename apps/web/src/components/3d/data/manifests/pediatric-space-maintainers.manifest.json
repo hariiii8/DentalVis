@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 39,
+  "procedureSlug": "pediatric-space-maintainers",
+  "clinicalCode": "PEDO-SPM-01",
+  "category": "other",
+  "department": "Pediatric Dentistry – Milk Teeth & Children",
+  "titleEn": "Pediatric Space Maintainers",
+  "titleTa": "இடைவெளி பாதுகாக்கும் சாதனம் (Pediatric Space Maintainers)",
+  "jawScope": "Pediatric Mixed Dentition Mandibular Quadrant",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      2.911,
+      3.179,
+      3.494
+    ],
+    "boundingBoxDimensionsMm": [
+      29.1,
+      31.8,
+      34.9
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-39-pediatric-space-maintainers.glb",
+    "glbRelativePath": "models/procedure-39-pediatric-space-maintainers.glb",
+    "webPublicPath": "/models/procedure-39-pediatric-space-maintainers.glb",
+    "sourceLabGlbPath": "models/other/pediatric-space-maintainers.glb",
+    "previewImage": "previews/pediatric-space-maintainers-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        4.2,
+        2.8,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Stainless_Steel_Molar_Band",
+      "targetType": "MESH",
+      "meshOrGroupName": "Stainless_Steel_Molar_Band",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "pediatric-space-maintainers",
+      "labelEn": "Cemented Molar Band",
+      "labelTa": "பல் பட்டை",
+      "descriptionEn": "Cemented Molar Band within the Pediatric Space Maintainers anatomical scene (Pediatric Mixed Dentition Mandibular Quadrant).",
+      "descriptionTa": "இடைவெளி பாதுகாக்கும் சாதனம் (Pediatric Space Maintainers) சிகிச்சை மாதிரியில் உள்ள பல் பட்டை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.218,
+        0.711,
+        -0.207
+      ],
+      "cameraPosition": [
+        1.62,
+        1.51,
+        2.19
+      ],
+      "cameraTarget": [
+        0.218,
+        0.711,
+        -0.207
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Band_And_Loop_Wire",
+      "targetType": "MESH",
+      "meshOrGroupName": "Band_And_Loop_Wire",
+      "layerGroup": "appliances_instruments",
+      "procedure": "pediatric-space-maintainers",
+      "labelEn": "Space Maintainer Wire Loop",
+      "labelTa": "இடைவெளி காக்கும் கம்பி வளையம்",
+      "descriptionEn": "Space Maintainer Wire Loop within the Pediatric Space Maintainers anatomical scene (Pediatric Mixed Dentition Mandibular Quadrant).",
+      "descriptionTa": "இடைவெளி பாதுகாக்கும் சாதனம் (Pediatric Space Maintainers) சிகிச்சை மாதிரியில் உள்ள இடைவெளி காக்கும் கம்பி வளையம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.07,
+        0.695,
+        0.232
+      ],
+      "cameraPosition": [
+        1.33,
+        1.49,
+        2.63
+      ],
+      "cameraTarget": [
+        -0.07,
+        0.695,
+        0.232
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Unerupted_Permanent_Premolar_Bud",
+      "targetType": "MESH",
+      "meshOrGroupName": "Unerupted_Permanent_Premolar_Bud",
+      "layerGroup": "dental_anatomy",
+      "procedure": "pediatric-space-maintainers",
+      "labelEn": "Unerupted Permanent Tooth Bud",
+      "labelTa": "வளரும் நிரந்தர பல்",
+      "descriptionEn": "Unerupted Permanent Tooth Bud within the Pediatric Space Maintainers anatomical scene (Pediatric Mixed Dentition Mandibular Quadrant).",
+      "descriptionTa": "இடைவெளி பாதுகாக்கும் சாதனம் (Pediatric Space Maintainers) சிகிச்சை மாதிரியில் உள்ள வளரும் நிரந்தர பல் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.202,
+        -0.219,
+        0.382
+      ],
+      "cameraPosition": [
+        1.2,
+        0.58,
+        2.78
+      ],
+      "cameraTarget": [
+        -0.202,
+        -0.219,
+        0.382
+      ]
+    }
+  ]
+}

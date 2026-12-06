@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 43,
+  "procedureSlug": "emergency-broken-tooth-repair",
+  "clinicalCode": "EMRG-BRK-01",
+  "category": "other",
+  "department": "Dental Trauma & Emergency Treatments",
+  "titleEn": "Emergency Broken Tooth Repair",
+  "titleTa": "உடைந்த பல் அவசர சிகிச்சை (Emergency Broken Tooth Repair)",
+  "jawScope": "Anterior Maxillary Jaw Segment (#12–#22)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      5.105,
+      3.048,
+      2.182
+    ],
+    "boundingBoxDimensionsMm": [
+      51.1,
+      30.5,
+      21.8
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      -0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-43-emergency-broken-tooth-repair.glb",
+    "glbRelativePath": "models/procedure-43-emergency-broken-tooth-repair.glb",
+    "webPublicPath": "/models/procedure-43-emergency-broken-tooth-repair.glb",
+    "sourceLabGlbPath": "models/other/emergency-broken-tooth-repair.glb",
+    "previewImage": "previews/emergency-broken-tooth-repair-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        1.0,
+        0.3,
+        7.0
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Fractured_21_Crown_Enamel",
+      "targetType": "MESH",
+      "meshOrGroupName": "Fractured_21_Crown_Enamel",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "emergency-broken-tooth-repair",
+      "labelEn": "Fractured Incisor (#21)",
+      "labelTa": "உடைந்த முன் பல்",
+      "descriptionEn": "Fractured Incisor (#21) within the Emergency Broken Tooth Repair anatomical scene (Anterior Maxillary Jaw Segment (#12–#22)).",
+      "descriptionTa": "உடைந்த பல் அவசர சிகிச்சை (Emergency Broken Tooth Repair) சிகிச்சை மாதிரியில் உள்ள உடைந்த முன் பல் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.44,
+        -0.596,
+        0.417
+      ],
+      "cameraPosition": [
+        1.84,
+        0.2,
+        2.82
+      ],
+      "cameraTarget": [
+        0.44,
+        -0.596,
+        0.417
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Exposed_Pulp_Horn_Pinpoint",
+      "targetType": "MESH",
+      "meshOrGroupName": "Exposed_Pulp_Horn_Pinpoint",
+      "layerGroup": "pulp_neurovascular_pathology",
+      "procedure": "emergency-broken-tooth-repair",
+      "labelEn": "Exposed Pulp Pinpoint",
+      "labelTa": "வெளிப்பட்ட பல் கூழ்",
+      "descriptionEn": "Exposed Pulp Pinpoint within the Emergency Broken Tooth Repair anatomical scene (Anterior Maxillary Jaw Segment (#12–#22)).",
+      "descriptionTa": "உடைந்த பல் அவசர சிகிச்சை (Emergency Broken Tooth Repair) சிகிச்சை மாதிரியில் உள்ள வெளிப்பட்ட பல் கூழ் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.445,
+        -0.834,
+        0.443
+      ],
+      "cameraPosition": [
+        1.85,
+        -0.03,
+        2.84
+      ],
+      "cameraTarget": [
+        0.445,
+        -0.834,
+        0.443
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Composite_Incisal_Repair",
+      "targetType": "MESH",
+      "meshOrGroupName": "Composite_Incisal_Repair",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "emergency-broken-tooth-repair",
+      "labelEn": "Emergency Composite Reconstruction",
+      "labelTa": "அவசர காம்போசிட் சீரமைப்பு",
+      "descriptionEn": "Emergency Composite Reconstruction within the Emergency Broken Tooth Repair anatomical scene (Anterior Maxillary Jaw Segment (#12–#22)).",
+      "descriptionTa": "உடைந்த பல் அவசர சிகிச்சை (Emergency Broken Tooth Repair) சிகிச்சை மாதிரியில் உள்ள அவசர காம்போசிட் சீரமைப்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.437,
+        -1.344,
+        0.404
+      ],
+      "cameraPosition": [
+        1.84,
+        -0.54,
+        2.8
+      ],
+      "cameraTarget": [
+        0.437,
+        -1.344,
+        0.404
+      ]
+    }
+  ]
+}

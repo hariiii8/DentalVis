@@ -1,5 +1,5 @@
 // apps/web/src/components/3d/procedure3DRegistry.ts
-// Centralized registry and on-demand lazy manifest loader for DentalVis interactive 3D models.
+// Centralized registry and on-demand lazy manifest loader for all 48 DentalVis interactive 3D models.
 
 import mappingJson from './data/PROCEDURE_MODEL_MAPPING.json';
 import { adaptManifestToProcedure3DConfig } from './manifestAdapter';
@@ -26,20 +26,65 @@ export interface ProcedureModelMappingEntry {
 const PROCEDURE_MAPPING: Record<string, ProcedureModelMappingEntry> =
   (mappingJson as { procedures: Record<string, ProcedureModelMappingEntry> }).procedures || {};
 
-/**
- * Dynamic manifest importers keep each manifest JSON out of the main bundle
- * and ensure only the requested procedure's manifest & GLB are loaded on demand.
- */
 const lazyManifest = (loader: () => Promise<unknown>) =>
   loader as () => Promise<{ default: DentalVisProcedureManifest } | DentalVisProcedureManifest>;
 
+/**
+ * Dynamic manifest importers keep each of the 48 manifests out of the main bundle
+ * and ensure only the requested procedure's manifest & GLB are loaded on demand.
+ */
 const MANIFEST_IMPORTERS: Record<
   string,
   () => Promise<{ default: DentalVisProcedureManifest } | DentalVisProcedureManifest>
 > = {
   'root-canal-treatment': lazyManifest(() => import('./data/manifests/root-canal-treatment.manifest.json')),
+  'dental-crowns': lazyManifest(() => import('./data/manifests/dental-crowns.manifest.json')),
+  'deep-cleaning-scaling': lazyManifest(() => import('./data/manifests/deep-cleaning-scaling.manifest.json')),
   'single-dental-implant': lazyManifest(() => import('./data/manifests/single-dental-implant.manifest.json')),
+  'composite-dental-fillings': lazyManifest(() => import('./data/manifests/composite-dental-fillings.manifest.json')),
+  'routine-dental-cleaning-polishing': lazyManifest(() => import('./data/manifests/routine-dental-cleaning-polishing.manifest.json')),
+  'routine-tooth-extraction': lazyManifest(() => import('./data/manifests/routine-tooth-extraction.manifest.json')),
+  'wisdom-tooth-extraction': lazyManifest(() => import('./data/manifests/wisdom-tooth-extraction.manifest.json')),
   'fixed-orthodontic-braces': lazyManifest(() => import('./data/manifests/fixed-orthodontic-braces.manifest.json')),
+  'professional-teeth-whitening': lazyManifest(() => import('./data/manifests/professional-teeth-whitening.manifest.json')),
+  'dental-sealants': lazyManifest(() => import('./data/manifests/dental-sealants.manifest.json')),
+  'topical-fluoride-treatment': lazyManifest(() => import('./data/manifests/topical-fluoride-treatment.manifest.json')),
+  'custom-night-guard-bruxism': lazyManifest(() => import('./data/manifests/custom-night-guard-bruxism.manifest.json')),
+  'sports-mouthguard-trauma-prevention': lazyManifest(() => import('./data/manifests/sports-mouthguard-trauma-prevention.manifest.json')),
+  'inlays-and-onlays': lazyManifest(() => import('./data/manifests/inlays-and-onlays.manifest.json')),
+  'direct-composite-bonding': lazyManifest(() => import('./data/manifests/direct-composite-bonding.manifest.json')),
+  'pulp-capping': lazyManifest(() => import('./data/manifests/pulp-capping.manifest.json')),
+  'endodontic-retreatment': lazyManifest(() => import('./data/manifests/endodontic-retreatment.manifest.json')),
+  'apicoectomy': lazyManifest(() => import('./data/manifests/apicoectomy.manifest.json')),
+  'internal-tooth-bleaching': lazyManifest(() => import('./data/manifests/internal-tooth-bleaching.manifest.json')),
+  'gingival-flap-surgery': lazyManifest(() => import('./data/manifests/gingival-flap-surgery.manifest.json')),
+  'gum-grafting': lazyManifest(() => import('./data/manifests/gum-grafting.manifest.json')),
+  'crown-lengthening': lazyManifest(() => import('./data/manifests/crown-lengthening.manifest.json')),
+  'frenectomy': lazyManifest(() => import('./data/manifests/frenectomy.manifest.json')),
+  'socket-preservation-bone-graft': lazyManifest(() => import('./data/manifests/socket-preservation-bone-graft.manifest.json')),
+  'alveolar-ridge-augmentation': lazyManifest(() => import('./data/manifests/alveolar-ridge-augmentation.manifest.json')),
+  'sinus-lift': lazyManifest(() => import('./data/manifests/sinus-lift.manifest.json')),
+  'dental-abscess-management': lazyManifest(() => import('./data/manifests/dental-abscess-management.manifest.json')),
+  'implant-supported-bridge': lazyManifest(() => import('./data/manifests/implant-supported-bridge.manifest.json')),
+  'full-arch-implant-restoration': lazyManifest(() => import('./data/manifests/full-arch-implant-restoration.manifest.json')),
+  'complete-removable-dentures': lazyManifest(() => import('./data/manifests/complete-removable-dentures.manifest.json')),
+  'removable-partial-dentures': lazyManifest(() => import('./data/manifests/removable-partial-dentures.manifest.json')),
+  'full-mouth-rehabilitation': lazyManifest(() => import('./data/manifests/full-mouth-rehabilitation.manifest.json')),
+  'clear-aligners': lazyManifest(() => import('./data/manifests/clear-aligners.manifest.json')),
+  'palatal-expander': lazyManifest(() => import('./data/manifests/palatal-expander.manifest.json')),
+  'orthodontic-retainers': lazyManifest(() => import('./data/manifests/orthodontic-retainers.manifest.json')),
+  'pediatric-pulpotomy': lazyManifest(() => import('./data/manifests/pediatric-pulpotomy.manifest.json')),
+  'pediatric-stainless-steel-crowns': lazyManifest(() => import('./data/manifests/pediatric-stainless-steel-crowns.manifest.json')),
+  'pediatric-space-maintainers': lazyManifest(() => import('./data/manifests/pediatric-space-maintainers.manifest.json')),
+  'porcelain-veneers': lazyManifest(() => import('./data/manifests/porcelain-veneers.manifest.json')),
+  'gingival-recontouring': lazyManifest(() => import('./data/manifests/gingival-recontouring.manifest.json')),
+  'knocked-out-tooth-avulsion': lazyManifest(() => import('./data/manifests/knocked-out-tooth-avulsion.manifest.json')),
+  'emergency-broken-tooth-repair': lazyManifest(() => import('./data/manifests/emergency-broken-tooth-repair.manifest.json')),
+  'recement-dislodged-crown-bridge': lazyManifest(() => import('./data/manifests/recement-dislodged-crown-bridge.manifest.json')),
+  'nitrous-oxide-inhalation-sedation': lazyManifest(() => import('./data/manifests/nitrous-oxide-inhalation-sedation.manifest.json')),
+  'oral-sedation': lazyManifest(() => import('./data/manifests/oral-sedation.manifest.json')),
+  'intravenous-dental-sedation': lazyManifest(() => import('./data/manifests/intravenous-dental-sedation.manifest.json')),
+  'recurrent-aphthous-ulcer-care': lazyManifest(() => import('./data/manifests/recurrent-aphthous-ulcer-care.manifest.json')),
 };
 
 const resolvedConfigCache = new Map<string, Procedure3DConfig>();
@@ -121,9 +166,6 @@ export async function loadProcedure3DConfig(slug: string): Promise<Procedure3DCo
 export function getProcedure3DConfig(slug: string): Procedure3DConfig | null {
   if (resolvedConfigCache.has(slug)) {
     return resolvedConfigCache.get(slug) || null;
-  }
-  if (PROCEDURE_MAPPING[slug] || MANIFEST_IMPORTERS[slug]) {
-    return buildFallback3DConfig(slug);
   }
   return buildFallback3DConfig(slug);
 }

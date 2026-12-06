@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 3,
+  "procedureSlug": "deep-cleaning-scaling",
+  "clinicalCode": "PERIO-SCL-01",
+  "category": "periodontics",
+  "department": "Periodontics – Gum Treatments & Surgeries",
+  "titleEn": "Deep Cleaning & Scaling",
+  "titleTa": "ஆழமான பல் மற்றும் ஈறு தூய்மைப்படுத்தல்",
+  "jawScope": "Posterior Partial Mandibular Jaw (4-tooth periodontal quadrant)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      3.528,
+      3.531,
+      4.406
+    ],
+    "boundingBoxDimensionsMm": [
+      35.3,
+      35.3,
+      44.1
+    ],
+    "boundingBoxCenter": [
+      -0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-03-deep-cleaning-scaling.glb",
+    "glbRelativePath": "models/procedure-03-deep-cleaning-scaling.glb",
+    "webPublicPath": "/models/procedure-03-deep-cleaning-scaling.glb",
+    "sourceLabGlbPath": "models/periodontics/deep-cleaning-scaling.glb",
+    "previewImage": "previews/deep-cleaning-scaling-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        5.4,
+        1.9,
+        2.4
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Calculus_Deposits",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Calculus_Deposits",
+      "layerGroup": "periodontium_soft_tissue",
+      "procedure": "deep-cleaning-scaling",
+      "labelEn": "Subgingival Calculus Tartar",
+      "labelTa": "ஈறுக்கு அடியில் உள்ள கறை/படலம்",
+      "descriptionEn": "Subgingival Calculus Tartar within the Deep Cleaning & Scaling anatomical scene (Posterior Partial Mandibular Jaw (4-tooth periodontal quadrant)).",
+      "descriptionTa": "ஆழமான பல் மற்றும் ஈறு தூய்மைப்படுத்தல் சிகிச்சை மாதிரியில் உள்ள ஈறுக்கு அடியில் உள்ள கறை/படலம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.233,
+        0.122,
+        0.372
+      ],
+      "cameraPosition": [
+        1.63,
+        0.92,
+        2.77
+      ],
+      "cameraTarget": [
+        0.233,
+        0.122,
+        0.372
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Ultrasonic_Scaler_Tip",
+      "targetType": "MESH",
+      "meshOrGroupName": "Ultrasonic_Scaler_Tip",
+      "layerGroup": "appliances_instruments",
+      "procedure": "deep-cleaning-scaling",
+      "labelEn": "Ultrasonic Scaler Tip",
+      "labelTa": "அல்ட்ராசோனிக் சுத்தம் செய்யும் கருவி",
+      "descriptionEn": "Ultrasonic Scaler Tip within the Deep Cleaning & Scaling anatomical scene (Posterior Partial Mandibular Jaw (4-tooth periodontal quadrant)).",
+      "descriptionTa": "ஆழமான பல் மற்றும் ஈறு தூய்மைப்படுத்தல் சிகிச்சை மாதிரியில் உள்ள அல்ட்ராசோனிக் சுத்தம் செய்யும் கருவி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        1.204,
+        0.925,
+        -0.238
+      ],
+      "cameraPosition": [
+        2.6,
+        1.72,
+        2.16
+      ],
+      "cameraTarget": [
+        1.204,
+        0.925,
+        -0.238
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Inflamed_Periodontal_Gingiva",
+      "targetType": "MESH",
+      "meshOrGroupName": "Inflamed_Periodontal_Gingiva",
+      "layerGroup": "periodontium_soft_tissue",
+      "procedure": "deep-cleaning-scaling",
+      "labelEn": "Inflamed Periodontal Pocket",
+      "labelTa": "வீங்கிய ஈறு பை",
+      "descriptionEn": "Inflamed Periodontal Pocket within the Deep Cleaning & Scaling anatomical scene (Posterior Partial Mandibular Jaw (4-tooth periodontal quadrant)).",
+      "descriptionTa": "ஆழமான பல் மற்றும் ஈறு தூய்மைப்படுத்தல் சிகிச்சை மாதிரியில் உள்ள வீங்கிய ஈறு பை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.081,
+        -0.066,
+        -0.062
+      ],
+      "cameraPosition": [
+        1.32,
+        0.73,
+        2.34
+      ],
+      "cameraTarget": [
+        -0.081,
+        -0.066,
+        -0.062
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Resorbed_Alveolar_Bone",
+      "targetType": "MESH",
+      "meshOrGroupName": "Resorbed_Alveolar_Bone",
+      "layerGroup": "alveolar_bone",
+      "procedure": "deep-cleaning-scaling",
+      "labelEn": "Crestal Bone Loss",
+      "labelTa": "எலும்புத் தேய்மானம்",
+      "descriptionEn": "Crestal Bone Loss within the Deep Cleaning & Scaling anatomical scene (Posterior Partial Mandibular Jaw (4-tooth periodontal quadrant)).",
+      "descriptionTa": "ஆழமான பல் மற்றும் ஈறு தூய்மைப்படுத்தல் சிகிச்சை மாதிரியில் உள்ள எலும்புத் தேய்மானம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.079,
+        -0.949,
+        -0.061
+      ],
+      "cameraPosition": [
+        1.32,
+        -0.15,
+        2.34
+      ],
+      "cameraTarget": [
+        -0.079,
+        -0.949,
+        -0.061
+      ]
+    }
+  ]
+}

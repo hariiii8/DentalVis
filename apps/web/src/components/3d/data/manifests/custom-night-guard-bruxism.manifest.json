@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 13,
+  "procedureSlug": "custom-night-guard-bruxism",
+  "clinicalCode": "PREV-BRX-01",
+  "category": "other",
+  "department": "Preventive Dental Treatments",
+  "titleEn": "Custom Night Guard for Bruxism",
+  "titleTa": "இரவு நேர பல் பாதுகாப்பு அட்டை (Night Guard)",
+  "jawScope": "Complete Maxillary Arch + Opposing Mandibular Reference",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      7.98,
+      3.196,
+      4.813
+    ],
+    "boundingBoxDimensionsMm": [
+      79.8,
+      32.0,
+      48.1
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-13-custom-night-guard-bruxism.glb",
+    "glbRelativePath": "models/procedure-13-custom-night-guard-bruxism.glb",
+    "webPublicPath": "/models/procedure-13-custom-night-guard-bruxism.glb",
+    "sourceLabGlbPath": "models/other/custom-night-guard-bruxism.glb",
+    "previewImage": "previews/custom-night-guard-bruxism-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        3.2,
+        -3.2,
+        8.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": true,
+    "blendMaterials": [
+      "Mat_Clear_Aligner_Polymer"
+    ],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Dual_Laminate_Occlusal_Night_Guard",
+      "targetType": "MESH",
+      "meshOrGroupName": "Dual_Laminate_Occlusal_Night_Guard",
+      "layerGroup": "appliances_instruments",
+      "procedure": "custom-night-guard-bruxism",
+      "labelEn": "Custom Occlusal Night Guard",
+      "labelTa": "இரவு நேர பற்கடிப்பு தடுப்பு தட்டு",
+      "descriptionEn": "Custom Occlusal Night Guard within the Custom Night Guard for Bruxism anatomical scene (Complete Maxillary Arch + Opposing Mandibular Reference).",
+      "descriptionTa": "இரவு நேர பல் பாதுகாப்பு அட்டை (Night Guard) சிகிச்சை மாதிரியில் உள்ள இரவு நேர பற்கடிப்பு தடுப்பு தட்டு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        -1.023,
+        0.142
+      ],
+      "cameraPosition": [
+        1.4,
+        -0.22,
+        2.54
+      ],
+      "cameraTarget": [
+        0.002,
+        -1.023,
+        0.142
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Upper_Jaw",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Upper_Jaw",
+      "layerGroup": "dental_anatomy",
+      "procedure": "custom-night-guard-bruxism",
+      "labelEn": "Maxillary Dental Arch",
+      "labelTa": "மேல் தாடை பல் வரிசை",
+      "descriptionEn": "Maxillary Dental Arch within the Custom Night Guard for Bruxism anatomical scene (Complete Maxillary Arch + Opposing Mandibular Reference).",
+      "descriptionTa": "இரவு நேர பல் பாதுகாப்பு அட்டை (Night Guard) சிகிச்சை மாதிரியில் உள்ள மேல் தாடை பல் வரிசை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        0.5,
+        0.106
+      ],
+      "cameraPosition": [
+        1.4,
+        1.3,
+        2.51
+      ],
+      "cameraTarget": [
+        0.002,
+        0.5,
+        0.106
+      ]
+    }
+  ]
+}

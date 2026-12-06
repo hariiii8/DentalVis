@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 41,
+  "procedureSlug": "gingival-recontouring",
+  "clinicalCode": "COSM-GNG-01",
+  "category": "other",
+  "department": "Cosmetic Dentistry – Smile Enhancement",
+  "titleEn": "Aesthetic Gingival Recontouring",
+  "titleTa": "ஈறு சீரமைப்பு அறுவை சிகிச்சை (Aesthetic Gingival Recontouring)",
+  "jawScope": "Anterior Maxillary Smile Sextant (#13–#23)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      5.032,
+      2.802,
+      2.811
+    ],
+    "boundingBoxDimensionsMm": [
+      50.3,
+      28.0,
+      28.1
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-41-gingival-recontouring.glb",
+    "glbRelativePath": "models/procedure-41-gingival-recontouring.glb",
+    "webPublicPath": "/models/procedure-41-gingival-recontouring.glb",
+    "sourceLabGlbPath": "models/other/gingival-recontouring.glb",
+    "previewImage": "previews/gingival-recontouring-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        0.8,
+        0.5,
+        7.6
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "PreOp_Excessive_Gummy_Margin",
+      "targetType": "MESH",
+      "meshOrGroupName": "PreOp_Excessive_Gummy_Margin",
+      "layerGroup": "appliances_instruments",
+      "procedure": "gingival-recontouring",
+      "labelEn": "Pre-Op Excess Gummy Tissue",
+      "labelTa": "அதிகப்படியான ஈறு வளர்ச்சி",
+      "descriptionEn": "Pre-Op Excess Gummy Tissue within the Aesthetic Gingival Recontouring anatomical scene (Anterior Maxillary Smile Sextant (#13–#23)).",
+      "descriptionTa": "ஈறு சீரமைப்பு அறுவை சிகிச்சை (Aesthetic Gingival Recontouring) சிகிச்சை மாதிரியில் உள்ள அதிகப்படியான ஈறு வளர்ச்சி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -1.089,
+        -0.172,
+        -0.291
+      ],
+      "cameraPosition": [
+        0.31,
+        0.63,
+        2.11
+      ],
+      "cameraTarget": [
+        -1.089,
+        -0.172,
+        -0.291
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Sculpted_Aesthetic_Zeniths",
+      "targetType": "MESH",
+      "meshOrGroupName": "Sculpted_Aesthetic_Zeniths",
+      "layerGroup": "periodontium_soft_tissue",
+      "procedure": "gingival-recontouring",
+      "labelEn": "Recontoured Gingival Zeniths",
+      "labelTa": "சீரமைக்கப்பட்ட ஈறு வளைவு",
+      "descriptionEn": "Recontoured Gingival Zeniths within the Aesthetic Gingival Recontouring anatomical scene (Anterior Maxillary Smile Sextant (#13–#23)).",
+      "descriptionTa": "ஈறு சீரமைப்பு அறுவை சிகிச்சை (Aesthetic Gingival Recontouring) சிகிச்சை மாதிரியில் உள்ள சீரமைக்கப்பட்ட ஈறு வளைவு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        1.09,
+        -0.012,
+        -0.295
+      ],
+      "cameraPosition": [
+        2.49,
+        0.79,
+        2.1
+      ],
+      "cameraTarget": [
+        1.09,
+        -0.012,
+        -0.295
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Diode_Laser_Fiber_Tip",
+      "targetType": "MESH",
+      "meshOrGroupName": "Diode_Laser_Fiber_Tip",
+      "layerGroup": "appliances_instruments",
+      "procedure": "gingival-recontouring",
+      "labelEn": "Diode Laser Sculpting Tip",
+      "labelTa": "லேசர் சிகிச்சை முனை",
+      "descriptionEn": "Diode Laser Sculpting Tip within the Aesthetic Gingival Recontouring anatomical scene (Anterior Maxillary Smile Sextant (#13–#23)).",
+      "descriptionTa": "ஈறு சீரமைப்பு அறுவை சிகிச்சை (Aesthetic Gingival Recontouring) சிகிச்சை மாதிரியில் உள்ள லேசர் சிகிச்சை முனை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        1.248,
+        -0.459,
+        0.876
+      ],
+      "cameraPosition": [
+        2.65,
+        0.34,
+        3.28
+      ],
+      "cameraTarget": [
+        1.248,
+        -0.459,
+        0.876
+      ]
+    }
+  ]
+}

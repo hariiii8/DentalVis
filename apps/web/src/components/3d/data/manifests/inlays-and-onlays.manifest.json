@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 15,
+  "procedureSlug": "inlays-and-onlays",
+  "clinicalCode": "REST-INO-01",
+  "category": "restorative",
+  "department": "Restorative Dentistry",
+  "titleEn": "Inlays & Onlays",
+  "titleTa": "பீங்கான் இன்லே மற்றும் ஆன்லே அடைப்புகள் (Inlays & Onlays)",
+  "jawScope": "Posterior Partial Mandibular Jaw (3-tooth segment)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      2.705,
+      3.482,
+      3.912
+    ],
+    "boundingBoxDimensionsMm": [
+      27.1,
+      34.8,
+      39.1
+    ],
+    "boundingBoxCenter": [
+      -0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-15-inlays-and-onlays.glb",
+    "glbRelativePath": "models/procedure-15-inlays-and-onlays.glb",
+    "webPublicPath": "/models/procedure-15-inlays-and-onlays.glb",
+    "sourceLabGlbPath": "models/restorative/inlays-and-onlays.glb",
+    "previewImage": "previews/inlays-and-onlays-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        4.6,
+        2.4,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Ceramic_Onlay_Restoration",
+      "targetType": "MESH",
+      "meshOrGroupName": "Ceramic_Onlay_Restoration",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "inlays-and-onlays",
+      "labelEn": "Milled Ceramic Onlay",
+      "labelTa": "செராமிக் ஆன்லே",
+      "descriptionEn": "Milled Ceramic Onlay within the Inlays & Onlays anatomical scene (Posterior Partial Mandibular Jaw (3-tooth segment)).",
+      "descriptionTa": "பீங்கான் இன்லே மற்றும் ஆன்லே அடைப்புகள் (Inlays & Onlays) சிகிச்சை மாதிரியில் உள்ள செராமிக் ஆன்லே உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.434,
+        1.436,
+        -0.251
+      ],
+      "cameraPosition": [
+        1.83,
+        2.24,
+        2.15
+      ],
+      "cameraTarget": [
+        0.434,
+        1.436,
+        -0.251
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Target_36_Onlay_Prep",
+      "targetType": "MESH",
+      "meshOrGroupName": "Target_36_Onlay_Prep",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "inlays-and-onlays",
+      "labelEn": "Prepared Cavity & Cusp Box",
+      "labelTa": "தயார் செய்யப்பட்ட குழி",
+      "descriptionEn": "Prepared Cavity & Cusp Box within the Inlays & Onlays anatomical scene (Posterior Partial Mandibular Jaw (3-tooth segment)).",
+      "descriptionTa": "பீங்கான் இன்லே மற்றும் ஆன்லே அடைப்புகள் (Inlays & Onlays) சிகிச்சை மாதிரியில் உள்ள தயார் செய்யப்பட்ட குழி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.306,
+        0.536,
+        -0.309
+      ],
+      "cameraPosition": [
+        1.71,
+        1.34,
+        2.09
+      ],
+      "cameraTarget": [
+        0.306,
+        0.536,
+        -0.309
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Preserved_Lingual_Enamel_Cusps",
+      "targetType": "MESH",
+      "meshOrGroupName": "Preserved_Lingual_Enamel_Cusps",
+      "layerGroup": "dental_anatomy",
+      "procedure": "inlays-and-onlays",
+      "labelEn": "Preserved Natural Lingual Cusps",
+      "labelTa": "பாதுகாக்கப்பட்ட இயற்கை பல் பகுதி",
+      "descriptionEn": "Preserved Natural Lingual Cusps within the Inlays & Onlays anatomical scene (Posterior Partial Mandibular Jaw (3-tooth segment)).",
+      "descriptionTa": "பீங்கான் இன்லே மற்றும் ஆன்லே அடைப்புகள் (Inlays & Onlays) சிகிச்சை மாதிரியில் உள்ள பாதுகாக்கப்பட்ட இயற்கை பல் பகுதி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.027,
+        0.715,
+        -0.436
+      ],
+      "cameraPosition": [
+        1.43,
+        1.51,
+        1.96
+      ],
+      "cameraTarget": [
+        0.027,
+        0.715,
+        -0.436
+      ]
+    }
+  ]
+}

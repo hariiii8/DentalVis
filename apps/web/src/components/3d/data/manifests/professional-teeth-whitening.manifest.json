@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 10,
+  "procedureSlug": "professional-teeth-whitening",
+  "clinicalCode": "COSM-WHT-01",
+  "category": "other",
+  "department": "Cosmetic Dentistry – Smile Enhancement",
+  "titleEn": "Professional Teeth Whitening",
+  "titleTa": "பல் வெளுப்பாக்குதல் (Professional Teeth Whitening)",
+  "jawScope": "Full Maxillary & Mandibular Anterior-Premolar Smile Segment",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      7.98,
+      5.066,
+      4.813
+    ],
+    "boundingBoxDimensionsMm": [
+      79.8,
+      50.7,
+      48.1
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-10-professional-teeth-whitening.glb",
+    "glbRelativePath": "models/procedure-10-professional-teeth-whitening.glb",
+    "webPublicPath": "/models/procedure-10-professional-teeth-whitening.glb",
+    "sourceLabGlbPath": "models/other/professional-teeth-whitening.glb",
+    "previewImage": "previews/professional-teeth-whitening-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        0.0,
+        0.8,
+        10.6
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Upper_Gingival_Barrier_Dam",
+      "targetType": "MESH",
+      "meshOrGroupName": "Upper_Gingival_Barrier_Dam",
+      "layerGroup": "periodontium_soft_tissue",
+      "procedure": "professional-teeth-whitening",
+      "labelEn": "Protective Gingival Resin Barrier",
+      "labelTa": "ஈறு பாதுகாப்பு தடுப்பு அடுக்கு",
+      "descriptionEn": "Protective Gingival Resin Barrier within the Professional Teeth Whitening anatomical scene (Full Maxillary & Mandibular Anterior-Premolar Smile Segment).",
+      "descriptionTa": "பல் வெளுப்பாக்குதல் (Professional Teeth Whitening) சிகிச்சை மாதிரியில் உள்ள ஈறு பாதுகாப்பு தடுப்பு அடுக்கு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.003,
+        0.839,
+        1.145
+      ],
+      "cameraPosition": [
+        1.4,
+        1.64,
+        3.54
+      ],
+      "cameraTarget": [
+        0.003,
+        0.839,
+        1.145
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Upper_Teeth",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Upper_Teeth",
+      "layerGroup": "dental_anatomy",
+      "procedure": "professional-teeth-whitening",
+      "labelEn": "Split Shade Comparison (A3.5 vs B1)",
+      "labelTa": "நிற மாற்ற ஒப்பீடு",
+      "descriptionEn": "Split Shade Comparison (A3.5 vs B1) within the Professional Teeth Whitening anatomical scene (Full Maxillary & Mandibular Anterior-Premolar Smile Segment).",
+      "descriptionTa": "பல் வெளுப்பாக்குதல் (Professional Teeth Whitening) சிகிச்சை மாதிரியில் உள்ள நிற மாற்ற ஒப்பீடு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        0.328,
+        0.193
+      ],
+      "cameraPosition": [
+        1.4,
+        1.13,
+        2.59
+      ],
+      "cameraTarget": [
+        0.002,
+        0.328,
+        0.193
+      ]
+    }
+  ]
+}

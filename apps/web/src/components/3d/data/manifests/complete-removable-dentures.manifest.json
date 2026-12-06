@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 31,
+  "procedureSlug": "complete-removable-dentures",
+  "clinicalCode": "PROS-CRD-01",
+  "category": "prosthodontics",
+  "department": "Prosthodontics – Dental Prosthetics",
+  "titleEn": "Complete Removable Dentures",
+  "titleTa": "முழுமையான செயற்கைப் பல் வரிசை (Complete Dentures)",
+  "jawScope": "Complete Edentulous Maxillary Arch & Palatal Vault",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      7.861,
+      3.746,
+      5.396
+    ],
+    "boundingBoxDimensionsMm": [
+      78.6,
+      37.5,
+      54.0
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-31-complete-removable-dentures.glb",
+    "glbRelativePath": "models/procedure-31-complete-removable-dentures.glb",
+    "webPublicPath": "/models/procedure-31-complete-removable-dentures.glb",
+    "sourceLabGlbPath": "models/prosthodontics/complete-removable-dentures.glb",
+    "previewImage": "previews/complete-removable-dentures-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        3.4,
+        1.8,
+        8.8
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "PMMA_Acrylic_Denture_Base",
+      "targetType": "MESH",
+      "meshOrGroupName": "PMMA_Acrylic_Denture_Base",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "complete-removable-dentures",
+      "labelEn": "PMMA Acrylic Denture Base",
+      "labelTa": "PMMA அக்ரிலிக் பற்செட்டு அடித்தளம்",
+      "descriptionEn": "PMMA Acrylic Denture Base within the Complete Removable Dentures anatomical scene (Complete Edentulous Maxillary Arch & Palatal Vault).",
+      "descriptionTa": "முழுமையான செயற்கைப் பல் வரிசை (Complete Dentures) சிகிச்சை மாதிரியில் உள்ள PMMA அக்ரிலிக் பற்செட்டு அடித்தளம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        -0.506,
+        0.611
+      ],
+      "cameraPosition": [
+        1.4,
+        0.29,
+        3.01
+      ],
+      "cameraTarget": [
+        0.002,
+        -0.506,
+        0.611
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Complete_Denture_Prosthesis",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Complete_Denture_Prosthesis",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "complete-removable-dentures",
+      "labelEn": "14-Tooth Denture Arch",
+      "labelTa": "14 செயற்கை பற்கள்",
+      "descriptionEn": "14-Tooth Denture Arch within the Complete Removable Dentures anatomical scene (Complete Edentulous Maxillary Arch & Palatal Vault).",
+      "descriptionTa": "முழுமையான செயற்கைப் பல் வரிசை (Complete Dentures) சிகிச்சை மாதிரியில் உள்ள 14 செயற்கை பற்கள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        -1.075,
+        0.489
+      ],
+      "cameraPosition": [
+        1.4,
+        -0.27,
+        2.89
+      ],
+      "cameraTarget": [
+        0.002,
+        -1.075,
+        0.489
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Edentulous_Maxillary_Mucosa",
+      "targetType": "MESH",
+      "meshOrGroupName": "Edentulous_Maxillary_Mucosa",
+      "layerGroup": "alveolar_bone",
+      "procedure": "complete-removable-dentures",
+      "labelEn": "Edentulous Residual Ridge",
+      "labelTa": "பல்லற்ற ஈறு மேடு",
+      "descriptionEn": "Edentulous Residual Ridge within the Complete Removable Dentures anatomical scene (Complete Edentulous Maxillary Arch & Palatal Vault).",
+      "descriptionTa": "முழுமையான செயற்கைப் பல் வரிசை (Complete Dentures) சிகிச்சை மாதிரியில் உள்ள பல்லற்ற ஈறு மேடு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        0.494,
+        0.414
+      ],
+      "cameraPosition": [
+        1.4,
+        1.29,
+        2.81
+      ],
+      "cameraTarget": [
+        0.002,
+        0.494,
+        0.414
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Palatal_Vault_Mucosa",
+      "targetType": "MESH",
+      "meshOrGroupName": "Palatal_Vault_Mucosa",
+      "layerGroup": "periodontium_soft_tissue",
+      "procedure": "complete-removable-dentures",
+      "labelEn": "Hard Palate Seal Area",
+      "labelTa": "அண்ணம் முத்திரை பகுதி",
+      "descriptionEn": "Hard Palate Seal Area within the Complete Removable Dentures anatomical scene (Complete Edentulous Maxillary Arch & Palatal Vault).",
+      "descriptionTa": "முழுமையான செயற்கைப் பல் வரிசை (Complete Dentures) சிகிச்சை மாதிரியில் உள்ள அண்ணம் முத்திரை பகுதி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.001,
+        0.751,
+        -0.657
+      ],
+      "cameraPosition": [
+        1.4,
+        1.55,
+        1.74
+      ],
+      "cameraTarget": [
+        -0.001,
+        0.751,
+        -0.657
+      ]
+    }
+  ]
+}

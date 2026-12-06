@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 22,
+  "procedureSlug": "gum-grafting",
+  "clinicalCode": "PERIO-GFT-01",
+  "category": "periodontics",
+  "department": "Periodontics – Gum Treatments",
+  "titleEn": "Gum Grafting (Soft Tissue Augmentation)",
+  "titleTa": "ஈறு ஒட்டு சிகிச்சை (Gum Grafting)",
+  "jawScope": "Anterior-Premolar Mandibular Jaw Segment",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      3.3,
+      3.079,
+      2.954
+    ],
+    "boundingBoxDimensionsMm": [
+      33.0,
+      30.8,
+      29.5
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      -0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-22-gum-grafting.glb",
+    "glbRelativePath": "models/procedure-22-gum-grafting.glb",
+    "webPublicPath": "/models/procedure-22-gum-grafting.glb",
+    "sourceLabGlbPath": "models/periodontics/gum-grafting.glb",
+    "previewImage": "previews/gum-grafting-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        3.6,
+        1.4,
+        4.6
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Connective_Tissue_Graft_SCTG",
+      "targetType": "MESH",
+      "meshOrGroupName": "Connective_Tissue_Graft_SCTG",
+      "layerGroup": "alveolar_bone",
+      "procedure": "gum-grafting",
+      "labelEn": "Connective Tissue Graft Sheet",
+      "labelTa": "இணைப்புத் திசு ஒட்டுப் படலம்",
+      "descriptionEn": "Connective Tissue Graft Sheet within the Gum Grafting (Soft Tissue Augmentation) anatomical scene (Anterior-Premolar Mandibular Jaw Segment).",
+      "descriptionTa": "ஈறு ஒட்டு சிகிச்சை (Gum Grafting) சிகிச்சை மாதிரியில் உள்ள இணைப்புத் திசு ஒட்டுப் படலம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.17,
+        0.172,
+        0.576
+      ],
+      "cameraPosition": [
+        1.57,
+        0.97,
+        2.98
+      ],
+      "cameraTarget": [
+        0.17,
+        0.172,
+        0.576
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Recessed_Gingiva_Margin",
+      "targetType": "MESH",
+      "meshOrGroupName": "Recessed_Gingiva_Margin",
+      "layerGroup": "periodontium_soft_tissue",
+      "procedure": "gum-grafting",
+      "labelEn": "Gingival Recession Site",
+      "labelTa": "ஈறு இறங்கிய பகுதி",
+      "descriptionEn": "Gingival Recession Site within the Gum Grafting (Soft Tissue Augmentation) anatomical scene (Anterior-Premolar Mandibular Jaw Segment).",
+      "descriptionTa": "ஈறு ஒட்டு சிகிச்சை (Gum Grafting) சிகிச்சை மாதிரியில் உள்ள ஈறு இறங்கிய பகுதி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.081,
+        0.112,
+        0.096
+      ],
+      "cameraPosition": [
+        1.32,
+        0.91,
+        2.5
+      ],
+      "cameraTarget": [
+        -0.081,
+        0.112,
+        0.096
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Tooth_33_Root_0",
+      "targetType": "MESH",
+      "meshOrGroupName": "Tooth_33_Root_0",
+      "layerGroup": "dental_anatomy",
+      "procedure": "gum-grafting",
+      "labelEn": "Exposed Canine Root",
+      "labelTa": "வெளிப்பட்ட கோரைப்பல் வேர்",
+      "descriptionEn": "Exposed Canine Root within the Gum Grafting (Soft Tissue Augmentation) anatomical scene (Anterior-Premolar Mandibular Jaw Segment).",
+      "descriptionTa": "ஈறு ஒட்டு சிகிச்சை (Gum Grafting) சிகிச்சை மாதிரியில் உள்ள வெளிப்பட்ட கோரைப்பல் வேர் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.085,
+        -0.448,
+        0.316
+      ],
+      "cameraPosition": [
+        1.31,
+        0.35,
+        2.72
+      ],
+      "cameraTarget": [
+        -0.085,
+        -0.448,
+        0.316
+      ]
+    }
+  ]
+}

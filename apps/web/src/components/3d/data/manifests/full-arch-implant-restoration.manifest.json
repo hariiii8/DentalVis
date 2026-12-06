@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 30,
+  "procedureSlug": "full-arch-implant-restoration",
+  "clinicalCode": "IMPL-FLA-01",
+  "category": "implantology",
+  "department": "Dental Implantology",
+  "titleEn": "Full-Arch Implant Restoration (Fixed All-on-X)",
+  "titleTa": "முழு தாடை இம்பிளான்ட் பல் சீரமைப்பு (Full-Arch All-on-4/6)",
+  "jawScope": "Complete Edentulous Mandibular Jaw + Maxillary Reference",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      7.309,
+      3.439,
+      4.44
+    ],
+    "boundingBoxDimensionsMm": [
+      73.1,
+      34.4,
+      44.4
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-30-full-arch-implant-restoration.glb",
+    "glbRelativePath": "models/procedure-30-full-arch-implant-restoration.glb",
+    "webPublicPath": "/models/procedure-30-full-arch-implant-restoration.glb",
+    "sourceLabGlbPath": "models/implantology/full-arch-implant-restoration.glb",
+    "previewImage": "previews/full-arch-implant-restoration-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        3.6,
+        3.2,
+        8.8
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "AllOn4_Implants",
+      "targetType": "GROUP",
+      "meshOrGroupName": "AllOn4_Implants",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "full-arch-implant-restoration",
+      "labelEn": "4 Angled & Straight Implants",
+      "labelTa": "4 சாய்ந்த மற்றும் நேரான உள்வைப்புகள்",
+      "descriptionEn": "4 Angled & Straight Implants within the Full-Arch Implant Restoration (Fixed All-on-X) anatomical scene (Complete Edentulous Mandibular Jaw + Maxillary Reference).",
+      "descriptionTa": "முழு தாடை இம்பிளான்ட் பல் சீரமைப்பு (Full-Arch All-on-4/6) சிகிச்சை மாதிரியில் உள்ள 4 சாய்ந்த மற்றும் நேரான உள்வைப்புகள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        -0.7,
+        0.725
+      ],
+      "cameraPosition": [
+        1.4,
+        0.1,
+        3.13
+      ],
+      "cameraTarget": [
+        0.002,
+        -0.7,
+        0.725
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Milled_Titanium_Bar_Framework",
+      "targetType": "MESH",
+      "meshOrGroupName": "Milled_Titanium_Bar_Framework",
+      "layerGroup": "dental_anatomy",
+      "procedure": "full-arch-implant-restoration",
+      "labelEn": "Milled Titanium Bar",
+      "labelTa": "டைட்டானியம் சட்டகம்",
+      "descriptionEn": "Milled Titanium Bar within the Full-Arch Implant Restoration (Fixed All-on-X) anatomical scene (Complete Edentulous Mandibular Jaw + Maxillary Reference).",
+      "descriptionTa": "முழு தாடை இம்பிளான்ட் பல் சீரமைப்பு (Full-Arch All-on-4/6) சிகிச்சை மாதிரியில் உள்ள டைட்டானியம் சட்டகம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        0.165,
+        0.81
+      ],
+      "cameraPosition": [
+        1.4,
+        0.96,
+        3.21
+      ],
+      "cameraTarget": [
+        0.002,
+        0.165,
+        0.81
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Hybrid_Prosthesis",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Hybrid_Prosthesis",
+      "layerGroup": "dental_anatomy",
+      "procedure": "full-arch-implant-restoration",
+      "labelEn": "Full-Arch Hybrid Dentition",
+      "labelTa": "முழு தாடை செயற்கை பற்கள்",
+      "descriptionEn": "Full-Arch Hybrid Dentition within the Full-Arch Implant Restoration (Fixed All-on-X) anatomical scene (Complete Edentulous Mandibular Jaw + Maxillary Reference).",
+      "descriptionTa": "முழு தாடை இம்பிளான்ட் பல் சீரமைப்பு (Full-Arch All-on-4/6) சிகிச்சை மாதிரியில் உள்ள முழு தாடை செயற்கை பற்கள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        0.962,
+        0.698
+      ],
+      "cameraPosition": [
+        1.4,
+        1.76,
+        3.1
+      ],
+      "cameraTarget": [
+        0.002,
+        0.962,
+        0.698
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Edentulous_Mandible_Cortical",
+      "targetType": "MESH",
+      "meshOrGroupName": "Edentulous_Mandible_Cortical",
+      "layerGroup": "alveolar_bone",
+      "procedure": "full-arch-implant-restoration",
+      "labelEn": "Mandibular Jawbone",
+      "labelTa": "கீழ்த்தாடை எலும்பு",
+      "descriptionEn": "Mandibular Jawbone within the Full-Arch Implant Restoration (Fixed All-on-X) anatomical scene (Complete Edentulous Mandibular Jaw + Maxillary Reference).",
+      "descriptionTa": "முழு தாடை இம்பிளான்ட் பல் சீரமைப்பு (Full-Arch All-on-4/6) சிகிச்சை மாதிரியில் உள்ள கீழ்த்தாடை எலும்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        -0.918,
+        0.067
+      ],
+      "cameraPosition": [
+        1.4,
+        -0.12,
+        2.47
+      ],
+      "cameraTarget": [
+        0.002,
+        -0.918,
+        0.067
+      ]
+    }
+  ]
+}

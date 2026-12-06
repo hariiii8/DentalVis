@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 35,
+  "procedureSlug": "palatal-expander",
+  "clinicalCode": "ORTH-EXP-01",
+  "category": "orthodontics",
+  "department": "Orthodontics – Braces & Teeth Alignment",
+  "titleEn": "Rapid Palatal Expander",
+  "titleTa": "மேல்தாடை விரிவாக்கும் சாதனம் (Palatal Expander)",
+  "jawScope": "Complete Maxillary Arch & Hard Palate Vault",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      7.98,
+      2.896,
+      5.516
+    ],
+    "boundingBoxDimensionsMm": [
+      79.8,
+      29.0,
+      55.2
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-35-palatal-expander.glb",
+    "glbRelativePath": "models/procedure-35-palatal-expander.glb",
+    "webPublicPath": "/models/procedure-35-palatal-expander.glb",
+    "sourceLabGlbPath": "models/orthodontics/palatal-expander.glb",
+    "previewImage": "previews/palatal-expander-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        0.0,
+        -7.8,
+        2.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Hyrax_Expansion_Jackscrew",
+      "targetType": "MESH",
+      "meshOrGroupName": "Hyrax_Expansion_Jackscrew",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "palatal-expander",
+      "labelEn": "Hyrax Expansion Screw",
+      "labelTa": "ஹைராக்ஸ் விரிவாக்க திருகு",
+      "descriptionEn": "Hyrax Expansion Screw within the Rapid Palatal Expander anatomical scene (Complete Maxillary Arch & Hard Palate Vault).",
+      "descriptionTa": "மேல்தாடை விரிவாக்கும் சாதனம் (Palatal Expander) சிகிச்சை மாதிரியில் உள்ள ஹைராக்ஸ் விரிவாக்க திருகு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.001,
+        -0.414,
+        -0.517
+      ],
+      "cameraPosition": [
+        1.4,
+        0.39,
+        1.88
+      ],
+      "cameraTarget": [
+        -0.001,
+        -0.414,
+        -0.517
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Midpalatal_Suture_Expansion_Zone",
+      "targetType": "MESH",
+      "meshOrGroupName": "Midpalatal_Suture_Expansion_Zone",
+      "layerGroup": "dental_anatomy",
+      "procedure": "palatal-expander",
+      "labelEn": "Midpalatal Suture",
+      "labelTa": "மேல் அண்ணம் தையல் கோடு",
+      "descriptionEn": "Midpalatal Suture within the Rapid Palatal Expander anatomical scene (Complete Maxillary Arch & Hard Palate Vault).",
+      "descriptionTa": "மேல்தாடை விரிவாக்கும் சாதனம் (Palatal Expander) சிகிச்சை மாதிரியில் உள்ள மேல் அண்ணம் தையல் கோடு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.001,
+        -0.104,
+        -0.317
+      ],
+      "cameraPosition": [
+        1.4,
+        0.7,
+        2.08
+      ],
+      "cameraTarget": [
+        -0.001,
+        -0.104,
+        -0.317
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "RPE_Appliance",
+      "targetType": "GROUP",
+      "meshOrGroupName": "RPE_Appliance",
+      "layerGroup": "pulp_neurovascular_pathology",
+      "procedure": "palatal-expander",
+      "labelEn": "Orthodontic Bands & Arms",
+      "labelTa": "பல் பட்டைகள் மற்றும் கம்பிகள்",
+      "descriptionEn": "Orthodontic Bands & Arms within the Rapid Palatal Expander anatomical scene (Complete Maxillary Arch & Hard Palate Vault).",
+      "descriptionTa": "மேல்தாடை விரிவாக்கும் சாதனம் (Palatal Expander) சிகிச்சை மாதிரியில் உள்ள பல் பட்டைகள் மற்றும் கம்பிகள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        -0.546,
+        0.113
+      ],
+      "cameraPosition": [
+        1.4,
+        0.25,
+        2.51
+      ],
+      "cameraTarget": [
+        0.002,
+        -0.546,
+        0.113
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Maxillary_Hard_Palate",
+      "targetType": "MESH",
+      "meshOrGroupName": "Maxillary_Hard_Palate",
+      "layerGroup": "dental_anatomy",
+      "procedure": "palatal-expander",
+      "labelEn": "Hard Palate Vault",
+      "labelTa": "கடின அண்ணம்",
+      "descriptionEn": "Hard Palate Vault within the Rapid Palatal Expander anatomical scene (Complete Maxillary Arch & Hard Palate Vault).",
+      "descriptionTa": "மேல்தாடை விரிவாக்கும் சாதனம் (Palatal Expander) சிகிச்சை மாதிரியில் உள்ள கடின அண்ணம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.001,
+        0.286,
+        -0.617
+      ],
+      "cameraPosition": [
+        1.4,
+        1.09,
+        1.78
+      ],
+      "cameraTarget": [
+        -0.001,
+        0.286,
+        -0.617
+      ]
+    }
+  ]
+}

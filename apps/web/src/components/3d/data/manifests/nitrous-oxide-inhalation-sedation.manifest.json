@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 45,
+  "procedureSlug": "nitrous-oxide-inhalation-sedation",
+  "clinicalCode": "SEDA-N2O-01",
+  "category": "other",
+  "department": "Sedation & Dental Anesthesia",
+  "titleEn": "Nitrous Oxide Inhalation Sedation",
+  "titleTa": "நைட்ரஸ் ஆக்சைடு உள்ளிழுக்கும் மயக்க நிலை (Nitrous Oxide Inhalation Sedation)",
+  "jawScope": "Oral Cavity, Facial Profile & Upper Airway Context",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      7.98,
+      6.664,
+      6.625
+    ],
+    "boundingBoxDimensionsMm": [
+      79.8,
+      66.6,
+      66.3
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-45-nitrous-oxide-inhalation-sedation.glb",
+    "glbRelativePath": "models/procedure-45-nitrous-oxide-inhalation-sedation.glb",
+    "webPublicPath": "/models/procedure-45-nitrous-oxide-inhalation-sedation.glb",
+    "sourceLabGlbPath": "models/other/nitrous-oxide-inhalation-sedation.glb",
+    "previewImage": "previews/nitrous-oxide-inhalation-sedation-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "B",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        4.2,
+        1.8,
+        13.5
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": true,
+    "blendMaterials": [
+      "Mat_Clear_Aligner_Polymer"
+    ],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Nasal_Scavenger_Hood_Mask",
+      "targetType": "MESH",
+      "meshOrGroupName": "Nasal_Scavenger_Hood_Mask",
+      "layerGroup": "appliances_instruments",
+      "procedure": "nitrous-oxide-inhalation-sedation",
+      "labelEn": "Nasal Inhalation Mask",
+      "labelTa": "மூக்கு மயக்க வாயு முகமூடி",
+      "descriptionEn": "Nasal Inhalation Mask within the Nitrous Oxide Inhalation Sedation anatomical scene (Oral Cavity, Facial Profile & Upper Airway Context).",
+      "descriptionTa": "நைட்ரஸ் ஆக்சைடு உள்ளிழுக்கும் மயக்க நிலை (Nitrous Oxide Inhalation Sedation) சிகிச்சை மாதிரியில் உள்ள மூக்கு மயக்க வாயு முகமூடி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.001,
+        2.407,
+        2.557
+      ],
+      "cameraPosition": [
+        1.4,
+        3.21,
+        4.96
+      ],
+      "cameraTarget": [
+        -0.001,
+        2.407,
+        2.557
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Nasal_Bridge_Profile",
+      "targetType": "MESH",
+      "meshOrGroupName": "Nasal_Bridge_Profile",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "nitrous-oxide-inhalation-sedation",
+      "labelEn": "Patient Nasal Profile",
+      "labelTa": "மூக்கு அமைப்பு",
+      "descriptionEn": "Patient Nasal Profile within the Nitrous Oxide Inhalation Sedation anatomical scene (Oral Cavity, Facial Profile & Upper Airway Context).",
+      "descriptionTa": "நைட்ரஸ் ஆக்சைடு உள்ளிழுக்கும் மயக்க நிலை (Nitrous Oxide Inhalation Sedation) சிகிச்சை மாதிரியில் உள்ள மூக்கு அமைப்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.001,
+        2.458,
+        2.382
+      ],
+      "cameraPosition": [
+        1.4,
+        3.26,
+        4.78
+      ],
+      "cameraTarget": [
+        -0.001,
+        2.458,
+        2.382
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Patent_Upper_Airway_Pharynx",
+      "targetType": "MESH",
+      "meshOrGroupName": "Patent_Upper_Airway_Pharynx",
+      "layerGroup": "dental_anatomy",
+      "procedure": "nitrous-oxide-inhalation-sedation",
+      "labelEn": "Patent Upper Airway",
+      "labelTa": "திறந்த சுவாசப் பாதை",
+      "descriptionEn": "Patent Upper Airway within the Nitrous Oxide Inhalation Sedation anatomical scene (Oral Cavity, Facial Profile & Upper Airway Context).",
+      "descriptionTa": "நைட்ரஸ் ஆக்சைடு உள்ளிழுக்கும் மயக்க நிலை (Nitrous Oxide Inhalation Sedation) சிகிச்சை மாதிரியில் உள்ள திறந்த சுவாசப் பாதை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.001,
+        0.158,
+        -1.158
+      ],
+      "cameraPosition": [
+        1.4,
+        0.96,
+        1.24
+      ],
+      "cameraTarget": [
+        -0.001,
+        0.158,
+        -1.158
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Upper_Jaw",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Upper_Jaw",
+      "layerGroup": "dental_anatomy",
+      "procedure": "nitrous-oxide-inhalation-sedation",
+      "labelEn": "Accessible Oral Cavity & Dentition",
+      "labelTa": "சிகிச்சைக்கு திறந்த வாய்",
+      "descriptionEn": "Accessible Oral Cavity & Dentition within the Nitrous Oxide Inhalation Sedation anatomical scene (Oral Cavity, Facial Profile & Upper Airway Context).",
+      "descriptionTa": "நைட்ரஸ் ஆக்சைடு உள்ளிழுக்கும் மயக்க நிலை (Nitrous Oxide Inhalation Sedation) சிகிச்சை மாதிரியில் உள்ள சிகிச்சைக்கு திறந்த வாய் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        0.996,
+        0.332
+      ],
+      "cameraPosition": [
+        1.4,
+        1.8,
+        2.73
+      ],
+      "cameraTarget": [
+        0.002,
+        0.996,
+        0.332
+      ]
+    }
+  ]
+}

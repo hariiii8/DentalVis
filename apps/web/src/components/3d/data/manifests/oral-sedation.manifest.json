@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 46,
+  "procedureSlug": "oral-sedation",
+  "clinicalCode": "SEDA-ORL-01",
+  "category": "other",
+  "department": "Sedation & Dental Anesthesia",
+  "titleEn": "Moderate Oral Conscious Sedation",
+  "titleTa": "வாய்வழி மயக்க மாத்திரை சிகிச்சை (Moderate Oral Conscious Sedation)",
+  "jawScope": "Patient Head/Airway & Dental Operatory Monitoring Context",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      9.654,
+      6.664,
+      6.625
+    ],
+    "boundingBoxDimensionsMm": [
+      96.5,
+      66.6,
+      66.3
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-46-oral-sedation.glb",
+    "glbRelativePath": "models/procedure-46-oral-sedation.glb",
+    "webPublicPath": "/models/procedure-46-oral-sedation.glb",
+    "sourceLabGlbPath": "models/other/oral-sedation.glb",
+    "previewImage": "previews/oral-sedation-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "B",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        3.2,
+        1.8,
+        14.5
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": true,
+    "blendMaterials": [
+      "Mat_Clear_Aligner_Polymer"
+    ],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Nasal_Oxygen_Cannula",
+      "targetType": "MESH",
+      "meshOrGroupName": "Nasal_Oxygen_Cannula",
+      "layerGroup": "appliances_instruments",
+      "procedure": "oral-sedation",
+      "labelEn": "Supplemental O2 Cannula",
+      "labelTa": "ஆக்சிஜன் குழாய்",
+      "descriptionEn": "Supplemental O2 Cannula within the Moderate Oral Conscious Sedation anatomical scene (Patient Head/Airway & Dental Operatory Monitoring Context).",
+      "descriptionTa": "வாய்வழி மயக்க மாத்திரை சிகிச்சை (Moderate Oral Conscious Sedation) சிகிச்சை மாதிரியில் உள்ள ஆக்சிஜன் குழாய் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.348,
+        1.669,
+        1.938
+      ],
+      "cameraPosition": [
+        1.05,
+        2.47,
+        4.34
+      ],
+      "cameraTarget": [
+        -0.348,
+        1.669,
+        1.938
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Oral_Sedative_Tablet",
+      "targetType": "MESH",
+      "meshOrGroupName": "Oral_Sedative_Tablet",
+      "layerGroup": "appliances_instruments",
+      "procedure": "oral-sedation",
+      "labelEn": "Oral Conscious Sedative Tablet",
+      "labelTa": "வாய் வழி மயக்க மாத்திரை",
+      "descriptionEn": "Oral Conscious Sedative Tablet within the Moderate Oral Conscious Sedation anatomical scene (Patient Head/Airway & Dental Operatory Monitoring Context).",
+      "descriptionTa": "வாய்வழி மயக்க மாத்திரை சிகிச்சை (Moderate Oral Conscious Sedation) சிகிச்சை மாதிரியில் உள்ள வாய் வழி மயக்க மாத்திரை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -4.548,
+        -1.078,
+        0.107
+      ],
+      "cameraPosition": [
+        -3.15,
+        -0.28,
+        2.51
+      ],
+      "cameraTarget": [
+        -4.548,
+        -1.078,
+        0.107
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Vitals_SpO2_ECG_Monitor",
+      "targetType": "MESH",
+      "meshOrGroupName": "Vitals_SpO2_ECG_Monitor",
+      "layerGroup": "appliances_instruments",
+      "procedure": "oral-sedation",
+      "labelEn": "Vital Signs & SpO2 Monitor",
+      "labelTa": "உயிர் அறிகுறி கண்காணிப்பு",
+      "descriptionEn": "Vital Signs & SpO2 Monitor within the Moderate Oral Conscious Sedation anatomical scene (Patient Head/Airway & Dental Operatory Monitoring Context).",
+      "descriptionTa": "வாய்வழி மயக்க மாத்திரை சிகிச்சை (Moderate Oral Conscious Sedation) சிகிச்சை மாதிரியில் உள்ள உயிர் அறிகுறி கண்காணிப்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        4.002,
+        0.022,
+        -0.193
+      ],
+      "cameraPosition": [
+        5.4,
+        0.82,
+        2.21
+      ],
+      "cameraTarget": [
+        4.002,
+        0.022,
+        -0.193
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Patent_Upper_Airway_Pharynx",
+      "targetType": "MESH",
+      "meshOrGroupName": "Patent_Upper_Airway_Pharynx",
+      "layerGroup": "dental_anatomy",
+      "procedure": "oral-sedation",
+      "labelEn": "Patent Conscious Airway",
+      "labelTa": "சுயநினைவு சுவாசப் பாதை",
+      "descriptionEn": "Patent Conscious Airway within the Moderate Oral Conscious Sedation anatomical scene (Patient Head/Airway & Dental Operatory Monitoring Context).",
+      "descriptionTa": "வாய்வழி மயக்க மாத்திரை சிகிச்சை (Moderate Oral Conscious Sedation) சிகிச்சை மாதிரியில் உள்ள சுயநினைவு சுவாசப் பாதை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.348,
+        0.158,
+        -1.158
+      ],
+      "cameraPosition": [
+        1.05,
+        0.96,
+        1.24
+      ],
+      "cameraTarget": [
+        -0.348,
+        0.158,
+        -1.158
+      ]
+    }
+  ]
+}

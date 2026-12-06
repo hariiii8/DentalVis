@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 16,
+  "procedureSlug": "direct-composite-bonding",
+  "clinicalCode": "REST-BND-01",
+  "category": "restorative",
+  "department": "Restorative Dentistry",
+  "titleEn": "Direct Composite Bonding",
+  "titleTa": "பல் நிற காம்போசிட் பிணைப்பு சீரமைப்பு (Composite Bonding)",
+  "jawScope": "Anterior Maxillary Jaw Segment (Central & Lateral Incisors)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      5.105,
+      3.002,
+      2.182
+    ],
+    "boundingBoxDimensionsMm": [
+      51.1,
+      30.0,
+      21.8
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      -0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-16-direct-composite-bonding.glb",
+    "glbRelativePath": "models/procedure-16-direct-composite-bonding.glb",
+    "webPublicPath": "/models/procedure-16-direct-composite-bonding.glb",
+    "sourceLabGlbPath": "models/restorative/direct-composite-bonding.glb",
+    "previewImage": "previews/direct-composite-bonding-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        1.0,
+        0.4,
+        6.4
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": true,
+    "blendMaterials": [
+      "Mat_Clear_Aligner_Polymer"
+    ],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Composite_Incisal_Bonding_21",
+      "targetType": "MESH",
+      "meshOrGroupName": "Composite_Incisal_Bonding_21",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "direct-composite-bonding",
+      "labelEn": "Layered Composite Bonding",
+      "labelTa": "அழகியல் காம்போசிட் ஒட்டுதல்",
+      "descriptionEn": "Layered Composite Bonding within the Direct Composite Bonding anatomical scene (Anterior Maxillary Jaw Segment (Central & Lateral Incisors)).",
+      "descriptionTa": "பல் நிற காம்போசிட் பிணைப்பு சீரமைப்பு (Composite Bonding) சிகிச்சை மாதிரியில் உள்ள அழகியல் காம்போசிட் ஒட்டுதல் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.574,
+        -1.169,
+        0.374
+      ],
+      "cameraPosition": [
+        1.97,
+        -0.37,
+        2.77
+      ],
+      "cameraTarget": [
+        0.574,
+        -1.169,
+        0.374
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Celluloid_Matrix_Strip",
+      "targetType": "MESH",
+      "meshOrGroupName": "Celluloid_Matrix_Strip",
+      "layerGroup": "dental_anatomy",
+      "procedure": "direct-composite-bonding",
+      "labelEn": "Mylar Matrix Strip",
+      "labelTa": "பிரிப்புப் பட்டை",
+      "descriptionEn": "Mylar Matrix Strip within the Direct Composite Bonding anatomical scene (Anterior Maxillary Jaw Segment (Central & Lateral Incisors)).",
+      "descriptionTa": "பல் நிற காம்போசிட் பிணைப்பு சீரமைப்பு (Composite Bonding) சிகிச்சை மாதிரியில் உள்ள பிரிப்புப் பட்டை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.847,
+        -0.815,
+        0.314
+      ],
+      "cameraPosition": [
+        2.25,
+        -0.02,
+        2.71
+      ],
+      "cameraTarget": [
+        0.847,
+        -0.815,
+        0.314
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Prepared_Incisor_21_Crown_Enamel",
+      "targetType": "MESH",
+      "meshOrGroupName": "Prepared_Incisor_21_Crown_Enamel",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "direct-composite-bonding",
+      "labelEn": "Beveled Enamel Margin (#21)",
+      "labelTa": "சீரமைக்கப்பட்ட பல் விளிம்பு",
+      "descriptionEn": "Beveled Enamel Margin (#21) within the Direct Composite Bonding anatomical scene (Anterior Maxillary Jaw Segment (Central & Lateral Incisors)).",
+      "descriptionTa": "பல் நிற காம்போசிட் பிணைப்பு சீரமைப்பு (Composite Bonding) சிகிச்சை மாதிரியில் உள்ள சீரமைக்கப்பட்ட பல் விளிம்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.44,
+        -0.741,
+        0.417
+      ],
+      "cameraPosition": [
+        1.84,
+        0.06,
+        2.82
+      ],
+      "cameraTarget": [
+        0.44,
+        -0.741,
+        0.417
+      ]
+    }
+  ]
+}

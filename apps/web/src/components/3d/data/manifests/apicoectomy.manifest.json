@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 19,
+  "procedureSlug": "apicoectomy",
+  "clinicalCode": "ENDO-API-01",
+  "category": "endodontics",
+  "department": "Endodontics – Root Canal Treatments",
+  "titleEn": "Apicoectomy (Root-End Microsurgery)",
+  "titleTa": "வேர் முனை நுண் அறுவை சிகிச்சை (Apicoectomy)",
+  "jawScope": "Anterior Maxillary Jaw Segment (Incisor-Canine bone block)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      5.105,
+      3.002,
+      2.456
+    ],
+    "boundingBoxDimensionsMm": [
+      51.1,
+      30.0,
+      24.6
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      -0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-19-apicoectomy.glb",
+    "glbRelativePath": "models/procedure-19-apicoectomy.glb",
+    "webPublicPath": "/models/procedure-19-apicoectomy.glb",
+    "sourceLabGlbPath": "models/endodontics/apicoectomy.glb",
+    "previewImage": "previews/apicoectomy-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "B",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        1.2,
+        0.8,
+        6.6
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "MTA_Retrograde_Root_Fill",
+      "targetType": "MESH",
+      "meshOrGroupName": "MTA_Retrograde_Root_Fill",
+      "layerGroup": "dental_anatomy",
+      "procedure": "apicoectomy",
+      "labelEn": "MTA Root-End Retro-Fill",
+      "labelTa": "வேர் முனை MTA அடைப்பு",
+      "descriptionEn": "MTA Root-End Retro-Fill within the Apicoectomy (Root-End Microsurgery) anatomical scene (Anterior Maxillary Jaw Segment (Incisor-Canine bone block)).",
+      "descriptionTa": "வேர் முனை நுண் அறுவை சிகிச்சை (Apicoectomy) சிகிச்சை மாதிரியில் உள்ள வேர் முனை MTA அடைப்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.454,
+        0.852,
+        0.344
+      ],
+      "cameraPosition": [
+        1.85,
+        1.65,
+        2.74
+      ],
+      "cameraTarget": [
+        0.454,
+        0.852,
+        0.344
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Reflected_Mucoperiosteal_Flap",
+      "targetType": "MESH",
+      "meshOrGroupName": "Reflected_Mucoperiosteal_Flap",
+      "layerGroup": "periodontium_soft_tissue",
+      "procedure": "apicoectomy",
+      "labelEn": "Reflected Gingival Flap",
+      "labelTa": "விலக்கப்பட்ட ஈறு மடிப்பு",
+      "descriptionEn": "Reflected Gingival Flap within the Apicoectomy (Root-End Microsurgery) anatomical scene (Anterior Maxillary Jaw Segment (Incisor-Canine bone block)).",
+      "descriptionTa": "வேர் முனை நுண் அறுவை சிகிச்சை (Apicoectomy) சிகிச்சை மாதிரியில் உள்ள விலக்கப்பட்ட ஈறு மடிப்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.55,
+        0.096,
+        0.787
+      ],
+      "cameraPosition": [
+        1.95,
+        0.9,
+        3.19
+      ],
+      "cameraTarget": [
+        0.55,
+        0.096,
+        0.787
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Osteotomy_Bony_Crypt",
+      "targetType": "MESH",
+      "meshOrGroupName": "Osteotomy_Bony_Crypt",
+      "layerGroup": "pulp_neurovascular_pathology",
+      "procedure": "apicoectomy",
+      "labelEn": "Apical Osteotomy Window",
+      "labelTa": "வேர் முனை எலும்பு சாளரம்",
+      "descriptionEn": "Apical Osteotomy Window within the Apicoectomy (Root-End Microsurgery) anatomical scene (Anterior Maxillary Jaw Segment (Incisor-Canine bone block)).",
+      "descriptionTa": "வேர் முனை நுண் அறுவை சிகிச்சை (Apicoectomy) சிகிச்சை மாதிரியில் உள்ள வேர் முனை எலும்பு சாளரம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.433,
+        0.954,
+        0.247
+      ],
+      "cameraPosition": [
+        1.83,
+        1.75,
+        2.65
+      ],
+      "cameraTarget": [
+        0.433,
+        0.954,
+        0.247
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Alveolar_Bone_Cortical",
+      "targetType": "MESH",
+      "meshOrGroupName": "Alveolar_Bone_Cortical",
+      "layerGroup": "alveolar_bone",
+      "procedure": "apicoectomy",
+      "labelEn": "Maxillary Alveolar Bone",
+      "labelTa": "மேல் தாடை எலும்பு",
+      "descriptionEn": "Maxillary Alveolar Bone within the Apicoectomy (Root-End Microsurgery) anatomical scene (Anterior Maxillary Jaw Segment (Incisor-Canine bone block)).",
+      "descriptionTa": "வேர் முனை நுண் அறுவை சிகிச்சை (Apicoectomy) சிகிச்சை மாதிரியில் உள்ள மேல் தாடை எலும்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.006,
+        0.655,
+        -0.132
+      ],
+      "cameraPosition": [
+        1.39,
+        1.45,
+        2.27
+      ],
+      "cameraTarget": [
+        -0.006,
+        0.655,
+        -0.132
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 32,
+  "procedureSlug": "removable-partial-dentures",
+  "clinicalCode": "PROS-RPD-01",
+  "category": "prosthodontics",
+  "department": "Prosthodontics – Dental Prosthetics",
+  "titleEn": "Removable Partial Dentures",
+  "titleTa": "பகுதி செயற்கைப் பல் வரிசை (Removable Partial Dentures)",
+  "jawScope": "Complete Mandibular Arch (Kennedy Class I/II partial edentulism)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      7.523,
+      3.218,
+      4.617
+    ],
+    "boundingBoxDimensionsMm": [
+      75.2,
+      32.2,
+      46.2
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-32-removable-partial-dentures.glb",
+    "glbRelativePath": "models/procedure-32-removable-partial-dentures.glb",
+    "webPublicPath": "/models/procedure-32-removable-partial-dentures.glb",
+    "sourceLabGlbPath": "models/prosthodontics/removable-partial-dentures.glb",
+    "previewImage": "previews/removable-partial-dentures-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        3.6,
+        5.8,
+        6.4
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "CoCr_Lingual_Bar_Connector",
+      "targetType": "MESH",
+      "meshOrGroupName": "CoCr_Lingual_Bar_Connector",
+      "layerGroup": "dental_anatomy",
+      "procedure": "removable-partial-dentures",
+      "labelEn": "Cast Co-Cr Lingual Bar",
+      "labelTa": "உலோக இணைப்புப் பட்டை",
+      "descriptionEn": "Cast Co-Cr Lingual Bar within the Removable Partial Dentures anatomical scene (Complete Mandibular Arch (Kennedy Class I/II partial edentulism)).",
+      "descriptionTa": "பகுதி செயற்கைப் பல் வரிசை (Removable Partial Dentures) சிகிச்சை மாதிரியில் உள்ள உலோக இணைப்புப் பட்டை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        0.363,
+        0.631
+      ],
+      "cameraPosition": [
+        1.4,
+        1.16,
+        3.03
+      ],
+      "cameraTarget": [
+        0.002,
+        0.363,
+        0.631
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "RPD_Cast_Framework",
+      "targetType": "GROUP",
+      "meshOrGroupName": "RPD_Cast_Framework",
+      "layerGroup": "appliances_instruments",
+      "procedure": "removable-partial-dentures",
+      "labelEn": "Retentive Clasps & Rests",
+      "labelTa": "பற்களில் பிடிக்கும் கொக்கிகள்",
+      "descriptionEn": "Retentive Clasps & Rests within the Removable Partial Dentures anatomical scene (Complete Mandibular Arch (Kennedy Class I/II partial edentulism)).",
+      "descriptionTa": "பகுதி செயற்கைப் பல் வரிசை (Removable Partial Dentures) சிகிச்சை மாதிரியில் உள்ள பற்களில் பிடிக்கும் கொக்கிகள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        0.422,
+        0.655
+      ],
+      "cameraPosition": [
+        1.4,
+        1.22,
+        3.06
+      ],
+      "cameraTarget": [
+        0.002,
+        0.422,
+        0.655
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "RPD_Acrylic_Saddles",
+      "targetType": "GROUP",
+      "meshOrGroupName": "RPD_Acrylic_Saddles",
+      "layerGroup": "dental_anatomy",
+      "procedure": "removable-partial-dentures",
+      "labelEn": "Acrylic Saddle Bases",
+      "labelTa": "அக்ரிலிக் ஈறு அடித்தளம்",
+      "descriptionEn": "Acrylic Saddle Bases within the Removable Partial Dentures anatomical scene (Complete Mandibular Arch (Kennedy Class I/II partial edentulism)).",
+      "descriptionTa": "பகுதி செயற்கைப் பல் வரிசை (Removable Partial Dentures) சிகிச்சை மாதிரியில் உள்ள அக்ரிலிக் ஈறு அடித்தளம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.001,
+        0.586,
+        -0.84
+      ],
+      "cameraPosition": [
+        1.4,
+        1.39,
+        1.56
+      ],
+      "cameraTarget": [
+        0.001,
+        0.586,
+        -0.84
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "RPD_Prosthetic_Teeth",
+      "targetType": "GROUP",
+      "meshOrGroupName": "RPD_Prosthetic_Teeth",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "removable-partial-dentures",
+      "labelEn": "Replacement Posterior Teeth",
+      "labelTa": "பின்புற செயற்கை பற்கள்",
+      "descriptionEn": "Replacement Posterior Teeth within the Removable Partial Dentures anatomical scene (Complete Mandibular Arch (Kennedy Class I/II partial edentulism)).",
+      "descriptionTa": "பகுதி செயற்கைப் பல் வரிசை (Removable Partial Dentures) சிகிச்சை மாதிரியில் உள்ள பின்புற செயற்கை பற்கள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.001,
+        1.17,
+        -0.831
+      ],
+      "cameraPosition": [
+        1.4,
+        1.97,
+        1.57
+      ],
+      "cameraTarget": [
+        0.001,
+        1.17,
+        -0.831
+      ]
+    }
+  ]
+}

@@ -84,15 +84,19 @@ export function SceneEnvironment({ bounds }: SceneEnvironmentProps) {
         />
       </Environment>
 
-      {/* Soft grounding shadow scaled to model bounds */}
-      <ContactShadows
-        position={[0, shadowY, 0]}
-        opacity={0.28}
-        scale={shadowScale}
-        blur={2.4}
-        far={Math.max(6, shadowScale * 0.6)}
-        color="#145B59"
-      />
+      {/* Soft grounding shadow baked cleanly once the model bounds are ready */}
+      {bounds && (
+        <ContactShadows
+          position={[0, shadowY, 0]}
+          opacity={0.28}
+          scale={shadowScale}
+          blur={2.4}
+          frames={1}
+          resolution={256}
+          far={Math.max(6, shadowScale * 0.6)}
+          color="#145B59"
+        />
+      )}
     </>
   );
 }

@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 21,
+  "procedureSlug": "gingival-flap-surgery",
+  "clinicalCode": "PERIO-FLP-01",
+  "category": "periodontics",
+  "department": "Periodontics – Gum Treatments",
+  "titleEn": "Gingival Flap Surgery",
+  "titleTa": "ஈறு மடல் அறுவை சிகிச்சை (Flap Surgery)",
+  "jawScope": "Posterior Partial Mandibular Jaw (Periodontal quadrant)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      3.149,
+      3.179,
+      4.406
+    ],
+    "boundingBoxDimensionsMm": [
+      31.5,
+      31.8,
+      44.1
+    ],
+    "boundingBoxCenter": [
+      -0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-21-gingival-flap-surgery.glb",
+    "glbRelativePath": "models/procedure-21-gingival-flap-surgery.glb",
+    "webPublicPath": "/models/procedure-21-gingival-flap-surgery.glb",
+    "sourceLabGlbPath": "models/periodontics/gingival-flap-surgery.glb",
+    "previewImage": "previews/gingival-flap-surgery-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        5.4,
+        1.8,
+        2.4
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Reflected_Mucoperiosteal_Flap",
+      "targetType": "MESH",
+      "meshOrGroupName": "Reflected_Mucoperiosteal_Flap",
+      "layerGroup": "periodontium_soft_tissue",
+      "procedure": "gingival-flap-surgery",
+      "labelEn": "Reflected Gingival Flap",
+      "labelTa": "விலக்கப்பட்ட ஈறு மடிப்பு",
+      "descriptionEn": "Reflected Gingival Flap within the Gingival Flap Surgery anatomical scene (Posterior Partial Mandibular Jaw (Periodontal quadrant)).",
+      "descriptionTa": "ஈறு மடல் அறுவை சிகிச்சை (Flap Surgery) சிகிச்சை மாதிரியில் உள்ள விலக்கப்பட்ட ஈறு மடிப்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        1.092,
+        -0.06,
+        -0.299
+      ],
+      "cameraPosition": [
+        2.49,
+        0.74,
+        2.1
+      ],
+      "cameraTarget": [
+        1.092,
+        -0.06,
+        -0.299
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Alveolar_Bone_Cortical",
+      "targetType": "MESH",
+      "meshOrGroupName": "Alveolar_Bone_Cortical",
+      "layerGroup": "alveolar_bone",
+      "procedure": "gingival-flap-surgery",
+      "labelEn": "Debrided Infrabony Defect",
+      "labelTa": "சுத்தம் செய்யப்பட்ட எலும்புப் பள்ளம்",
+      "descriptionEn": "Debrided Infrabony Defect within the Gingival Flap Surgery anatomical scene (Posterior Partial Mandibular Jaw (Periodontal quadrant)).",
+      "descriptionTa": "ஈறு மடல் அறுவை சிகிச்சை (Flap Surgery) சிகிச்சை மாதிரியில் உள்ள சுத்தம் செய்யப்பட்ட எலும்புப் பள்ளம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.076,
+        -0.633,
+        -0.076
+      ],
+      "cameraPosition": [
+        1.48,
+        0.17,
+        2.32
+      ],
+      "cameraTarget": [
+        0.076,
+        -0.633,
+        -0.076
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Surgical_Sutures",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Surgical_Sutures",
+      "layerGroup": "dental_anatomy",
+      "procedure": "gingival-flap-surgery",
+      "labelEn": "Microsurgical Sutures",
+      "labelTa": "அறுவை சிகிச்சை தையல்கள்",
+      "descriptionEn": "Microsurgical Sutures within the Gingival Flap Surgery anatomical scene (Posterior Partial Mandibular Jaw (Periodontal quadrant)).",
+      "descriptionTa": "ஈறு மடல் அறுவை சிகிச்சை (Flap Surgery) சிகிச்சை மாதிரியில் உள்ள அறுவை சிகிச்சை தையல்கள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        1.016,
+        0.34,
+        -0.334
+      ],
+      "cameraPosition": [
+        2.42,
+        1.14,
+        2.07
+      ],
+      "cameraTarget": [
+        1.016,
+        0.34,
+        -0.334
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 25,
+  "procedureSlug": "socket-preservation-bone-graft",
+  "clinicalCode": "OMFS-SCK-01",
+  "category": "oral-surgery",
+  "department": "Oral & Maxillofacial Surgery",
+  "titleEn": "Socket Preservation & Bone Grafting",
+  "titleTa": "பல் எடுத்த பின் எலும்பு பாதுகாப்பு ஒட்டு (Socket Preservation)",
+  "jawScope": "Posterior Partial Mandibular Jaw (Extraction site + adjacent teeth)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      3.149,
+      3.179,
+      4.406
+    ],
+    "boundingBoxDimensionsMm": [
+      31.5,
+      31.8,
+      44.1
+    ],
+    "boundingBoxCenter": [
+      -0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-25-socket-preservation-bone-graft.glb",
+    "glbRelativePath": "models/procedure-25-socket-preservation-bone-graft.glb",
+    "webPublicPath": "/models/procedure-25-socket-preservation-bone-graft.glb",
+    "sourceLabGlbPath": "models/oral-surgery/socket-preservation-bone-graft.glb",
+    "previewImage": "previews/socket-preservation-bone-graft-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        5.2,
+        2.4,
+        2.4
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": true,
+    "blendMaterials": [
+      "Mat_Collagen_Membrane"
+    ],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Particulate_Bone_Graft",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Particulate_Bone_Graft",
+      "layerGroup": "alveolar_bone",
+      "procedure": "socket-preservation-bone-graft",
+      "labelEn": "Particulate Bone Allograft",
+      "labelTa": "எலும்பு ஒட்டுத் துகள்கள்",
+      "descriptionEn": "Particulate Bone Allograft within the Socket Preservation & Bone Grafting anatomical scene (Posterior Partial Mandibular Jaw (Extraction site + adjacent teeth)).",
+      "descriptionTa": "பல் எடுத்த பின் எலும்பு பாதுகாப்பு ஒட்டு (Socket Preservation) சிகிச்சை மாதிரியில் உள்ள எலும்பு ஒட்டுத் துகள்கள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.514,
+        -0.154,
+        -0.494
+      ],
+      "cameraPosition": [
+        1.91,
+        0.65,
+        1.91
+      ],
+      "cameraTarget": [
+        0.514,
+        -0.154,
+        -0.494
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Collagen_Barrier_Membrane",
+      "targetType": "MESH",
+      "meshOrGroupName": "Collagen_Barrier_Membrane",
+      "layerGroup": "alveolar_bone",
+      "procedure": "socket-preservation-bone-graft",
+      "labelEn": "Resorbable Collagen Membrane",
+      "labelTa": "கொலாஜன் பாதுகாப்பு சவ்வு",
+      "descriptionEn": "Resorbable Collagen Membrane within the Socket Preservation & Bone Grafting anatomical scene (Posterior Partial Mandibular Jaw (Extraction site + adjacent teeth)).",
+      "descriptionTa": "பல் எடுத்த பின் எலும்பு பாதுகாப்பு ஒட்டு (Socket Preservation) சிகிச்சை மாதிரியில் உள்ள கொலாஜன் பாதுகாப்பு சவ்வு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.528,
+        0.48,
+        -0.556
+      ],
+      "cameraPosition": [
+        1.93,
+        1.28,
+        1.84
+      ],
+      "cameraTarget": [
+        0.528,
+        0.48,
+        -0.556
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Surgical_Sutures",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Surgical_Sutures",
+      "layerGroup": "dental_anatomy",
+      "procedure": "socket-preservation-bone-graft",
+      "labelEn": "Figure-8 Retention Sutures",
+      "labelTa": "குறுக்கு தையல்கள்",
+      "descriptionEn": "Figure-8 Retention Sutures within the Socket Preservation & Bone Grafting anatomical scene (Posterior Partial Mandibular Jaw (Extraction site + adjacent teeth)).",
+      "descriptionTa": "பல் எடுத்த பின் எலும்பு பாதுகாப்பு ஒட்டு (Socket Preservation) சிகிச்சை மாதிரியில் உள்ள குறுக்கு தையல்கள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.528,
+        0.573,
+        -0.556
+      ],
+      "cameraPosition": [
+        1.93,
+        1.37,
+        1.84
+      ],
+      "cameraTarget": [
+        0.528,
+        0.573,
+        -0.556
+      ]
+    }
+  ]
+}

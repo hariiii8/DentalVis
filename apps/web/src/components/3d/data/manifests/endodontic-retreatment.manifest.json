@@ -1,0 +1,222 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 18,
+  "procedureSlug": "endodontic-retreatment",
+  "clinicalCode": "ENDO-RET-01",
+  "category": "endodontics",
+  "department": "Endodontics – Root Canal Treatments",
+  "titleEn": "Endodontic Retreatment",
+  "titleTa": "மறு வேர் கால்வாய் சிகிச்சை (Root Canal Retreatment)",
+  "jawScope": "Posterior Partial Mandibular Jaw (4-tooth quadrant)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      3.149,
+      3.323,
+      4.406
+    ],
+    "boundingBoxDimensionsMm": [
+      31.5,
+      33.2,
+      44.1
+    ],
+    "boundingBoxCenter": [
+      -0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-18-endodontic-retreatment.glb",
+    "glbRelativePath": "models/procedure-18-endodontic-retreatment.glb",
+    "webPublicPath": "/models/procedure-18-endodontic-retreatment.glb",
+    "sourceLabGlbPath": "models/endodontics/endodontic-retreatment.glb",
+    "previewImage": "previews/endodontic-retreatment-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        5.2,
+        1.8,
+        2.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Retreatment_Rotary_File",
+      "targetType": "MESH",
+      "meshOrGroupName": "Retreatment_Rotary_File",
+      "layerGroup": "appliances_instruments",
+      "procedure": "endodontic-retreatment",
+      "labelEn": "Retreatment Rotary File",
+      "labelTa": "மறுசிகிச்சை சுழல் கருவி",
+      "descriptionEn": "Retreatment Rotary File within the Endodontic Retreatment anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "மறு வேர் கால்வாய் சிகிச்சை (Root Canal Retreatment) சிகிச்சை மாதிரியில் உள்ள மறுசிகிச்சை சுழல் கருவி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.633,
+        0.366,
+        -0.716
+      ],
+      "cameraPosition": [
+        2.03,
+        1.17,
+        1.68
+      ],
+      "cameraTarget": [
+        0.633,
+        0.366,
+        -0.716
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Defective_Short_Gutta_Percha",
+      "targetType": "MESH",
+      "meshOrGroupName": "Defective_Short_Gutta_Percha",
+      "layerGroup": "appliances_instruments",
+      "procedure": "endodontic-retreatment",
+      "labelEn": "Short Failed Gutta-Percha",
+      "labelTa": "குறைபாடுள்ள பழைய நிரப்புதல்",
+      "descriptionEn": "Short Failed Gutta-Percha within the Endodontic Retreatment anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "மறு வேர் கால்வாய் சிகிச்சை (Root Canal Retreatment) சிகிச்சை மாதிரியில் உள்ள குறைபாடுள்ள பழைய நிரப்புதல் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.447,
+        0.142,
+        -0.306
+      ],
+      "cameraPosition": [
+        1.85,
+        0.94,
+        2.09
+      ],
+      "cameraTarget": [
+        0.447,
+        0.142,
+        -0.306
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Persistent_Periapical_Granuloma",
+      "targetType": "MESH",
+      "meshOrGroupName": "Persistent_Periapical_Granuloma",
+      "layerGroup": "pulp_neurovascular_pathology",
+      "procedure": "endodontic-retreatment",
+      "labelEn": "Persistent Apical Lesion",
+      "labelTa": "தொடரும் வேர் முனை கட்டி",
+      "descriptionEn": "Persistent Apical Lesion within the Endodontic Retreatment anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "மறு வேர் கால்வாய் சிகிச்சை (Root Canal Retreatment) சிகிச்சை மாதிரியில் உள்ள தொடரும் வேர் முனை கட்டி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.424,
+        -0.984,
+        -0.232
+      ],
+      "cameraPosition": [
+        1.82,
+        -0.18,
+        2.17
+      ],
+      "cameraTarget": [
+        0.424,
+        -0.984,
+        -0.232
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Alveolar_Bone_Cortical",
+      "targetType": "MESH",
+      "meshOrGroupName": "Alveolar_Bone_Cortical",
+      "layerGroup": "alveolar_bone",
+      "procedure": "endodontic-retreatment",
+      "labelEn": "Jawbone Window",
+      "labelTa": "தாடை எலும்பு சாளரம்",
+      "descriptionEn": "Jawbone Window within the Endodontic Retreatment anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "மறு வேர் கால்வாய் சிகிச்சை (Root Canal Retreatment) சிகிச்சை மாதிரியில் உள்ள தாடை எலும்பு சாளரம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.055,
+        -0.705,
+        -0.086
+      ],
+      "cameraPosition": [
+        1.46,
+        0.09,
+        2.31
+      ],
+      "cameraTarget": [
+        0.055,
+        -0.705,
+        -0.086
+      ]
+    },
+    {
+      "id": "struct-05",
+      "order": 5,
+      "highlightTarget": "Inferior_Alveolar_Nerve",
+      "targetType": "MESH",
+      "meshOrGroupName": "Inferior_Alveolar_Nerve",
+      "layerGroup": "pulp_neurovascular_pathology",
+      "procedure": "endodontic-retreatment",
+      "labelEn": "Inferior Alveolar Nerve",
+      "labelTa": "கீழ்த்தாடை நரம்பு",
+      "descriptionEn": "Inferior Alveolar Nerve within the Endodontic Retreatment anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "மறு வேர் கால்வாய் சிகிச்சை (Root Canal Retreatment) சிகிச்சை மாதிரியில் உள்ள கீழ்த்தாடை நரம்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.16,
+        -1.2,
+        -0.015
+      ],
+      "cameraPosition": [
+        1.56,
+        -0.4,
+        2.39
+      ],
+      "cameraTarget": [
+        0.16,
+        -1.2,
+        -0.015
+      ]
+    }
+  ]
+}

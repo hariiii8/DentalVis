@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 12,
+  "procedureSlug": "topical-fluoride-treatment",
+  "clinicalCode": "PREV-FLU-01",
+  "category": "other",
+  "department": "Preventive Dental Treatments",
+  "titleEn": "Topical Fluoride Treatment",
+  "titleTa": "மேற்பரப்பு ஃப்ளூரைடு சிகிச்சை (Topical Fluoride)",
+  "jawScope": "Anterior Maxillary Jaw Segment (6 teeth)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      4.43,
+      2.802,
+      2.595
+    ],
+    "boundingBoxDimensionsMm": [
+      44.3,
+      28.0,
+      25.9
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-12-topical-fluoride-treatment.glb",
+    "glbRelativePath": "models/procedure-12-topical-fluoride-treatment.glb",
+    "webPublicPath": "/models/procedure-12-topical-fluoride-treatment.glb",
+    "sourceLabGlbPath": "models/other/topical-fluoride-treatment.glb",
+    "previewImage": "previews/topical-fluoride-treatment-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "B",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        1.8,
+        0.6,
+        5.4
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": true,
+    "blendMaterials": [
+      "Mat_Fluoride_Varnish"
+    ],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Fluoride_Varnish_Coat_21",
+      "targetType": "MESH",
+      "meshOrGroupName": "Fluoride_Varnish_Coat_21",
+      "layerGroup": "dental_anatomy",
+      "procedure": "topical-fluoride-treatment",
+      "labelEn": "5% Sodium Fluoride Varnish Glaze",
+      "labelTa": "புளோரைடு பாதுகாப்பு பூச்சு",
+      "descriptionEn": "5% Sodium Fluoride Varnish Glaze within the Topical Fluoride Treatment anatomical scene (Anterior Maxillary Jaw Segment (6 teeth)).",
+      "descriptionTa": "மேற்பரப்பு ஃப்ளூரைடு சிகிச்சை (Topical Fluoride) சிகிச்சை மாதிரியில் உள்ள புளோரைடு பாதுகாப்பு பூச்சு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.202,
+        -0.674,
+        0.465
+      ],
+      "cameraPosition": [
+        1.6,
+        0.13,
+        2.86
+      ],
+      "cameraTarget": [
+        0.202,
+        -0.674,
+        0.465
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Microbrush_Applicator",
+      "targetType": "MESH",
+      "meshOrGroupName": "Microbrush_Applicator",
+      "layerGroup": "dental_anatomy",
+      "procedure": "topical-fluoride-treatment",
+      "labelEn": "Microbrush Applicator",
+      "labelTa": "மருந்து பூசும் பிரஷ்",
+      "descriptionEn": "Microbrush Applicator within the Topical Fluoride Treatment anatomical scene (Anterior Maxillary Jaw Segment (6 teeth)).",
+      "descriptionTa": "மேற்பரப்பு ஃப்ளூரைடு சிகிச்சை (Topical Fluoride) சிகிச்சை மாதிரியில் உள்ள மருந்து பூசும் பிரஷ் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.955,
+        -0.789,
+        0.927
+      ],
+      "cameraPosition": [
+        2.36,
+        0.01,
+        3.33
+      ],
+      "cameraTarget": [
+        0.955,
+        -0.789,
+        0.927
+      ]
+    }
+  ]
+}

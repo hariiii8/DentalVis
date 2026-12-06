@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 17,
+  "procedureSlug": "pulp-capping",
+  "clinicalCode": "REST-PCP-01",
+  "category": "restorative",
+  "department": "Restorative Dentistry",
+  "titleEn": "Direct & Indirect Pulp Capping",
+  "titleTa": "நரம்பு பாதுகாப்பு சிகிச்சை (Direct & Indirect Pulp Capping)",
+  "jawScope": "Posterior Partial Mandibular Jaw (Molar cross-section)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      2.705,
+      2.979,
+      3.912
+    ],
+    "boundingBoxDimensionsMm": [
+      27.1,
+      29.8,
+      39.1
+    ],
+    "boundingBoxCenter": [
+      -0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-17-pulp-capping.glb",
+    "glbRelativePath": "models/procedure-17-pulp-capping.glb",
+    "webPublicPath": "/models/procedure-17-pulp-capping.glb",
+    "sourceLabGlbPath": "models/restorative/pulp-capping.glb",
+    "previewImage": "previews/pulp-capping-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        5.2,
+        1.8,
+        2.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "MTA_Bioactive_Pulp_Cap",
+      "targetType": "MESH",
+      "meshOrGroupName": "MTA_Bioactive_Pulp_Cap",
+      "layerGroup": "pulp_neurovascular_pathology",
+      "procedure": "pulp-capping",
+      "labelEn": "Bioactive MTA Pulp Liner",
+      "labelTa": "உயிர்-செயல்பாட்டு MTA அடுக்கு",
+      "descriptionEn": "Bioactive MTA Pulp Liner within the Direct & Indirect Pulp Capping anatomical scene (Posterior Partial Mandibular Jaw (Molar cross-section)).",
+      "descriptionTa": "நரம்பு பாதுகாப்பு சிகிச்சை (Direct & Indirect Pulp Capping) சிகிச்சை மாதிரியில் உள்ள உயிர்-செயல்பாட்டு MTA அடுக்கு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.388,
+        0.94,
+        -0.272
+      ],
+      "cameraPosition": [
+        1.79,
+        1.74,
+        2.13
+      ],
+      "cameraTarget": [
+        0.388,
+        0.94,
+        -0.272
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Vital_Dental_Pulp",
+      "targetType": "MESH",
+      "meshOrGroupName": "Vital_Dental_Pulp",
+      "layerGroup": "pulp_neurovascular_pathology",
+      "procedure": "pulp-capping",
+      "labelEn": "Vital Pulp Chamber",
+      "labelTa": "உயிருள்ள பல் கூழ்",
+      "descriptionEn": "Vital Pulp Chamber within the Direct & Indirect Pulp Capping anatomical scene (Posterior Partial Mandibular Jaw (Molar cross-section)).",
+      "descriptionTa": "நரம்பு பாதுகாப்பு சிகிச்சை (Direct & Indirect Pulp Capping) சிகிச்சை மாதிரியில் உள்ள உயிருள்ள பல் கூழ் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.324,
+        0.75,
+        -0.301
+      ],
+      "cameraPosition": [
+        1.72,
+        1.55,
+        2.1
+      ],
+      "cameraTarget": [
+        0.324,
+        0.75,
+        -0.301
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Composite_Protective_Seal",
+      "targetType": "MESH",
+      "meshOrGroupName": "Composite_Protective_Seal",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "pulp-capping",
+      "labelEn": "Protective Composite Seal",
+      "labelTa": "பாதுகாப்பு காம்போசிட் மேல் மூடி",
+      "descriptionEn": "Protective Composite Seal within the Direct & Indirect Pulp Capping anatomical scene (Posterior Partial Mandibular Jaw (Molar cross-section)).",
+      "descriptionTa": "நரம்பு பாதுகாப்பு சிகிச்சை (Direct & Indirect Pulp Capping) சிகிச்சை மாதிரியில் உள்ள பாதுகாப்பு காம்போசிட் மேல் மூடி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.388,
+        1.1,
+        -0.272
+      ],
+      "cameraPosition": [
+        1.79,
+        1.9,
+        2.13
+      ],
+      "cameraTarget": [
+        0.388,
+        1.1,
+        -0.272
+      ]
+    }
+  ]
+}

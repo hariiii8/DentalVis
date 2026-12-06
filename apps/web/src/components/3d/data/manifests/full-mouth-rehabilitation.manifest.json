@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 33,
+  "procedureSlug": "full-mouth-rehabilitation",
+  "clinicalCode": "PROS-FMR-01",
+  "category": "prosthodontics",
+  "department": "Prosthodontics – Dental Prosthetics",
+  "titleEn": "Full-Mouth Rehabilitation",
+  "titleTa": "முழு வாய் மறுசீரமைப்பு (Full-Mouth Rehabilitation)",
+  "jawScope": "Complete Dual Dental Arches (Upper & Lower Jaws, 28 teeth)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      7.98,
+      5.146,
+      4.813
+    ],
+    "boundingBoxDimensionsMm": [
+      79.8,
+      51.5,
+      48.1
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-33-full-mouth-rehabilitation.glb",
+    "glbRelativePath": "models/procedure-33-full-mouth-rehabilitation.glb",
+    "webPublicPath": "/models/procedure-33-full-mouth-rehabilitation.glb",
+    "sourceLabGlbPath": "models/prosthodontics/full-mouth-rehabilitation.glb",
+    "previewImage": "previews/full-mouth-rehabilitation-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        2.6,
+        1.4,
+        11.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Restored_Left_Quadrants",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Restored_Left_Quadrants",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "full-mouth-rehabilitation",
+      "labelEn": "Restored VDO Ceramic Crowns",
+      "labelTa": "மறுசீரமைக்கப்பட்ட செராமிக் பற்கள்",
+      "descriptionEn": "Restored VDO Ceramic Crowns within the Full-Mouth Rehabilitation anatomical scene (Complete Dual Dental Arches (Upper & Lower Jaws, 28 teeth)).",
+      "descriptionTa": "முழு வாய் மறுசீரமைப்பு (Full-Mouth Rehabilitation) சிகிச்சை மாதிரியில் உள்ள மறுசீரமைக்கப்பட்ட செராமிக் பற்கள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        1.969,
+        -0.035,
+        0.229
+      ],
+      "cameraPosition": [
+        3.37,
+        0.76,
+        2.63
+      ],
+      "cameraTarget": [
+        1.969,
+        -0.035,
+        0.229
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Worn_Attrition_Right_Quadrants",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Worn_Attrition_Right_Quadrants",
+      "layerGroup": "dental_anatomy",
+      "procedure": "full-mouth-rehabilitation",
+      "labelEn": "Pre-Op Worn Dentition",
+      "labelTa": "தேய்மானமடைந்த பழைய பற்கள்",
+      "descriptionEn": "Pre-Op Worn Dentition within the Full-Mouth Rehabilitation anatomical scene (Complete Dual Dental Arches (Upper & Lower Jaws, 28 teeth)).",
+      "descriptionTa": "முழு வாய் மறுசீரமைப்பு (Full-Mouth Rehabilitation) சிகிச்சை மாதிரியில் உள்ள தேய்மானமடைந்த பழைய பற்கள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -1.965,
+        -0.035,
+        0.235
+      ],
+      "cameraPosition": [
+        -0.57,
+        0.77,
+        2.64
+      ],
+      "cameraTarget": [
+        -1.965,
+        -0.035,
+        0.235
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Upper_Jaw",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Upper_Jaw",
+      "layerGroup": "dental_anatomy",
+      "procedure": "full-mouth-rehabilitation",
+      "labelEn": "Maxillary Arch",
+      "labelTa": "மேல் தாடை",
+      "descriptionEn": "Maxillary Arch within the Full-Mouth Rehabilitation anatomical scene (Complete Dual Dental Arches (Upper & Lower Jaws, 28 teeth)).",
+      "descriptionTa": "முழு வாய் மறுசீரமைப்பு (Full-Mouth Rehabilitation) சிகிச்சை மாதிரியில் உள்ள மேல் தாடை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        1.475,
+        0.106
+      ],
+      "cameraPosition": [
+        1.4,
+        2.28,
+        2.51
+      ],
+      "cameraTarget": [
+        0.002,
+        1.475,
+        0.106
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Lower_Jaw",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Lower_Jaw",
+      "layerGroup": "dental_anatomy",
+      "procedure": "full-mouth-rehabilitation",
+      "labelEn": "Mandibular Arch",
+      "labelTa": "கீழ் தாடை",
+      "descriptionEn": "Mandibular Arch within the Full-Mouth Rehabilitation anatomical scene (Complete Dual Dental Arches (Upper & Lower Jaws, 28 teeth)).",
+      "descriptionTa": "முழு வாய் மறுசீரமைப்பு (Full-Mouth Rehabilitation) சிகிச்சை மாதிரியில் உள்ள கீழ் தாடை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        -1.528,
+        0.052
+      ],
+      "cameraPosition": [
+        1.4,
+        -0.73,
+        2.45
+      ],
+      "cameraTarget": [
+        0.002,
+        -1.528,
+        0.052
+      ]
+    }
+  ]
+}

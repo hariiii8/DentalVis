@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 28,
+  "procedureSlug": "dental-abscess-management",
+  "clinicalCode": "OMFS-ABS-01",
+  "category": "oral-surgery",
+  "department": "Oral & Maxillofacial Surgery",
+  "titleEn": "Dental Abscess Management",
+  "titleTa": "பல் சீழ்கட்டி மற்றும் அவசர தொற்று சிகிச்சை (Abscess Management)",
+  "jawScope": "Posterior Partial Mandibular Jaw with Vestibular Mucosa",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      3.308,
+      3.179,
+      4.406
+    ],
+    "boundingBoxDimensionsMm": [
+      33.1,
+      31.8,
+      44.1
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-28-dental-abscess-management.glb",
+    "glbRelativePath": "models/procedure-28-dental-abscess-management.glb",
+    "webPublicPath": "/models/procedure-28-dental-abscess-management.glb",
+    "sourceLabGlbPath": "models/oral-surgery/dental-abscess-management.glb",
+    "previewImage": "previews/dental-abscess-management-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        5.4,
+        1.8,
+        2.6
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Periapical_Purulent_Abscess",
+      "targetType": "MESH",
+      "meshOrGroupName": "Periapical_Purulent_Abscess",
+      "layerGroup": "pulp_neurovascular_pathology",
+      "procedure": "dental-abscess-management",
+      "labelEn": "Periapical Abscess Crypt",
+      "labelTa": "வேர் முனை சீழ் கட்டி",
+      "descriptionEn": "Periapical Abscess Crypt within the Dental Abscess Management anatomical scene (Posterior Partial Mandibular Jaw with Vestibular Mucosa).",
+      "descriptionTa": "பல் சீழ்கட்டி மற்றும் அவசர தொற்று சிகிச்சை (Abscess Management) சிகிச்சை மாதிரியில் உள்ள வேர் முனை சீழ் கட்டி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.676,
+        -0.72,
+        -0.452
+      ],
+      "cameraPosition": [
+        2.08,
+        0.08,
+        1.95
+      ],
+      "cameraTarget": [
+        0.676,
+        -0.72,
+        -0.452
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Vestibular_Parulis_Swelling",
+      "targetType": "MESH",
+      "meshOrGroupName": "Vestibular_Parulis_Swelling",
+      "layerGroup": "dental_anatomy",
+      "procedure": "dental-abscess-management",
+      "labelEn": "Vestibular Gum Swelling",
+      "labelTa": "ஈறு வீக்கம்",
+      "descriptionEn": "Vestibular Gum Swelling within the Dental Abscess Management anatomical scene (Posterior Partial Mandibular Jaw with Vestibular Mucosa).",
+      "descriptionTa": "பல் சீழ்கட்டி மற்றும் அவசர தொற்று சிகிச்சை (Abscess Management) சிகிச்சை மாதிரியில் உள்ள ஈறு வீக்கம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.939,
+        -0.01,
+        -0.332
+      ],
+      "cameraPosition": [
+        2.34,
+        0.79,
+        2.07
+      ],
+      "cameraTarget": [
+        0.939,
+        -0.01,
+        -0.332
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Surgical_Penrose_Drain",
+      "targetType": "MESH",
+      "meshOrGroupName": "Surgical_Penrose_Drain",
+      "layerGroup": "dental_anatomy",
+      "procedure": "dental-abscess-management",
+      "labelEn": "Incision & Drainage Strip",
+      "labelTa": "சீழ் வெளியேற்றும் குழாய்",
+      "descriptionEn": "Incision & Drainage Strip within the Dental Abscess Management anatomical scene (Posterior Partial Mandibular Jaw with Vestibular Mucosa).",
+      "descriptionTa": "பல் சீழ்கட்டி மற்றும் அவசர தொற்று சிகிச்சை (Abscess Management) சிகிச்சை மாதிரியில் உள்ள சீழ் வெளியேற்றும் குழாய் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        1.353,
+        -0.221,
+        -0.174
+      ],
+      "cameraPosition": [
+        2.75,
+        0.58,
+        2.23
+      ],
+      "cameraTarget": [
+        1.353,
+        -0.221,
+        -0.174
+      ]
+    }
+  ]
+}

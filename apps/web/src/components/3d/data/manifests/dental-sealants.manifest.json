@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 11,
+  "procedureSlug": "dental-sealants",
+  "clinicalCode": "PREV-SLT-01",
+  "category": "other",
+  "department": "Preventive Dental Treatments",
+  "titleEn": "Dental Sealants",
+  "titleTa": "பல் சீலண்ட் பாதுகாப்பு பூச்சு (Dental Sealants)",
+  "jawScope": "Posterior Partial Mandibular Jaw (Molar & Premolars)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      2.705,
+      2.979,
+      3.912
+    ],
+    "boundingBoxDimensionsMm": [
+      27.1,
+      29.8,
+      39.1
+    ],
+    "boundingBoxCenter": [
+      -0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-11-dental-sealants.glb",
+    "glbRelativePath": "models/procedure-11-dental-sealants.glb",
+    "webPublicPath": "/models/procedure-11-dental-sealants.glb",
+    "sourceLabGlbPath": "models/other/dental-sealants.glb",
+    "previewImage": "previews/dental-sealants-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        3.4,
+        5.6,
+        2.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Pit_Fissure_Sealants",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Pit_Fissure_Sealants",
+      "layerGroup": "dental_anatomy",
+      "procedure": "dental-sealants",
+      "labelEn": "Flowable Pit & Fissure Sealant",
+      "labelTa": "பல் பள்ளம் பாதுகாப்பு சீலண்ட்",
+      "descriptionEn": "Flowable Pit & Fissure Sealant within the Dental Sealants anatomical scene (Posterior Partial Mandibular Jaw (Molar & Premolars)).",
+      "descriptionTa": "பல் சீலண்ட் பாதுகாப்பு பூச்சு (Dental Sealants) சிகிச்சை மாதிரியில் உள்ள பல் பள்ளம் பாதுகாப்பு சீலண்ட் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.309,
+        1.275,
+        -0.308
+      ],
+      "cameraPosition": [
+        1.71,
+        2.08,
+        2.09
+      ],
+      "cameraTarget": [
+        0.309,
+        1.275,
+        -0.308
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Tooth_36_Crown_Enamel",
+      "targetType": "MESH",
+      "meshOrGroupName": "Tooth_36_Crown_Enamel",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "dental-sealants",
+      "labelEn": "Sealed First Molar (#36)",
+      "labelTa": "பாதுகாக்கப்பட்ட முதல் கடைவாய்ப்பல்",
+      "descriptionEn": "Sealed First Molar (#36) within the Dental Sealants anatomical scene (Posterior Partial Mandibular Jaw (Molar & Premolars)).",
+      "descriptionTa": "பல் சீலண்ட் பாதுகாப்பு பூச்சு (Dental Sealants) சிகிச்சை மாதிரியில் உள்ள பாதுகாக்கப்பட்ட முதல் கடைவாய்ப்பல் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.309,
+        1.033,
+        -0.308
+      ],
+      "cameraPosition": [
+        1.71,
+        1.83,
+        2.09
+      ],
+      "cameraTarget": [
+        0.309,
+        1.033,
+        -0.308
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Tooth_37_Crown_Enamel",
+      "targetType": "MESH",
+      "meshOrGroupName": "Tooth_37_Crown_Enamel",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "dental-sealants",
+      "labelEn": "Unsealed Comparison Molar (#37)",
+      "labelTa": "சீலண்ட் இல்லாத ஒப்பீட்டுப் பல்",
+      "descriptionEn": "Unsealed Comparison Molar (#37) within the Dental Sealants anatomical scene (Posterior Partial Mandibular Jaw (Molar & Premolars)).",
+      "descriptionTa": "பல் சீலண்ட் பாதுகாப்பு பூச்சு (Dental Sealants) சிகிச்சை மாதிரியில் உள்ள சீலண்ட் இல்லாத ஒப்பீட்டுப் பல் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.636,
+        1.073,
+        -1.31
+      ],
+      "cameraPosition": [
+        2.04,
+        1.87,
+        1.09
+      ],
+      "cameraTarget": [
+        0.636,
+        1.073,
+        -1.31
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 20,
+  "procedureSlug": "internal-tooth-bleaching",
+  "clinicalCode": "ENDO-IBL-01",
+  "category": "endodontics",
+  "department": "Endodontics – Root Canal Treatments",
+  "titleEn": "Internal Tooth Bleaching",
+  "titleTa": "உட்புற பல் வெளுப்பாக்குதல் (Internal Bleaching)",
+  "jawScope": "Anterior Maxillary Jaw Segment (#11–#22)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      5.105,
+      3.002,
+      2.182
+    ],
+    "boundingBoxDimensionsMm": [
+      51.1,
+      30.0,
+      21.8
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      -0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-20-internal-tooth-bleaching.glb",
+    "glbRelativePath": "models/procedure-20-internal-tooth-bleaching.glb",
+    "webPublicPath": "/models/procedure-20-internal-tooth-bleaching.glb",
+    "sourceLabGlbPath": "models/endodontics/internal-tooth-bleaching.glb",
+    "previewImage": "previews/internal-tooth-bleaching-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        1.2,
+        0.4,
+        6.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Discolored_Incisor_21_Enamel",
+      "targetType": "MESH",
+      "meshOrGroupName": "Discolored_Incisor_21_Enamel",
+      "layerGroup": "dental_anatomy",
+      "procedure": "internal-tooth-bleaching",
+      "labelEn": "Non-Vital Discolored Incisor Cutaway",
+      "labelTa": "நிறம் மாறிய பல் குறுக்குவெட்டு",
+      "descriptionEn": "Non-Vital Discolored Incisor Cutaway within the Internal Tooth Bleaching anatomical scene (Anterior Maxillary Jaw Segment (#11–#22)).",
+      "descriptionTa": "உட்புற பல் வெளுப்பாக்குதல் (Internal Bleaching) சிகிச்சை மாதிரியில் உள்ள நிறம் மாறிய பல் குறுக்குவெட்டு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.409,
+        -0.737,
+        0.276
+      ],
+      "cameraPosition": [
+        1.81,
+        0.06,
+        2.68
+      ],
+      "cameraTarget": [
+        0.409,
+        -0.737,
+        0.276
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "GI_Cervical_Barrier_Seal",
+      "targetType": "MESH",
+      "meshOrGroupName": "GI_Cervical_Barrier_Seal",
+      "layerGroup": "dental_anatomy",
+      "procedure": "internal-tooth-bleaching",
+      "labelEn": "Glass Ionomer Cervical Barrier",
+      "labelTa": "கழுத்துப் பகுதி பாதுகாப்பு தடுப்பு",
+      "descriptionEn": "Glass Ionomer Cervical Barrier within the Internal Tooth Bleaching anatomical scene (Anterior Maxillary Jaw Segment (#11–#22)).",
+      "descriptionTa": "உட்புற பல் வெளுப்பாக்குதல் (Internal Bleaching) சிகிச்சை மாதிரியில் உள்ள கழுத்துப் பகுதி பாதுகாப்பு தடுப்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.454,
+        -0.235,
+        0.482
+      ],
+      "cameraPosition": [
+        1.85,
+        0.57,
+        2.88
+      ],
+      "cameraTarget": [
+        0.454,
+        -0.235,
+        0.482
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Bleaching_Agent_Chamber",
+      "targetType": "MESH",
+      "meshOrGroupName": "Bleaching_Agent_Chamber",
+      "layerGroup": "dental_anatomy",
+      "procedure": "internal-tooth-bleaching",
+      "labelEn": "Intra-Coronal Bleaching Gel",
+      "labelTa": "உட்புற வெண்மையாக்கும் மருந்து",
+      "descriptionEn": "Intra-Coronal Bleaching Gel within the Internal Tooth Bleaching anatomical scene (Anterior Maxillary Jaw Segment (#11–#22)).",
+      "descriptionTa": "உட்புற பல் வெளுப்பாக்குதல் (Internal Bleaching) சிகிச்சை மாதிரியில் உள்ள உட்புற வெண்மையாக்கும் மருந்து உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.454,
+        -0.615,
+        0.482
+      ],
+      "cameraPosition": [
+        1.85,
+        0.19,
+        2.88
+      ],
+      "cameraTarget": [
+        0.454,
+        -0.615,
+        0.482
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Root_Canal_Gutta_Percha",
+      "targetType": "MESH",
+      "meshOrGroupName": "Root_Canal_Gutta_Percha",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "internal-tooth-bleaching",
+      "labelEn": "Root Canal Filling",
+      "labelTa": "வேர் கால்வாய் நிரப்புதல்",
+      "descriptionEn": "Root Canal Filling within the Internal Tooth Bleaching anatomical scene (Anterior Maxillary Jaw Segment (#11–#22)).",
+      "descriptionTa": "உட்புற பல் வெளுப்பாக்குதல் (Internal Bleaching) சிகிச்சை மாதிரியில் உள்ள வேர் கால்வாய் நிரப்புதல் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.452,
+        0.36,
+        0.472
+      ],
+      "cameraPosition": [
+        1.85,
+        1.16,
+        2.87
+      ],
+      "cameraTarget": [
+        0.452,
+        0.36,
+        0.472
+      ]
+    }
+  ]
+}

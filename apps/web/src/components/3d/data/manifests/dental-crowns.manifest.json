@@ -1,0 +1,253 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 2,
+  "procedureSlug": "dental-crowns",
+  "clinicalCode": "PROS-CRW-01",
+  "category": "prosthodontics",
+  "department": "Prosthodontics – Crowns, Bridges & Dentures",
+  "titleEn": "Dental Crowns",
+  "titleTa": "பல் தொப்பி (Dental Crown)",
+  "jawScope": "Posterior Partial Mandibular Jaw (4-tooth quadrant)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      3.149,
+      3.467,
+      4.406
+    ],
+    "boundingBoxDimensionsMm": [
+      31.5,
+      34.7,
+      44.1
+    ],
+    "boundingBoxCenter": [
+      -0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-02-dental-crowns.glb",
+    "glbRelativePath": "models/procedure-02-dental-crowns.glb",
+    "webPublicPath": "/models/procedure-02-dental-crowns.glb",
+    "sourceLabGlbPath": "models/prosthodontics/dental-crowns.glb",
+    "previewImage": "previews/dental-crowns-preview.png",
+    "extraPreviews": [
+      "previews/dental-crowns-detail.png",
+      "previews/dental-crowns-exploded.png"
+    ]
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        4.8,
+        2.2,
+        3.6
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        2.8,
+        0.8,
+        2.0
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Target_36_Prepared_Stump",
+      "targetType": "MESH",
+      "meshOrGroupName": "Target_36_Prepared_Stump",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "dental-crowns",
+      "labelEn": "Prepared Molar Abutment",
+      "labelTa": "தயார் செய்யப்பட்ட பல் அடித்தளம்",
+      "descriptionEn": "Prepared Molar Abutment within the Dental Crowns anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "பல் தொப்பி (Dental Crown) சிகிச்சை மாதிரியில் உள்ள தயார் செய்யப்பட்ட பல் அடித்தளம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.528,
+        0.578,
+        -0.556
+      ],
+      "cameraPosition": [
+        1.93,
+        1.38,
+        1.84
+      ],
+      "cameraTarget": [
+        0.528,
+        0.578,
+        -0.556
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Luting_Cement_Interface",
+      "targetType": "MESH",
+      "meshOrGroupName": "Luting_Cement_Interface",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "dental-crowns",
+      "labelEn": "Luting Cement Layer",
+      "labelTa": "பல் சிமெண்ட் அடுக்கு",
+      "descriptionEn": "Luting Cement Layer within the Dental Crowns anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "பல் தொப்பி (Dental Crown) சிகிச்சை மாதிரியில் உள்ள பல் சிமெண்ட் அடுக்கு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.528,
+        0.82,
+        -0.556
+      ],
+      "cameraPosition": [
+        1.93,
+        1.62,
+        1.84
+      ],
+      "cameraTarget": [
+        0.528,
+        0.82,
+        -0.556
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Restoration_Zirconia_Crown",
+      "targetType": "MESH",
+      "meshOrGroupName": "Restoration_Zirconia_Crown",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "dental-crowns",
+      "labelEn": "Custom Ceramic Crown",
+      "labelTa": "செராமிக் பல் கிரீடம்",
+      "descriptionEn": "Custom Ceramic Crown within the Dental Crowns anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "பல் தொப்பி (Dental Crown) சிகிச்சை மாதிரியில் உள்ள செராமிக் பல் கிரீடம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.529,
+        1.208,
+        -0.555
+      ],
+      "cameraPosition": [
+        1.93,
+        2.01,
+        1.84
+      ],
+      "cameraTarget": [
+        0.529,
+        1.208,
+        -0.555
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Adjacent_Natural_Teeth",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Adjacent_Natural_Teeth",
+      "layerGroup": "dental_anatomy",
+      "procedure": "dental-crowns",
+      "labelEn": "Adjacent Natural Teeth",
+      "labelTa": "அருகிலுள்ள இயற்கை பற்கள்",
+      "descriptionEn": "Adjacent Natural Teeth within the Dental Crowns anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "பல் தொப்பி (Dental Crown) சிகிச்சை மாதிரியில் உள்ள அருகிலுள்ள இயற்கை பற்கள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.082,
+        0.332,
+        -0.035
+      ],
+      "cameraPosition": [
+        1.48,
+        1.13,
+        2.36
+      ],
+      "cameraTarget": [
+        0.082,
+        0.332,
+        -0.035
+      ]
+    },
+    {
+      "id": "struct-05",
+      "order": 5,
+      "highlightTarget": "Gingiva_Scalloped_Arch",
+      "targetType": "MESH",
+      "meshOrGroupName": "Gingiva_Scalloped_Arch",
+      "layerGroup": "periodontium_soft_tissue",
+      "procedure": "dental-crowns",
+      "labelEn": "Scalloped Gingival Margin",
+      "labelTa": "ஈறு விளிம்பு",
+      "descriptionEn": "Scalloped Gingival Margin within the Dental Crowns anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "பல் தொப்பி (Dental Crown) சிகிச்சை மாதிரியில் உள்ள ஈறு விளிம்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.108,
+        0.061,
+        -0.062
+      ],
+      "cameraPosition": [
+        1.51,
+        0.86,
+        2.34
+      ],
+      "cameraTarget": [
+        0.108,
+        0.061,
+        -0.062
+      ]
+    },
+    {
+      "id": "struct-06",
+      "order": 6,
+      "highlightTarget": "Alveolar_Bone_Cortical",
+      "targetType": "MESH",
+      "meshOrGroupName": "Alveolar_Bone_Cortical",
+      "layerGroup": "alveolar_bone",
+      "procedure": "dental-crowns",
+      "labelEn": "Supporting Jawbone",
+      "labelTa": "தாங்கும் தாடை எலும்பு",
+      "descriptionEn": "Supporting Jawbone within the Dental Crowns anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "பல் தொப்பி (Dental Crown) சிகிச்சை மாதிரியில் உள்ள தாங்கும் தாடை எலும்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.11,
+        -0.777,
+        -0.061
+      ],
+      "cameraPosition": [
+        1.51,
+        0.02,
+        2.34
+      ],
+      "cameraTarget": [
+        0.11,
+        -0.777,
+        -0.061
+      ]
+    }
+  ]
+}

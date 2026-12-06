@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 34,
+  "procedureSlug": "clear-aligners",
+  "clinicalCode": "ORTH-ALN-01",
+  "category": "orthodontics",
+  "department": "Orthodontics – Braces & Teeth Alignment",
+  "titleEn": "Clear Aligners",
+  "titleTa": "கண்ணுக்குத் தெரியாத பல் கிளிப்புகள் (Clear Aligners)",
+  "jawScope": "Complete Dual Dental Arches (Upper & Lower Jaws)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      7.98,
+      5.106,
+      4.813
+    ],
+    "boundingBoxDimensionsMm": [
+      79.8,
+      51.1,
+      48.1
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-34-clear-aligners.glb",
+    "glbRelativePath": "models/procedure-34-clear-aligners.glb",
+    "webPublicPath": "/models/procedure-34-clear-aligners.glb",
+    "sourceLabGlbPath": "models/orthodontics/clear-aligners.glb",
+    "previewImage": "previews/clear-aligners-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        2.6,
+        1.4,
+        11.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": true,
+    "blendMaterials": [
+      "Mat_Clear_Aligner_Polymer"
+    ],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Upper_Clear_Aligner_Tray",
+      "targetType": "MESH",
+      "meshOrGroupName": "Upper_Clear_Aligner_Tray",
+      "layerGroup": "appliances_instruments",
+      "procedure": "clear-aligners",
+      "labelEn": "Upper Clear Aligner Tray",
+      "labelTa": "மேல் தெளிவான சீரமைப்பு தட்டு",
+      "descriptionEn": "Upper Clear Aligner Tray within the Clear Aligners anatomical scene (Complete Dual Dental Arches (Upper & Lower Jaws)).",
+      "descriptionTa": "கண்ணுக்குத் தெரியாத பல் கிளிப்புகள் (Clear Aligners) சிகிச்சை மாதிரியில் உள்ள மேல் தெளிவான சீரமைப்பு தட்டு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        0.752,
+        0.142
+      ],
+      "cameraPosition": [
+        1.4,
+        1.55,
+        2.54
+      ],
+      "cameraTarget": [
+        0.002,
+        0.752,
+        0.142
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Lower_Clear_Aligner_Tray",
+      "targetType": "MESH",
+      "meshOrGroupName": "Lower_Clear_Aligner_Tray",
+      "layerGroup": "appliances_instruments",
+      "procedure": "clear-aligners",
+      "labelEn": "Lower Clear Aligner Tray",
+      "labelTa": "கீழ் தெளிவான சீரமைப்பு தட்டு",
+      "descriptionEn": "Lower Clear Aligner Tray within the Clear Aligners anatomical scene (Complete Dual Dental Arches (Upper & Lower Jaws)).",
+      "descriptionTa": "கண்ணுக்குத் தெரியாத பல் கிளிப்புகள் (Clear Aligners) சிகிச்சை மாதிரியில் உள்ள கீழ் தெளிவான சீரமைப்பு தட்டு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        -0.808,
+        0.087
+      ],
+      "cameraPosition": [
+        1.4,
+        -0.01,
+        2.49
+      ],
+      "cameraTarget": [
+        0.002,
+        -0.808,
+        0.087
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Clear_Aligner_Attachments",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Clear_Aligner_Attachments",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "clear-aligners",
+      "labelEn": "Composite Attachments",
+      "labelTa": "காம்போசிட் இணைப்புகள்",
+      "descriptionEn": "Composite Attachments within the Clear Aligners anatomical scene (Complete Dual Dental Arches (Upper & Lower Jaws)).",
+      "descriptionTa": "கண்ணுக்குத் தெரியாத பல் கிளிப்புகள் (Clear Aligners) சிகிச்சை மாதிரியில் உள்ள காம்போசிட் இணைப்புகள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.003,
+        -0.068,
+        1.271
+      ],
+      "cameraPosition": [
+        1.4,
+        0.73,
+        3.67
+      ],
+      "cameraTarget": [
+        0.003,
+        -0.068,
+        1.271
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Upper_Jaw",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Upper_Jaw",
+      "layerGroup": "dental_anatomy",
+      "procedure": "clear-aligners",
+      "labelEn": "Upper Maxillary Arch",
+      "labelTa": "மேல் தாடை வரிசை",
+      "descriptionEn": "Upper Maxillary Arch within the Clear Aligners anatomical scene (Complete Dual Dental Arches (Upper & Lower Jaws)).",
+      "descriptionTa": "கண்ணுக்குத் தெரியாத பல் கிளிப்புகள் (Clear Aligners) சிகிச்சை மாதிரியில் உள்ள மேல் தாடை வரிசை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        1.455,
+        0.106
+      ],
+      "cameraPosition": [
+        1.4,
+        2.26,
+        2.51
+      ],
+      "cameraTarget": [
+        0.002,
+        1.455,
+        0.106
+      ]
+    },
+    {
+      "id": "struct-05",
+      "order": 5,
+      "highlightTarget": "Lower_Jaw",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Lower_Jaw",
+      "layerGroup": "dental_anatomy",
+      "procedure": "clear-aligners",
+      "labelEn": "Lower Mandibular Arch",
+      "labelTa": "கீழ் தாடை வரிசை",
+      "descriptionEn": "Lower Mandibular Arch within the Clear Aligners anatomical scene (Complete Dual Dental Arches (Upper & Lower Jaws)).",
+      "descriptionTa": "கண்ணுக்குத் தெரியாத பல் கிளிப்புகள் (Clear Aligners) சிகிச்சை மாதிரியில் உள்ள கீழ் தாடை வரிசை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        -1.508,
+        0.052
+      ],
+      "cameraPosition": [
+        1.4,
+        -0.71,
+        2.45
+      ],
+      "cameraTarget": [
+        0.002,
+        -1.508,
+        0.052
+      ]
+    }
+  ]
+}

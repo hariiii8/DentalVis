@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 26,
+  "procedureSlug": "alveolar-ridge-augmentation",
+  "clinicalCode": "OMFS-RDG-01",
+  "category": "oral-surgery",
+  "department": "Oral & Maxillofacial Surgery",
+  "titleEn": "Alveolar Ridge Augmentation",
+  "titleTa": "தாடை எலும்பு கட்டமைப்பு மறுசீரமைப்பு (Ridge Augmentation)",
+  "jawScope": "Partial Mandibular Jaw (Atrophic knife-edge edentulous span)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      3.149,
+      3.179,
+      4.406
+    ],
+    "boundingBoxDimensionsMm": [
+      31.5,
+      31.8,
+      44.1
+    ],
+    "boundingBoxCenter": [
+      -0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-26-alveolar-ridge-augmentation.glb",
+    "glbRelativePath": "models/procedure-26-alveolar-ridge-augmentation.glb",
+    "webPublicPath": "/models/procedure-26-alveolar-ridge-augmentation.glb",
+    "sourceLabGlbPath": "models/oral-surgery/alveolar-ridge-augmentation.glb",
+    "previewImage": "previews/alveolar-ridge-augmentation-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        5.4,
+        2.0,
+        2.6
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": true,
+    "blendMaterials": [
+      "Mat_Collagen_Membrane"
+    ],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "GBR_Particulate_Graft_Volume",
+      "targetType": "MESH",
+      "meshOrGroupName": "GBR_Particulate_Graft_Volume",
+      "layerGroup": "alveolar_bone",
+      "procedure": "alveolar-ridge-augmentation",
+      "labelEn": "Augmented Bone Graft Volume",
+      "labelTa": "எலும்பு வளர்ச்சி ஒட்டு",
+      "descriptionEn": "Augmented Bone Graft Volume within the Alveolar Ridge Augmentation anatomical scene (Partial Mandibular Jaw (Atrophic knife-edge edentulous span)).",
+      "descriptionTa": "தாடை எலும்பு கட்டமைப்பு மறுசீரமைப்பு (Ridge Augmentation) சிகிச்சை மாதிரியில் உள்ள எலும்பு வளர்ச்சி ஒட்டு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.477,
+        0.094,
+        -0.079
+      ],
+      "cameraPosition": [
+        1.88,
+        0.89,
+        2.32
+      ],
+      "cameraTarget": [
+        0.477,
+        0.094,
+        -0.079
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Ti_Reinforced_PTFE_Membrane",
+      "targetType": "MESH",
+      "meshOrGroupName": "Ti_Reinforced_PTFE_Membrane",
+      "layerGroup": "alveolar_bone",
+      "procedure": "alveolar-ridge-augmentation",
+      "labelEn": "Ti-Reinforced PTFE Membrane",
+      "labelTa": "டைட்டானியம் சவ்வு",
+      "descriptionEn": "Ti-Reinforced PTFE Membrane within the Alveolar Ridge Augmentation anatomical scene (Partial Mandibular Jaw (Atrophic knife-edge edentulous span)).",
+      "descriptionTa": "தாடை எலும்பு கட்டமைப்பு மறுசீரமைப்பு (Ridge Augmentation) சிகிச்சை மாதிரியில் உள்ள டைட்டானியம் சவ்வு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.514,
+        0.114,
+        -0.062
+      ],
+      "cameraPosition": [
+        1.91,
+        0.91,
+        2.34
+      ],
+      "cameraTarget": [
+        0.514,
+        0.114,
+        -0.062
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Fixation_Tacks",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Fixation_Tacks",
+      "layerGroup": "dental_anatomy",
+      "procedure": "alveolar-ridge-augmentation",
+      "labelEn": "Titanium Fixation Tacks",
+      "labelTa": "நிலைநிறுத்தும் ஆணிகள்",
+      "descriptionEn": "Titanium Fixation Tacks within the Alveolar Ridge Augmentation anatomical scene (Partial Mandibular Jaw (Atrophic knife-edge edentulous span)).",
+      "descriptionTa": "தாடை எலும்பு கட்டமைப்பு மறுசீரமைப்பு (Ridge Augmentation) சிகிச்சை மாதிரியில் உள்ள நிலைநிறுத்தும் ஆணிகள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.787,
+        -0.001,
+        0.062
+      ],
+      "cameraPosition": [
+        2.19,
+        0.8,
+        2.46
+      ],
+      "cameraTarget": [
+        0.787,
+        -0.001,
+        0.062
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 6,
+  "procedureSlug": "routine-dental-cleaning-polishing",
+  "clinicalCode": "PREV-CLN-01",
+  "category": "other",
+  "department": "Preventive Dental Treatments",
+  "titleEn": "Routine Dental Cleaning & Polishing",
+  "titleTa": "வழக்கமான பல் சுத்தம் மற்றும் மெருகூட்டல் (Prophylaxis)",
+  "jawScope": "Anterior-to-Premolar Mandibular Jaw Segment (6 teeth)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      4.268,
+      2.879,
+      2.511
+    ],
+    "boundingBoxDimensionsMm": [
+      42.7,
+      28.8,
+      25.1
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      -0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-06-routine-dental-cleaning-polishing.glb",
+    "glbRelativePath": "models/procedure-06-routine-dental-cleaning-polishing.glb",
+    "webPublicPath": "/models/procedure-06-routine-dental-cleaning-polishing.glb",
+    "sourceLabGlbPath": "models/other/routine-dental-cleaning-polishing.glb",
+    "previewImage": "previews/routine-dental-cleaning-polishing-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        2.8,
+        1.4,
+        5.8
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Prophy_Rubber_Polishing_Cup",
+      "targetType": "MESH",
+      "meshOrGroupName": "Prophy_Rubber_Polishing_Cup",
+      "layerGroup": "dental_anatomy",
+      "procedure": "routine-dental-cleaning-polishing",
+      "labelEn": "Flared Rubber Prophy Cup",
+      "labelTa": "மென்மையான ரப்பர் பாலிஷ் கோப்பை",
+      "descriptionEn": "Flared Rubber Prophy Cup within the Routine Dental Cleaning & Polishing anatomical scene (Anterior-to-Premolar Mandibular Jaw Segment (6 teeth)).",
+      "descriptionTa": "வழக்கமான பல் சுத்தம் மற்றும் மெருகூட்டல் (Prophylaxis) சிகிச்சை மாதிரியில் உள்ள மென்மையான ரப்பர் பாலிஷ் கோப்பை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.458,
+        0.607,
+        0.656
+      ],
+      "cameraPosition": [
+        1.86,
+        1.41,
+        3.06
+      ],
+      "cameraTarget": [
+        0.458,
+        0.607,
+        0.656
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Prophy_Handpiece_Head",
+      "targetType": "MESH",
+      "meshOrGroupName": "Prophy_Handpiece_Head",
+      "layerGroup": "dental_anatomy",
+      "procedure": "routine-dental-cleaning-polishing",
+      "labelEn": "Contra-Angle Prophy Handpiece",
+      "labelTa": "சுத்தம் செய்யும் கைக்கருவி",
+      "descriptionEn": "Contra-Angle Prophy Handpiece within the Routine Dental Cleaning & Polishing anatomical scene (Anterior-to-Premolar Mandibular Jaw Segment (6 teeth)).",
+      "descriptionTa": "வழக்கமான பல் சுத்தம் மற்றும் மெருகூட்டல் (Prophylaxis) சிகிச்சை மாதிரியில் உள்ள சுத்தம் செய்யும் கைக்கருவி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        1.069,
+        0.882,
+        0.93
+      ],
+      "cameraPosition": [
+        2.47,
+        1.68,
+        3.33
+      ],
+      "cameraTarget": [
+        1.069,
+        0.882,
+        0.93
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Plaque_Biofilm",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Plaque_Biofilm",
+      "layerGroup": "periodontium_soft_tissue",
+      "procedure": "routine-dental-cleaning-polishing",
+      "labelEn": "Supragingival Plaque Biofilm",
+      "labelTa": "பல் மேற்பரப்பு மெல்லிய படலம்",
+      "descriptionEn": "Supragingival Plaque Biofilm within the Routine Dental Cleaning & Polishing anatomical scene (Anterior-to-Premolar Mandibular Jaw Segment (6 teeth)).",
+      "descriptionTa": "வழக்கமான பல் சுத்தம் மற்றும் மெருகூட்டல் (Prophylaxis) சிகிச்சை மாதிரியில் உள்ள பல் மேற்பரப்பு மெல்லிய படலம் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.541,
+        0.348,
+        0.668
+      ],
+      "cameraPosition": [
+        0.86,
+        1.15,
+        3.07
+      ],
+      "cameraTarget": [
+        -0.541,
+        0.348,
+        0.668
+      ]
+    }
+  ]
+}

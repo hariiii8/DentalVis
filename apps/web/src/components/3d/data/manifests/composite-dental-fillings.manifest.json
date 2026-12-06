@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 5,
+  "procedureSlug": "composite-dental-fillings",
+  "clinicalCode": "REST-FIL-01",
+  "category": "restorative",
+  "department": "Restorative Dentistry",
+  "titleEn": "Composite Dental Fillings",
+  "titleTa": "பல் நிற காம்போசிட் அடைப்பு (Dental Fillings)",
+  "jawScope": "Posterior Partial Mandibular Jaw (3-tooth segment)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      2.705,
+      2.979,
+      3.912
+    ],
+    "boundingBoxDimensionsMm": [
+      27.1,
+      29.8,
+      39.1
+    ],
+    "boundingBoxCenter": [
+      -0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-05-composite-dental-fillings.glb",
+    "glbRelativePath": "models/procedure-05-composite-dental-fillings.glb",
+    "webPublicPath": "/models/procedure-05-composite-dental-fillings.glb",
+    "sourceLabGlbPath": "models/restorative/composite-dental-fillings.glb",
+    "previewImage": "previews/composite-dental-fillings-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        3.6,
+        5.4,
+        2.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Class_I_Composite_Restoration",
+      "targetType": "MESH",
+      "meshOrGroupName": "Class_I_Composite_Restoration",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "composite-dental-fillings",
+      "labelEn": "Sculpted Composite Resin Filling",
+      "labelTa": "காம்போசிட் பல் நிரப்புதல்",
+      "descriptionEn": "Sculpted Composite Resin Filling within the Composite Dental Fillings anatomical scene (Posterior Partial Mandibular Jaw (3-tooth segment)).",
+      "descriptionTa": "பல் நிற காம்போசிட் அடைப்பு (Dental Fillings) சிகிச்சை மாதிரியில் உள்ள காம்போசிட் பல் நிரப்புதல் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.355,
+        1.285,
+        -0.418
+      ],
+      "cameraPosition": [
+        1.76,
+        2.09,
+        1.98
+      ],
+      "cameraTarget": [
+        0.355,
+        1.285,
+        -0.418
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Class_I_Cavity_Preparation",
+      "targetType": "MESH",
+      "meshOrGroupName": "Class_I_Cavity_Preparation",
+      "layerGroup": "dental_anatomy",
+      "procedure": "composite-dental-fillings",
+      "labelEn": "Excavated Dentin Cavity Floor",
+      "labelTa": "சுத்தம் செய்யப்பட்ட பல் குழி",
+      "descriptionEn": "Excavated Dentin Cavity Floor within the Composite Dental Fillings anatomical scene (Posterior Partial Mandibular Jaw (3-tooth segment)).",
+      "descriptionTa": "பல் நிற காம்போசிட் அடைப்பு (Dental Fillings) சிகிச்சை மாதிரியில் உள்ள சுத்தம் செய்யப்பட்ட பல் குழி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.272,
+        1.255,
+        -0.236
+      ],
+      "cameraPosition": [
+        1.67,
+        2.05,
+        2.16
+      ],
+      "cameraTarget": [
+        0.272,
+        1.255,
+        -0.236
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Tooth_36_Crown_Enamel",
+      "targetType": "MESH",
+      "meshOrGroupName": "Tooth_36_Crown_Enamel",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "composite-dental-fillings",
+      "labelEn": "Treated Molar Enamel (#36)",
+      "labelTa": "சிகிச்சை செய்யப்பட்ட கடைவாய்ப்பல்",
+      "descriptionEn": "Treated Molar Enamel (#36) within the Composite Dental Fillings anatomical scene (Posterior Partial Mandibular Jaw (3-tooth segment)).",
+      "descriptionTa": "பல் நிற காம்போசிட் அடைப்பு (Dental Fillings) சிகிச்சை மாதிரியில் உள்ள சிகிச்சை செய்யப்பட்ட கடைவாய்ப்பல் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.309,
+        1.033,
+        -0.308
+      ],
+      "cameraPosition": [
+        1.71,
+        1.83,
+        2.09
+      ],
+      "cameraTarget": [
+        0.309,
+        1.033,
+        -0.308
+      ]
+    }
+  ]
+}

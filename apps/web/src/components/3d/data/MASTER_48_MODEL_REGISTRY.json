@@ -1,0 +1,3904 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAtUtc": "2026-12-06T02:50:32Z",
+  "totalProcedures": 48,
+  "technicalValidationPassedCount": 48,
+  "clinicallyApprovedCount": 0,
+  "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW_BOARD_SIGN_OFF",
+  "phaseCGradeDistribution": {
+    "A": 43,
+    "B": 5,
+    "C": 0
+  },
+  "performanceTierDistribution": {
+    "OPTIMAL": 35,
+    "MODERATE": 4,
+    "HIGH_LOAD_MOBILE": 9
+  },
+  "models": [
+    {
+      "procedureNumber": 1,
+      "slug": "root-canal-treatment",
+      "clinicalCode": "ENDO-RCT-01",
+      "category": "endodontics",
+      "titleEn": "Root Canal Treatment",
+      "titleTa": "வேர் கால்வாய் சிகிச்சை (Root Canal)",
+      "jawScope": "Posterior Partial Mandibular Jaw (4-tooth quadrant)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-01-root-canal-treatment.glb",
+        "manifest": "manifests/root-canal-treatment.manifest.json",
+        "preview": "previews/root-canal-treatment-preview.png",
+        "extraPreviews": [
+          "previews/root-canal-treatment-detail.png"
+        ]
+      },
+      "webPublicTargetPath": "/models/procedure-01-root-canal-treatment.glb",
+      "sourceLabPaths": {
+        "glb": "models/endodontics/root-canal-treatment.glb",
+        "manifest": "models/endodontics/root-canal-treatment-manifest.json",
+        "validation": "models/endodontics/root-canal-treatment-validation.json",
+        "preview": "models/endodontics/root-canal-treatment-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1552.75,
+        "triangles": 44032,
+        "vertices": 22062,
+        "meshes": 23,
+        "materials": 10,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          3.149,
+          3.323,
+          4.406
+        ],
+        "boundingBoxDimensionsMm": [
+          31.5,
+          33.2,
+          44.1
+        ],
+        "annotationCount": 8,
+        "meshTargetCount": 8,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            5.2,
+            1.8,
+            2.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            3.0,
+            0.2,
+            1.3
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 2,
+      "slug": "dental-crowns",
+      "clinicalCode": "PROS-CRW-01",
+      "category": "prosthodontics",
+      "titleEn": "Dental Crowns",
+      "titleTa": "பல் தொப்பி (Dental Crown)",
+      "jawScope": "Posterior Partial Mandibular Jaw (4-tooth quadrant)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-02-dental-crowns.glb",
+        "manifest": "manifests/dental-crowns.manifest.json",
+        "preview": "previews/dental-crowns-preview.png",
+        "extraPreviews": [
+          "previews/dental-crowns-detail.png",
+          "previews/dental-crowns-exploded.png"
+        ]
+      },
+      "webPublicTargetPath": "/models/procedure-02-dental-crowns.glb",
+      "sourceLabPaths": {
+        "glb": "models/prosthodontics/dental-crowns.glb",
+        "manifest": "models/prosthodontics/dental-crowns-manifest.json",
+        "validation": "models/prosthodontics/dental-crowns-validation.json",
+        "preview": "models/prosthodontics/dental-crowns-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1397.91,
+        "triangles": 38552,
+        "vertices": 19316,
+        "meshes": 19,
+        "materials": 7,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          3.149,
+          3.467,
+          4.406
+        ],
+        "boundingBoxDimensionsMm": [
+          31.5,
+          34.7,
+          44.1
+        ],
+        "annotationCount": 6,
+        "meshTargetCount": 5,
+        "groupTargetCount": 1,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            4.8,
+            2.2,
+            3.6
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            2.8,
+            0.8,
+            2.0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 3,
+      "slug": "deep-cleaning-scaling",
+      "clinicalCode": "PERIO-SCL-01",
+      "category": "periodontics",
+      "titleEn": "Deep Cleaning & Scaling",
+      "titleTa": "ஆழமான பல் மற்றும் ஈறு தூய்மைப்படுத்தல்",
+      "jawScope": "Posterior Partial Mandibular Jaw (4-tooth periodontal quadrant)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-03-deep-cleaning-scaling.glb",
+        "manifest": "manifests/deep-cleaning-scaling.manifest.json",
+        "preview": "previews/deep-cleaning-scaling-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-03-deep-cleaning-scaling.glb",
+      "sourceLabPaths": {
+        "glb": "models/periodontics/deep-cleaning-scaling.glb",
+        "manifest": "models/periodontics/deep-cleaning-scaling-manifest.json",
+        "validation": "models/periodontics/deep-cleaning-scaling-validation.json",
+        "preview": "models/periodontics/deep-cleaning-scaling-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1210.16,
+        "triangles": 29284,
+        "vertices": 14682,
+        "meshes": 20,
+        "materials": 6,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          3.528,
+          3.531,
+          4.406
+        ],
+        "boundingBoxDimensionsMm": [
+          35.3,
+          35.3,
+          44.1
+        ],
+        "annotationCount": 4,
+        "meshTargetCount": 3,
+        "groupTargetCount": 1,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            5.4,
+            1.9,
+            2.4
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 4,
+      "slug": "single-dental-implant",
+      "clinicalCode": "IMPL-SNGL-01",
+      "category": "implantology",
+      "titleEn": "Single Dental Implant",
+      "titleTa": "தனிப்பல் இம்ப்ளான்ட் (Dental Implant)",
+      "jawScope": "Posterior Partial Mandibular Jaw (edentulous #36 site with adjacent teeth)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-04-single-dental-implant.glb",
+        "manifest": "manifests/single-dental-implant.manifest.json",
+        "preview": "previews/single-dental-implant-preview.png",
+        "extraPreviews": [
+          "previews/single-dental-implant-detail.png",
+          "previews/single-dental-implant-exploded.png"
+        ]
+      },
+      "webPublicTargetPath": "/models/procedure-04-single-dental-implant.glb",
+      "sourceLabPaths": {
+        "glb": "models/implantology/single-dental-implant.glb",
+        "manifest": "models/implantology/single-dental-implant-manifest.json",
+        "validation": "models/implantology/single-dental-implant-validation.json",
+        "preview": "models/implantology/single-dental-implant-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1598.66,
+        "triangles": 45872,
+        "vertices": 22976,
+        "meshes": 19,
+        "materials": 10,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          3.149,
+          3.179,
+          4.406
+        ],
+        "boundingBoxDimensionsMm": [
+          31.5,
+          31.8,
+          44.1
+        ],
+        "annotationCount": 7,
+        "meshTargetCount": 7,
+        "groupTargetCount": 0,
+        "performanceTier": "MODERATE"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            5.2,
+            2.0,
+            2.4
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            3.0,
+            0.4,
+            1.4
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 5,
+      "slug": "composite-dental-fillings",
+      "clinicalCode": "REST-FIL-01",
+      "category": "restorative",
+      "titleEn": "Composite Dental Fillings",
+      "titleTa": "பல் நிற காம்போசிட் அடைப்பு (Dental Fillings)",
+      "jawScope": "Posterior Partial Mandibular Jaw (3-tooth segment)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-05-composite-dental-fillings.glb",
+        "manifest": "manifests/composite-dental-fillings.manifest.json",
+        "preview": "previews/composite-dental-fillings-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-05-composite-dental-fillings.glb",
+      "sourceLabPaths": {
+        "glb": "models/restorative/composite-dental-fillings.glb",
+        "manifest": "models/restorative/composite-dental-fillings-manifest.json",
+        "validation": "models/restorative/composite-dental-fillings-validation.json",
+        "preview": "models/restorative/composite-dental-fillings-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1184.01,
+        "triangles": 30816,
+        "vertices": 15442,
+        "meshes": 17,
+        "materials": 6,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          2.705,
+          2.979,
+          3.912
+        ],
+        "boundingBoxDimensionsMm": [
+          27.1,
+          29.8,
+          39.1
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 3,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            3.6,
+            5.4,
+            2.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 6,
+      "slug": "routine-dental-cleaning-polishing",
+      "clinicalCode": "PREV-CLN-01",
+      "category": "other",
+      "titleEn": "Routine Dental Cleaning & Polishing",
+      "titleTa": "வழக்கமான பல் சுத்தம் மற்றும் மெருகூட்டல் (Prophylaxis)",
+      "jawScope": "Anterior-to-Premolar Mandibular Jaw Segment (6 teeth)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-06-routine-dental-cleaning-polishing.glb",
+        "manifest": "manifests/routine-dental-cleaning-polishing.manifest.json",
+        "preview": "previews/routine-dental-cleaning-polishing-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-06-routine-dental-cleaning-polishing.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/routine-dental-cleaning-polishing.glb",
+        "manifest": "models/other/routine-dental-cleaning-polishing-manifest.json",
+        "validation": "models/other/routine-dental-cleaning-polishing-validation.json",
+        "preview": "models/other/routine-dental-cleaning-polishing-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 768.97,
+        "triangles": 23164,
+        "vertices": 11610,
+        "meshes": 14,
+        "materials": 6,
+        "textures": 3,
+        "boundingBoxDimensionsUnits": [
+          4.268,
+          2.879,
+          2.511
+        ],
+        "boundingBoxDimensionsMm": [
+          42.7,
+          28.8,
+          25.1
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 2,
+        "groupTargetCount": 1,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            2.8,
+            1.4,
+            5.8
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 7,
+      "slug": "routine-tooth-extraction",
+      "clinicalCode": "OMFS-EXT-01",
+      "category": "oral-surgery",
+      "titleEn": "Routine Tooth Extraction",
+      "titleTa": "வழக்கமான பல் எடுத்தல் (Tooth Extraction)",
+      "jawScope": "Posterior Partial Mandibular Jaw (4-tooth quadrant)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-07-routine-tooth-extraction.glb",
+        "manifest": "manifests/routine-tooth-extraction.manifest.json",
+        "preview": "previews/routine-tooth-extraction-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-07-routine-tooth-extraction.glb",
+      "sourceLabPaths": {
+        "glb": "models/oral-surgery/routine-tooth-extraction.glb",
+        "manifest": "models/oral-surgery/routine-tooth-extraction-manifest.json",
+        "validation": "models/oral-surgery/routine-tooth-extraction-validation.json",
+        "preview": "models/oral-surgery/routine-tooth-extraction-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1386.15,
+        "triangles": 37992,
+        "vertices": 19040,
+        "meshes": 22,
+        "materials": 8,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          3.149,
+          4.142,
+          4.406
+        ],
+        "boundingBoxDimensionsMm": [
+          31.5,
+          41.4,
+          44.1
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 2,
+        "groupTargetCount": 1,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            5.2,
+            2.2,
+            2.8
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 8,
+      "slug": "wisdom-tooth-extraction",
+      "clinicalCode": "OMFS-WIS-01",
+      "category": "oral-surgery",
+      "titleEn": "Surgical Wisdom Tooth Extraction",
+      "titleTa": "ஞானப்பல் அறுவை சிகிச்சை (Wisdom Tooth Surgery)",
+      "jawScope": "Posterior Mandibular Jaw + Ascending Ramus",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-08-wisdom-tooth-extraction.glb",
+        "manifest": "manifests/wisdom-tooth-extraction.manifest.json",
+        "preview": "previews/wisdom-tooth-extraction-preview.png",
+        "extraPreviews": [
+          "previews/wisdom-tooth-extraction-detail.png"
+        ]
+      },
+      "webPublicTargetPath": "/models/procedure-08-wisdom-tooth-extraction.glb",
+      "sourceLabPaths": {
+        "glb": "models/oral-surgery/wisdom-tooth-extraction.glb",
+        "manifest": "models/oral-surgery/wisdom-tooth-extraction-manifest.json",
+        "validation": "models/oral-surgery/wisdom-tooth-extraction-validation.json",
+        "preview": "models/oral-surgery/wisdom-tooth-extraction-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1394.49,
+        "triangles": 35456,
+        "vertices": 17770,
+        "meshes": 21,
+        "materials": 7,
+        "textures": 6,
+        "boundingBoxDimensionsUnits": [
+          2.85,
+          3.617,
+          5.271
+        ],
+        "boundingBoxDimensionsMm": [
+          28.5,
+          36.2,
+          52.7
+        ],
+        "annotationCount": 5,
+        "meshTargetCount": 5,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            5.8,
+            2.0,
+            1.8
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            3.4,
+            0.4,
+            0.8
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 9,
+      "slug": "fixed-orthodontic-braces",
+      "clinicalCode": "ORTH-BRC-01",
+      "category": "orthodontics",
+      "titleEn": "Fixed Metal & Ceramic Braces",
+      "titleTa": "பல் கிளிப் சிகிச்சை (Fixed Braces)",
+      "jawScope": "Complete Dual Dental Arches (Upper Maxilla & Lower Mandible, 28 teeth)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-09-fixed-orthodontic-braces.glb",
+        "manifest": "manifests/fixed-orthodontic-braces.manifest.json",
+        "preview": "previews/fixed-orthodontic-braces-preview.png",
+        "extraPreviews": [
+          "previews/fixed-orthodontic-braces-detail.png"
+        ]
+      },
+      "webPublicTargetPath": "/models/procedure-09-fixed-orthodontic-braces.glb",
+      "sourceLabPaths": {
+        "glb": "models/orthodontics/fixed-orthodontic-braces.glb",
+        "manifest": "models/orthodontics/fixed-orthodontic-braces-manifest.json",
+        "validation": "models/orthodontics/fixed-orthodontic-braces-validation.json",
+        "preview": "models/orthodontics/fixed-orthodontic-braces-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 2237.93,
+        "triangles": 74176,
+        "vertices": 37256,
+        "meshes": 84,
+        "materials": 7,
+        "textures": 3,
+        "boundingBoxDimensionsUnits": [
+          7.98,
+          5.106,
+          5.268
+        ],
+        "boundingBoxDimensionsMm": [
+          79.8,
+          51.1,
+          52.7
+        ],
+        "annotationCount": 6,
+        "meshTargetCount": 3,
+        "groupTargetCount": 3,
+        "performanceTier": "HIGH_LOAD_MOBILE"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            2.6,
+            1.4,
+            11.4
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            0.0,
+            0.3,
+            5.6
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 10,
+      "slug": "professional-teeth-whitening",
+      "clinicalCode": "COSM-WHT-01",
+      "category": "other",
+      "titleEn": "Professional Teeth Whitening",
+      "titleTa": "பல் வெளுப்பாக்குதல் (Professional Teeth Whitening)",
+      "jawScope": "Full Maxillary & Mandibular Anterior-Premolar Smile Segment",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-10-professional-teeth-whitening.glb",
+        "manifest": "manifests/professional-teeth-whitening.manifest.json",
+        "preview": "previews/professional-teeth-whitening-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-10-professional-teeth-whitening.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/professional-teeth-whitening.glb",
+        "manifest": "models/other/professional-teeth-whitening-manifest.json",
+        "validation": "models/other/professional-teeth-whitening-validation.json",
+        "preview": "models/other/professional-teeth-whitening-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 2115.45,
+        "triangles": 71664,
+        "vertices": 35900,
+        "meshes": 34,
+        "materials": 5,
+        "textures": 2,
+        "boundingBoxDimensionsUnits": [
+          7.98,
+          5.066,
+          4.813
+        ],
+        "boundingBoxDimensionsMm": [
+          79.8,
+          50.7,
+          48.1
+        ],
+        "annotationCount": 2,
+        "meshTargetCount": 1,
+        "groupTargetCount": 1,
+        "performanceTier": "HIGH_LOAD_MOBILE"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            0.0,
+            0.8,
+            10.6
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 11,
+      "slug": "dental-sealants",
+      "clinicalCode": "PREV-SLT-01",
+      "category": "other",
+      "titleEn": "Dental Sealants",
+      "titleTa": "பல் சீலண்ட் பாதுகாப்பு பூச்சு (Dental Sealants)",
+      "jawScope": "Posterior Partial Mandibular Jaw (Molar & Premolars)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-11-dental-sealants.glb",
+        "manifest": "manifests/dental-sealants.manifest.json",
+        "preview": "previews/dental-sealants-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-11-dental-sealants.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/dental-sealants.glb",
+        "manifest": "models/other/dental-sealants-manifest.json",
+        "validation": "models/other/dental-sealants-validation.json",
+        "preview": "models/other/dental-sealants-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1146.65,
+        "triangles": 29448,
+        "vertices": 14758,
+        "meshes": 17,
+        "materials": 6,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          2.705,
+          2.979,
+          3.912
+        ],
+        "boundingBoxDimensionsMm": [
+          27.1,
+          29.8,
+          39.1
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 2,
+        "groupTargetCount": 1,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            3.4,
+            5.6,
+            2.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 12,
+      "slug": "topical-fluoride-treatment",
+      "clinicalCode": "PREV-FLU-01",
+      "category": "other",
+      "titleEn": "Topical Fluoride Treatment",
+      "titleTa": "மேற்பரப்பு ஃப்ளூரைடு சிகிச்சை (Topical Fluoride)",
+      "jawScope": "Anterior Maxillary Jaw Segment (6 teeth)",
+      "phaseCGrade": "B",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-12-topical-fluoride-treatment.glb",
+        "manifest": "manifests/topical-fluoride-treatment.manifest.json",
+        "preview": "previews/topical-fluoride-treatment-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-12-topical-fluoride-treatment.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/topical-fluoride-treatment.glb",
+        "manifest": "models/other/topical-fluoride-treatment-manifest.json",
+        "validation": "models/other/topical-fluoride-treatment-validation.json",
+        "preview": "models/other/topical-fluoride-treatment-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 631.48,
+        "triangles": 18176,
+        "vertices": 9114,
+        "meshes": 13,
+        "materials": 5,
+        "textures": 3,
+        "boundingBoxDimensionsUnits": [
+          4.43,
+          2.802,
+          2.595
+        ],
+        "boundingBoxDimensionsMm": [
+          44.3,
+          28.0,
+          25.9
+        ],
+        "annotationCount": 2,
+        "meshTargetCount": 2,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            1.8,
+            0.6,
+            5.4
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": true,
+        "blendMaterials": [
+          "Mat_Fluoride_Varnish"
+        ],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 13,
+      "slug": "custom-night-guard-bruxism",
+      "clinicalCode": "PREV-BRX-01",
+      "category": "other",
+      "titleEn": "Custom Night Guard for Bruxism",
+      "titleTa": "இரவு நேர பல் பாதுகாப்பு அட்டை (Night Guard)",
+      "jawScope": "Complete Maxillary Arch + Opposing Mandibular Reference",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-13-custom-night-guard-bruxism.glb",
+        "manifest": "manifests/custom-night-guard-bruxism.manifest.json",
+        "preview": "previews/custom-night-guard-bruxism-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-13-custom-night-guard-bruxism.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/custom-night-guard-bruxism.glb",
+        "manifest": "models/other/custom-night-guard-bruxism-manifest.json",
+        "validation": "models/other/custom-night-guard-bruxism-validation.json",
+        "preview": "models/other/custom-night-guard-bruxism-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1281.07,
+        "triangles": 38624,
+        "vertices": 19346,
+        "meshes": 17,
+        "materials": 5,
+        "textures": 4,
+        "boundingBoxDimensionsUnits": [
+          7.98,
+          3.196,
+          4.813
+        ],
+        "boundingBoxDimensionsMm": [
+          79.8,
+          32.0,
+          48.1
+        ],
+        "annotationCount": 2,
+        "meshTargetCount": 1,
+        "groupTargetCount": 1,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            3.2,
+            -3.2,
+            8.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": true,
+        "blendMaterials": [
+          "Mat_Clear_Aligner_Polymer"
+        ],
+        "doubleSidedMaterials": [
+          "Mat_Clear_Aligner_Polymer"
+        ],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 14,
+      "slug": "sports-mouthguard-trauma-prevention",
+      "clinicalCode": "PREV-SPT-01",
+      "category": "other",
+      "titleEn": "Custom Sports Mouthguard",
+      "titleTa": "விளையாட்டு வீரர்களுக்கான பல் பாதுகாப்பு கவசம் (Sports Mouthguard)",
+      "jawScope": "Complete Maxillary Dental Arch & Alveolar Ridge",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-14-sports-mouthguard-trauma-prevention.glb",
+        "manifest": "manifests/sports-mouthguard-trauma-prevention.manifest.json",
+        "preview": "previews/sports-mouthguard-trauma-prevention-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-14-sports-mouthguard-trauma-prevention.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/sports-mouthguard-trauma-prevention.glb",
+        "manifest": "models/other/sports-mouthguard-trauma-prevention-manifest.json",
+        "validation": "models/other/sports-mouthguard-trauma-prevention-validation.json",
+        "preview": "models/other/sports-mouthguard-trauma-prevention-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1194.58,
+        "triangles": 38624,
+        "vertices": 19346,
+        "meshes": 17,
+        "materials": 4,
+        "textures": 3,
+        "boundingBoxDimensionsUnits": [
+          7.98,
+          3.356,
+          4.912
+        ],
+        "boundingBoxDimensionsMm": [
+          79.8,
+          33.6,
+          49.1
+        ],
+        "annotationCount": 2,
+        "meshTargetCount": 1,
+        "groupTargetCount": 1,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            3.4,
+            -2.4,
+            9.8
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 15,
+      "slug": "inlays-and-onlays",
+      "clinicalCode": "REST-INO-01",
+      "category": "restorative",
+      "titleEn": "Inlays & Onlays",
+      "titleTa": "பீங்கான் இன்லே மற்றும் ஆன்லே அடைப்புகள் (Inlays & Onlays)",
+      "jawScope": "Posterior Partial Mandibular Jaw (3-tooth segment)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-15-inlays-and-onlays.glb",
+        "manifest": "manifests/inlays-and-onlays.manifest.json",
+        "preview": "previews/inlays-and-onlays-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-15-inlays-and-onlays.glb",
+      "sourceLabPaths": {
+        "glb": "models/restorative/inlays-and-onlays.glb",
+        "manifest": "models/restorative/inlays-and-onlays-manifest.json",
+        "validation": "models/restorative/inlays-and-onlays-validation.json",
+        "preview": "models/restorative/inlays-and-onlays-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1263.43,
+        "triangles": 33716,
+        "vertices": 16894,
+        "meshes": 17,
+        "materials": 6,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          2.705,
+          3.482,
+          3.912
+        ],
+        "boundingBoxDimensionsMm": [
+          27.1,
+          34.8,
+          39.1
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 3,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            4.6,
+            2.4,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 16,
+      "slug": "direct-composite-bonding",
+      "clinicalCode": "REST-BND-01",
+      "category": "restorative",
+      "titleEn": "Direct Composite Bonding",
+      "titleTa": "பல் நிற காம்போசிட் பிணைப்பு சீரமைப்பு (Composite Bonding)",
+      "jawScope": "Anterior Maxillary Jaw Segment (Central & Lateral Incisors)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-16-direct-composite-bonding.glb",
+        "manifest": "manifests/direct-composite-bonding.manifest.json",
+        "preview": "previews/direct-composite-bonding-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-16-direct-composite-bonding.glb",
+      "sourceLabPaths": {
+        "glb": "models/restorative/direct-composite-bonding.glb",
+        "manifest": "models/restorative/direct-composite-bonding-manifest.json",
+        "validation": "models/restorative/direct-composite-bonding-validation.json",
+        "preview": "models/restorative/direct-composite-bonding-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1172.77,
+        "triangles": 30392,
+        "vertices": 15230,
+        "meshes": 17,
+        "materials": 7,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          5.105,
+          3.002,
+          2.182
+        ],
+        "boundingBoxDimensionsMm": [
+          51.1,
+          30.0,
+          21.8
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 3,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            1.0,
+            0.4,
+            6.4
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": true,
+        "blendMaterials": [
+          "Mat_Clear_Aligner_Polymer"
+        ],
+        "doubleSidedMaterials": [
+          "Mat_Clear_Aligner_Polymer"
+        ],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 17,
+      "slug": "pulp-capping",
+      "clinicalCode": "REST-PCP-01",
+      "category": "restorative",
+      "titleEn": "Direct & Indirect Pulp Capping",
+      "titleTa": "நரம்பு பாதுகாப்பு சிகிச்சை (Direct & Indirect Pulp Capping)",
+      "jawScope": "Posterior Partial Mandibular Jaw (Molar cross-section)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-17-pulp-capping.glb",
+        "manifest": "manifests/pulp-capping.manifest.json",
+        "preview": "previews/pulp-capping-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-17-pulp-capping.glb",
+      "sourceLabPaths": {
+        "glb": "models/restorative/pulp-capping.glb",
+        "manifest": "models/restorative/pulp-capping-manifest.json",
+        "validation": "models/restorative/pulp-capping-validation.json",
+        "preview": "models/restorative/pulp-capping-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1361.67,
+        "triangles": 37216,
+        "vertices": 18646,
+        "meshes": 19,
+        "materials": 8,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          2.705,
+          2.979,
+          3.912
+        ],
+        "boundingBoxDimensionsMm": [
+          27.1,
+          29.8,
+          39.1
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 3,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            5.2,
+            1.8,
+            2.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 18,
+      "slug": "endodontic-retreatment",
+      "clinicalCode": "ENDO-RET-01",
+      "category": "endodontics",
+      "titleEn": "Endodontic Retreatment",
+      "titleTa": "மறு வேர் கால்வாய் சிகிச்சை (Root Canal Retreatment)",
+      "jawScope": "Posterior Partial Mandibular Jaw (4-tooth quadrant)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-18-endodontic-retreatment.glb",
+        "manifest": "manifests/endodontic-retreatment.manifest.json",
+        "preview": "previews/endodontic-retreatment-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-18-endodontic-retreatment.glb",
+      "sourceLabPaths": {
+        "glb": "models/endodontics/endodontic-retreatment.glb",
+        "manifest": "models/endodontics/endodontic-retreatment-manifest.json",
+        "validation": "models/endodontics/endodontic-retreatment-validation.json",
+        "preview": "models/endodontics/endodontic-retreatment-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1552.76,
+        "triangles": 44032,
+        "vertices": 22062,
+        "meshes": 23,
+        "materials": 10,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          3.149,
+          3.323,
+          4.406
+        ],
+        "boundingBoxDimensionsMm": [
+          31.5,
+          33.2,
+          44.1
+        ],
+        "annotationCount": 5,
+        "meshTargetCount": 5,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            5.2,
+            1.8,
+            2.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 19,
+      "slug": "apicoectomy",
+      "clinicalCode": "ENDO-API-01",
+      "category": "endodontics",
+      "titleEn": "Apicoectomy (Root-End Microsurgery)",
+      "titleTa": "வேர் முனை நுண் அறுவை சிகிச்சை (Apicoectomy)",
+      "jawScope": "Anterior Maxillary Jaw Segment (Incisor-Canine bone block)",
+      "phaseCGrade": "B",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-19-apicoectomy.glb",
+        "manifest": "manifests/apicoectomy.manifest.json",
+        "preview": "previews/apicoectomy-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-19-apicoectomy.glb",
+      "sourceLabPaths": {
+        "glb": "models/endodontics/apicoectomy.glb",
+        "manifest": "models/endodontics/apicoectomy-manifest.json",
+        "validation": "models/endodontics/apicoectomy-validation.json",
+        "preview": "models/endodontics/apicoectomy-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1407.89,
+        "triangles": 36020,
+        "vertices": 18048,
+        "meshes": 19,
+        "materials": 8,
+        "textures": 6,
+        "boundingBoxDimensionsUnits": [
+          5.105,
+          3.002,
+          2.456
+        ],
+        "boundingBoxDimensionsMm": [
+          51.1,
+          30.0,
+          24.6
+        ],
+        "annotationCount": 4,
+        "meshTargetCount": 4,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            1.2,
+            0.8,
+            6.6
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 20,
+      "slug": "internal-tooth-bleaching",
+      "clinicalCode": "ENDO-IBL-01",
+      "category": "endodontics",
+      "titleEn": "Internal Tooth Bleaching",
+      "titleTa": "உட்புற பல் வெளுப்பாக்குதல் (Internal Bleaching)",
+      "jawScope": "Anterior Maxillary Jaw Segment (#11–#22)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-20-internal-tooth-bleaching.glb",
+        "manifest": "manifests/internal-tooth-bleaching.manifest.json",
+        "preview": "previews/internal-tooth-bleaching-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-20-internal-tooth-bleaching.glb",
+      "sourceLabPaths": {
+        "glb": "models/endodontics/internal-tooth-bleaching.glb",
+        "manifest": "models/endodontics/internal-tooth-bleaching-manifest.json",
+        "validation": "models/endodontics/internal-tooth-bleaching-validation.json",
+        "preview": "models/endodontics/internal-tooth-bleaching-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1392.95,
+        "triangles": 38316,
+        "vertices": 19198,
+        "meshes": 20,
+        "materials": 9,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          5.105,
+          3.002,
+          2.182
+        ],
+        "boundingBoxDimensionsMm": [
+          51.1,
+          30.0,
+          21.8
+        ],
+        "annotationCount": 4,
+        "meshTargetCount": 4,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            1.2,
+            0.4,
+            6.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 21,
+      "slug": "gingival-flap-surgery",
+      "clinicalCode": "PERIO-FLP-01",
+      "category": "periodontics",
+      "titleEn": "Gingival Flap Surgery",
+      "titleTa": "ஈறு மடல் அறுவை சிகிச்சை (Flap Surgery)",
+      "jawScope": "Posterior Partial Mandibular Jaw (Periodontal quadrant)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-21-gingival-flap-surgery.glb",
+        "manifest": "manifests/gingival-flap-surgery.manifest.json",
+        "preview": "previews/gingival-flap-surgery-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-21-gingival-flap-surgery.glb",
+      "sourceLabPaths": {
+        "glb": "models/periodontics/gingival-flap-surgery.glb",
+        "manifest": "models/periodontics/gingival-flap-surgery-manifest.json",
+        "validation": "models/periodontics/gingival-flap-surgery-validation.json",
+        "preview": "models/periodontics/gingival-flap-surgery-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1415.54,
+        "triangles": 36228,
+        "vertices": 18156,
+        "meshes": 21,
+        "materials": 7,
+        "textures": 6,
+        "boundingBoxDimensionsUnits": [
+          3.149,
+          3.179,
+          4.406
+        ],
+        "boundingBoxDimensionsMm": [
+          31.5,
+          31.8,
+          44.1
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 2,
+        "groupTargetCount": 1,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            5.4,
+            1.8,
+            2.4
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 22,
+      "slug": "gum-grafting",
+      "clinicalCode": "PERIO-GFT-01",
+      "category": "periodontics",
+      "titleEn": "Gum Grafting (Soft Tissue Augmentation)",
+      "titleTa": "ஈறு ஒட்டு சிகிச்சை (Gum Grafting)",
+      "jawScope": "Anterior-Premolar Mandibular Jaw Segment",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-22-gum-grafting.glb",
+        "manifest": "manifests/gum-grafting.manifest.json",
+        "preview": "previews/gum-grafting-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-22-gum-grafting.glb",
+      "sourceLabPaths": {
+        "glb": "models/periodontics/gum-grafting.glb",
+        "manifest": "models/periodontics/gum-grafting-manifest.json",
+        "validation": "models/periodontics/gum-grafting-validation.json",
+        "preview": "models/periodontics/gum-grafting-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 852.14,
+        "triangles": 23012,
+        "vertices": 11536,
+        "meshes": 15,
+        "materials": 6,
+        "textures": 4,
+        "boundingBoxDimensionsUnits": [
+          3.3,
+          3.079,
+          2.954
+        ],
+        "boundingBoxDimensionsMm": [
+          33.0,
+          30.8,
+          29.5
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 3,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            3.6,
+            1.4,
+            4.6
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 23,
+      "slug": "crown-lengthening",
+      "clinicalCode": "PERIO-CRW-01",
+      "category": "periodontics",
+      "titleEn": "Crown Lengthening",
+      "titleTa": "பல் நீட்டிப்பு சிகிச்சை (Crown Lengthening)",
+      "jawScope": "Anterior-Premolar Maxillary Jaw Segment",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-23-crown-lengthening.glb",
+        "manifest": "manifests/crown-lengthening.manifest.json",
+        "preview": "previews/crown-lengthening-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-23-crown-lengthening.glb",
+      "sourceLabPaths": {
+        "glb": "models/periodontics/crown-lengthening.glb",
+        "manifest": "models/periodontics/crown-lengthening-manifest.json",
+        "validation": "models/periodontics/crown-lengthening-validation.json",
+        "preview": "models/periodontics/crown-lengthening-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1271.23,
+        "triangles": 34048,
+        "vertices": 17056,
+        "meshes": 16,
+        "materials": 5,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          3.582,
+          3.043,
+          3.313
+        ],
+        "boundingBoxDimensionsMm": [
+          35.8,
+          30.4,
+          33.1
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 3,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            3.8,
+            1.2,
+            6.6
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 24,
+      "slug": "frenectomy",
+      "clinicalCode": "PERIO-FRN-01",
+      "category": "periodontics",
+      "titleEn": "Frenectomy (Labial & Lingual)",
+      "titleTa": "ஃபிரனெக்டமி (ஈறு/நாக்கு இணைப்பு திசு நீக்கம்)",
+      "jawScope": "Anterior Maxillary Jaw Segment with Upper Lip Vestibule",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-24-frenectomy.glb",
+        "manifest": "manifests/frenectomy.manifest.json",
+        "preview": "previews/frenectomy-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-24-frenectomy.glb",
+      "sourceLabPaths": {
+        "glb": "models/periodontics/frenectomy.glb",
+        "manifest": "models/periodontics/frenectomy-manifest.json",
+        "validation": "models/periodontics/frenectomy-validation.json",
+        "preview": "models/periodontics/frenectomy-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 675.0,
+        "triangles": 17072,
+        "vertices": 8552,
+        "meshes": 8,
+        "materials": 5,
+        "textures": 4,
+        "boundingBoxDimensionsUnits": [
+          4.014,
+          2.869,
+          2.218
+        ],
+        "boundingBoxDimensionsMm": [
+          40.1,
+          28.7,
+          22.2
+        ],
+        "annotationCount": 4,
+        "meshTargetCount": 3,
+        "groupTargetCount": 1,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            0.4,
+            0.6,
+            6.4
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 25,
+      "slug": "socket-preservation-bone-graft",
+      "clinicalCode": "OMFS-SCK-01",
+      "category": "oral-surgery",
+      "titleEn": "Socket Preservation & Bone Grafting",
+      "titleTa": "பல் எடுத்த பின் எலும்பு பாதுகாப்பு ஒட்டு (Socket Preservation)",
+      "jawScope": "Posterior Partial Mandibular Jaw (Extraction site + adjacent teeth)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-25-socket-preservation-bone-graft.glb",
+        "manifest": "manifests/socket-preservation-bone-graft.manifest.json",
+        "preview": "previews/socket-preservation-bone-graft-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-25-socket-preservation-bone-graft.glb",
+      "sourceLabPaths": {
+        "glb": "models/oral-surgery/socket-preservation-bone-graft.glb",
+        "manifest": "models/oral-surgery/socket-preservation-bone-graft-manifest.json",
+        "validation": "models/oral-surgery/socket-preservation-bone-graft-validation.json",
+        "preview": "models/oral-surgery/socket-preservation-bone-graft-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1384.07,
+        "triangles": 37144,
+        "vertices": 18656,
+        "meshes": 42,
+        "materials": 9,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          3.149,
+          3.179,
+          4.406
+        ],
+        "boundingBoxDimensionsMm": [
+          31.5,
+          31.8,
+          44.1
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 1,
+        "groupTargetCount": 2,
+        "performanceTier": "MODERATE"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            5.2,
+            2.4,
+            2.4
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": true,
+        "blendMaterials": [
+          "Mat_Collagen_Membrane"
+        ],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 26,
+      "slug": "alveolar-ridge-augmentation",
+      "clinicalCode": "OMFS-RDG-01",
+      "category": "oral-surgery",
+      "titleEn": "Alveolar Ridge Augmentation",
+      "titleTa": "தாடை எலும்பு கட்டமைப்பு மறுசீரமைப்பு (Ridge Augmentation)",
+      "jawScope": "Partial Mandibular Jaw (Atrophic knife-edge edentulous span)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-26-alveolar-ridge-augmentation.glb",
+        "manifest": "manifests/alveolar-ridge-augmentation.manifest.json",
+        "preview": "previews/alveolar-ridge-augmentation-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-26-alveolar-ridge-augmentation.glb",
+      "sourceLabPaths": {
+        "glb": "models/oral-surgery/alveolar-ridge-augmentation.glb",
+        "manifest": "models/oral-surgery/alveolar-ridge-augmentation-manifest.json",
+        "validation": "models/oral-surgery/alveolar-ridge-augmentation-validation.json",
+        "preview": "models/oral-surgery/alveolar-ridge-augmentation-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1278.3,
+        "triangles": 34160,
+        "vertices": 17118,
+        "meshes": 19,
+        "materials": 9,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          3.149,
+          3.179,
+          4.406
+        ],
+        "boundingBoxDimensionsMm": [
+          31.5,
+          31.8,
+          44.1
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 2,
+        "groupTargetCount": 1,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            5.4,
+            2.0,
+            2.6
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": true,
+        "blendMaterials": [
+          "Mat_Collagen_Membrane"
+        ],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 27,
+      "slug": "sinus-lift",
+      "clinicalCode": "OMFS-SNS-01",
+      "category": "oral-surgery",
+      "titleEn": "Sinus Lift (Sinus Augmentation)",
+      "titleTa": "மேல் தாடை சைனஸ் எலும்பு ஏற்ற சிகிச்சை (Sinus Lift)",
+      "jawScope": "Posterior Maxillary Jaw Segment with Maxillary Sinus Cavity",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-27-sinus-lift.glb",
+        "manifest": "manifests/sinus-lift.manifest.json",
+        "preview": "previews/sinus-lift-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-27-sinus-lift.glb",
+      "sourceLabPaths": {
+        "glb": "models/oral-surgery/sinus-lift.glb",
+        "manifest": "models/oral-surgery/sinus-lift-manifest.json",
+        "validation": "models/oral-surgery/sinus-lift-validation.json",
+        "preview": "models/oral-surgery/sinus-lift-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1239.86,
+        "triangles": 32848,
+        "vertices": 16458,
+        "meshes": 17,
+        "materials": 7,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          2.606,
+          3.11,
+          3.812
+        ],
+        "boundingBoxDimensionsMm": [
+          26.1,
+          31.1,
+          38.1
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 3,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            5.4,
+            1.4,
+            2.4
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": true,
+        "blendMaterials": [
+          "Mat_Collagen_Membrane"
+        ],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 28,
+      "slug": "dental-abscess-management",
+      "clinicalCode": "OMFS-ABS-01",
+      "category": "oral-surgery",
+      "titleEn": "Dental Abscess Management",
+      "titleTa": "பல் சீழ்கட்டி மற்றும் அவசர தொற்று சிகிச்சை (Abscess Management)",
+      "jawScope": "Posterior Partial Mandibular Jaw with Vestibular Mucosa",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-28-dental-abscess-management.glb",
+        "manifest": "manifests/dental-abscess-management.manifest.json",
+        "preview": "previews/dental-abscess-management-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-28-dental-abscess-management.glb",
+      "sourceLabPaths": {
+        "glb": "models/oral-surgery/dental-abscess-management.glb",
+        "manifest": "models/oral-surgery/dental-abscess-management-manifest.json",
+        "validation": "models/oral-surgery/dental-abscess-management-validation.json",
+        "preview": "models/oral-surgery/dental-abscess-management-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1372.43,
+        "triangles": 34644,
+        "vertices": 17364,
+        "meshes": 21,
+        "materials": 8,
+        "textures": 6,
+        "boundingBoxDimensionsUnits": [
+          3.308,
+          3.179,
+          4.406
+        ],
+        "boundingBoxDimensionsMm": [
+          33.1,
+          31.8,
+          44.1
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 3,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            5.4,
+            1.8,
+            2.6
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 29,
+      "slug": "implant-supported-bridge",
+      "clinicalCode": "IMPL-BRG-01",
+      "category": "implantology",
+      "titleEn": "Implant-Supported Bridge",
+      "titleTa": "இம்பிளான்ட் தாங்கும் பல் பாலம் (Implant Bridge)",
+      "jawScope": "Posterior Partial Mandibular Jaw (3-unit edentulous span + adjacent teeth)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-29-implant-supported-bridge.glb",
+        "manifest": "manifests/implant-supported-bridge.manifest.json",
+        "preview": "previews/implant-supported-bridge-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-29-implant-supported-bridge.glb",
+      "sourceLabPaths": {
+        "glb": "models/implantology/implant-supported-bridge.glb",
+        "manifest": "models/implantology/implant-supported-bridge-manifest.json",
+        "validation": "models/implantology/implant-supported-bridge-validation.json",
+        "preview": "models/implantology/implant-supported-bridge-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1807.98,
+        "triangles": 53460,
+        "vertices": 26772,
+        "meshes": 21,
+        "materials": 9,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          3.309,
+          3.179,
+          5.383
+        ],
+        "boundingBoxDimensionsMm": [
+          33.1,
+          31.8,
+          53.8
+        ],
+        "annotationCount": 5,
+        "meshTargetCount": 5,
+        "groupTargetCount": 0,
+        "performanceTier": "MODERATE"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            5.6,
+            2.0,
+            2.8
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 30,
+      "slug": "full-arch-implant-restoration",
+      "clinicalCode": "IMPL-FLA-01",
+      "category": "implantology",
+      "titleEn": "Full-Arch Implant Restoration (Fixed All-on-X)",
+      "titleTa": "முழு தாடை இம்பிளான்ட் பல் சீரமைப்பு (Full-Arch All-on-4/6)",
+      "jawScope": "Complete Edentulous Mandibular Jaw + Maxillary Reference",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-30-full-arch-implant-restoration.glb",
+        "manifest": "manifests/full-arch-implant-restoration.manifest.json",
+        "preview": "previews/full-arch-implant-restoration-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-30-full-arch-implant-restoration.glb",
+      "sourceLabPaths": {
+        "glb": "models/implantology/full-arch-implant-restoration.glb",
+        "manifest": "models/implantology/full-arch-implant-restoration-manifest.json",
+        "validation": "models/implantology/full-arch-implant-restoration-validation.json",
+        "preview": "models/implantology/full-arch-implant-restoration-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 2266.89,
+        "triangles": 74272,
+        "vertices": 37188,
+        "meshes": 26,
+        "materials": 7,
+        "textures": 2,
+        "boundingBoxDimensionsUnits": [
+          7.309,
+          3.439,
+          4.44
+        ],
+        "boundingBoxDimensionsMm": [
+          73.1,
+          34.4,
+          44.4
+        ],
+        "annotationCount": 4,
+        "meshTargetCount": 2,
+        "groupTargetCount": 2,
+        "performanceTier": "HIGH_LOAD_MOBILE"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            3.6,
+            3.2,
+            8.8
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 31,
+      "slug": "complete-removable-dentures",
+      "clinicalCode": "PROS-CRD-01",
+      "category": "prosthodontics",
+      "titleEn": "Complete Removable Dentures",
+      "titleTa": "முழுமையான செயற்கைப் பல் வரிசை (Complete Dentures)",
+      "jawScope": "Complete Edentulous Maxillary Arch & Palatal Vault",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-31-complete-removable-dentures.glb",
+        "manifest": "manifests/complete-removable-dentures.manifest.json",
+        "preview": "previews/complete-removable-dentures-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-31-complete-removable-dentures.glb",
+      "sourceLabPaths": {
+        "glb": "models/prosthodontics/complete-removable-dentures.glb",
+        "manifest": "models/prosthodontics/complete-removable-dentures-manifest.json",
+        "validation": "models/prosthodontics/complete-removable-dentures-validation.json",
+        "preview": "models/prosthodontics/complete-removable-dentures-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1263.97,
+        "triangles": 41120,
+        "vertices": 20598,
+        "meshes": 19,
+        "materials": 4,
+        "textures": 2,
+        "boundingBoxDimensionsUnits": [
+          7.861,
+          3.746,
+          5.396
+        ],
+        "boundingBoxDimensionsMm": [
+          78.6,
+          37.5,
+          54.0
+        ],
+        "annotationCount": 4,
+        "meshTargetCount": 3,
+        "groupTargetCount": 1,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            3.4,
+            1.8,
+            8.8
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 32,
+      "slug": "removable-partial-dentures",
+      "clinicalCode": "PROS-RPD-01",
+      "category": "prosthodontics",
+      "titleEn": "Removable Partial Dentures",
+      "titleTa": "பகுதி செயற்கைப் பல் வரிசை (Removable Partial Dentures)",
+      "jawScope": "Complete Mandibular Arch (Kennedy Class I/II partial edentulism)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-32-removable-partial-dentures.glb",
+        "manifest": "manifests/removable-partial-dentures.manifest.json",
+        "preview": "previews/removable-partial-dentures-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-32-removable-partial-dentures.glb",
+      "sourceLabPaths": {
+        "glb": "models/prosthodontics/removable-partial-dentures.glb",
+        "manifest": "models/prosthodontics/removable-partial-dentures-manifest.json",
+        "validation": "models/prosthodontics/removable-partial-dentures-validation.json",
+        "preview": "models/prosthodontics/removable-partial-dentures-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1343.99,
+        "triangles": 43920,
+        "vertices": 22002,
+        "meshes": 21,
+        "materials": 6,
+        "textures": 3,
+        "boundingBoxDimensionsUnits": [
+          7.523,
+          3.218,
+          4.617
+        ],
+        "boundingBoxDimensionsMm": [
+          75.2,
+          32.2,
+          46.2
+        ],
+        "annotationCount": 4,
+        "meshTargetCount": 1,
+        "groupTargetCount": 3,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            3.6,
+            5.8,
+            6.4
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 33,
+      "slug": "full-mouth-rehabilitation",
+      "clinicalCode": "PROS-FMR-01",
+      "category": "prosthodontics",
+      "titleEn": "Full-Mouth Rehabilitation",
+      "titleTa": "முழு வாய் மறுசீரமைப்பு (Full-Mouth Rehabilitation)",
+      "jawScope": "Complete Dual Dental Arches (Upper & Lower Jaws, 28 teeth)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-33-full-mouth-rehabilitation.glb",
+        "manifest": "manifests/full-mouth-rehabilitation.manifest.json",
+        "preview": "previews/full-mouth-rehabilitation-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-33-full-mouth-rehabilitation.glb",
+      "sourceLabPaths": {
+        "glb": "models/prosthodontics/full-mouth-rehabilitation.glb",
+        "manifest": "models/prosthodontics/full-mouth-rehabilitation-manifest.json",
+        "validation": "models/prosthodontics/full-mouth-rehabilitation-validation.json",
+        "preview": "models/prosthodontics/full-mouth-rehabilitation-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 2184.05,
+        "triangles": 71104,
+        "vertices": 35616,
+        "meshes": 32,
+        "materials": 4,
+        "textures": 3,
+        "boundingBoxDimensionsUnits": [
+          7.98,
+          5.146,
+          4.813
+        ],
+        "boundingBoxDimensionsMm": [
+          79.8,
+          51.5,
+          48.1
+        ],
+        "annotationCount": 4,
+        "meshTargetCount": 0,
+        "groupTargetCount": 4,
+        "performanceTier": "HIGH_LOAD_MOBILE"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            2.6,
+            1.4,
+            11.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 34,
+      "slug": "clear-aligners",
+      "clinicalCode": "ORTH-ALN-01",
+      "category": "orthodontics",
+      "titleEn": "Clear Aligners",
+      "titleTa": "கண்ணுக்குத் தெரியாத பல் கிளிப்புகள் (Clear Aligners)",
+      "jawScope": "Complete Dual Dental Arches (Upper & Lower Jaws)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-34-clear-aligners.glb",
+        "manifest": "manifests/clear-aligners.manifest.json",
+        "preview": "previews/clear-aligners-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-34-clear-aligners.glb",
+      "sourceLabPaths": {
+        "glb": "models/orthodontics/clear-aligners.glb",
+        "manifest": "models/orthodontics/clear-aligners-manifest.json",
+        "validation": "models/orthodontics/clear-aligners-validation.json",
+        "preview": "models/orthodontics/clear-aligners-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 2285.98,
+        "triangles": 77392,
+        "vertices": 38788,
+        "meshes": 46,
+        "materials": 5,
+        "textures": 3,
+        "boundingBoxDimensionsUnits": [
+          7.98,
+          5.106,
+          4.813
+        ],
+        "boundingBoxDimensionsMm": [
+          79.8,
+          51.1,
+          48.1
+        ],
+        "annotationCount": 5,
+        "meshTargetCount": 2,
+        "groupTargetCount": 3,
+        "performanceTier": "HIGH_LOAD_MOBILE"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            2.6,
+            1.4,
+            11.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": true,
+        "blendMaterials": [
+          "Mat_Clear_Aligner_Polymer"
+        ],
+        "doubleSidedMaterials": [
+          "Mat_Clear_Aligner_Polymer"
+        ],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 35,
+      "slug": "palatal-expander",
+      "clinicalCode": "ORTH-EXP-01",
+      "category": "orthodontics",
+      "titleEn": "Rapid Palatal Expander",
+      "titleTa": "மேல்தாடை விரிவாக்கும் சாதனம் (Palatal Expander)",
+      "jawScope": "Complete Maxillary Arch & Hard Palate Vault",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-35-palatal-expander.glb",
+        "manifest": "manifests/palatal-expander.manifest.json",
+        "preview": "previews/palatal-expander-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-35-palatal-expander.glb",
+      "sourceLabPaths": {
+        "glb": "models/orthodontics/palatal-expander.glb",
+        "manifest": "models/orthodontics/palatal-expander-manifest.json",
+        "validation": "models/orthodontics/palatal-expander-validation.json",
+        "preview": "models/orthodontics/palatal-expander-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1384.91,
+        "triangles": 45188,
+        "vertices": 22648,
+        "meshes": 27,
+        "materials": 6,
+        "textures": 3,
+        "boundingBoxDimensionsUnits": [
+          7.98,
+          2.896,
+          5.516
+        ],
+        "boundingBoxDimensionsMm": [
+          79.8,
+          29.0,
+          55.2
+        ],
+        "annotationCount": 4,
+        "meshTargetCount": 3,
+        "groupTargetCount": 1,
+        "performanceTier": "MODERATE"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            0.0,
+            -7.8,
+            2.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 36,
+      "slug": "orthodontic-retainers",
+      "clinicalCode": "ORTH-RET-01",
+      "category": "orthodontics",
+      "titleEn": "Orthodontic Retainers",
+      "titleTa": "பல் சீரமைப்பு தக்கவைக்கும் சாதனம் (Orthodontic Retainers)",
+      "jawScope": "Complete Maxillary & Mandibular Aligned Arches",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-36-orthodontic-retainers.glb",
+        "manifest": "manifests/orthodontic-retainers.manifest.json",
+        "preview": "previews/orthodontic-retainers-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-36-orthodontic-retainers.glb",
+      "sourceLabPaths": {
+        "glb": "models/orthodontics/orthodontic-retainers.glb",
+        "manifest": "models/orthodontics/orthodontic-retainers-manifest.json",
+        "validation": "models/orthodontics/orthodontic-retainers-validation.json",
+        "preview": "models/orthodontics/orthodontic-retainers-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 2263.81,
+        "triangles": 76776,
+        "vertices": 38470,
+        "meshes": 41,
+        "materials": 6,
+        "textures": 3,
+        "boundingBoxDimensionsUnits": [
+          7.98,
+          5.166,
+          5.264
+        ],
+        "boundingBoxDimensionsMm": [
+          79.8,
+          51.7,
+          52.6
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 3,
+        "groupTargetCount": 0,
+        "performanceTier": "HIGH_LOAD_MOBILE"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            2.8,
+            1.4,
+            11.0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 37,
+      "slug": "pediatric-pulpotomy",
+      "clinicalCode": "PEDO-PUL-01",
+      "category": "other",
+      "titleEn": "Pediatric Pulpotomy",
+      "titleTa": "குழந்தைகளுக்கான பால் பல் நரம்பு சிகிச்சை (Pediatric Pulpotomy)",
+      "jawScope": "Pediatric Primary Mandibular Quadrant (Primary molars + developing permanent buds)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-37-pediatric-pulpotomy.glb",
+        "manifest": "manifests/pediatric-pulpotomy.manifest.json",
+        "preview": "previews/pediatric-pulpotomy-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-37-pediatric-pulpotomy.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/pediatric-pulpotomy.glb",
+        "manifest": "models/other/pediatric-pulpotomy-manifest.json",
+        "validation": "models/other/pediatric-pulpotomy-validation.json",
+        "preview": "models/other/pediatric-pulpotomy-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1376.83,
+        "triangles": 37728,
+        "vertices": 18904,
+        "meshes": 20,
+        "materials": 8,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          2.911,
+          3.179,
+          3.494
+        ],
+        "boundingBoxDimensionsMm": [
+          29.1,
+          31.8,
+          34.9
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 2,
+        "groupTargetCount": 1,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            5.0,
+            1.6,
+            2.4
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 38,
+      "slug": "pediatric-stainless-steel-crowns",
+      "clinicalCode": "PEDO-SSC-01",
+      "category": "other",
+      "titleEn": "Pediatric Stainless Steel Crowns",
+      "titleTa": "குழந்தைகளுக்கான எஃகு மகுடம் (Stainless Steel Crowns)",
+      "jawScope": "Pediatric Primary Mandibular Quadrant",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-38-pediatric-stainless-steel-crowns.glb",
+        "manifest": "manifests/pediatric-stainless-steel-crowns.manifest.json",
+        "preview": "previews/pediatric-stainless-steel-crowns-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-38-pediatric-stainless-steel-crowns.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/pediatric-stainless-steel-crowns.glb",
+        "manifest": "models/other/pediatric-stainless-steel-crowns-manifest.json",
+        "validation": "models/other/pediatric-stainless-steel-crowns-validation.json",
+        "preview": "models/other/pediatric-stainless-steel-crowns-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1259.88,
+        "triangles": 33624,
+        "vertices": 16846,
+        "meshes": 16,
+        "materials": 6,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          2.911,
+          3.477,
+          3.494
+        ],
+        "boundingBoxDimensionsMm": [
+          29.1,
+          34.8,
+          34.9
+        ],
+        "annotationCount": 2,
+        "meshTargetCount": 2,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            4.6,
+            2.2,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 39,
+      "slug": "pediatric-space-maintainers",
+      "clinicalCode": "PEDO-SPM-01",
+      "category": "other",
+      "titleEn": "Pediatric Space Maintainers",
+      "titleTa": "இடைவெளி பாதுகாக்கும் சாதனம் (Pediatric Space Maintainers)",
+      "jawScope": "Pediatric Mixed Dentition Mandibular Quadrant",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-39-pediatric-space-maintainers.glb",
+        "manifest": "manifests/pediatric-space-maintainers.manifest.json",
+        "preview": "previews/pediatric-space-maintainers-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-39-pediatric-space-maintainers.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/pediatric-space-maintainers.glb",
+        "manifest": "models/other/pediatric-space-maintainers-manifest.json",
+        "validation": "models/other/pediatric-space-maintainers-validation.json",
+        "preview": "models/other/pediatric-space-maintainers-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1122.81,
+        "triangles": 28684,
+        "vertices": 14370,
+        "meshes": 14,
+        "materials": 7,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          2.911,
+          3.179,
+          3.494
+        ],
+        "boundingBoxDimensionsMm": [
+          29.1,
+          31.8,
+          34.9
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 3,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            4.2,
+            2.8,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 40,
+      "slug": "porcelain-veneers",
+      "clinicalCode": "COSM-VEN-01",
+      "category": "other",
+      "titleEn": "Custom Porcelain Veneers",
+      "titleTa": "பீங்கான் வெனியர்கள் (Custom Porcelain Veneers)",
+      "jawScope": "Anterior Maxillary Jaw Segment (#13–#23)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-40-porcelain-veneers.glb",
+        "manifest": "manifests/porcelain-veneers.manifest.json",
+        "preview": "previews/porcelain-veneers-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-40-porcelain-veneers.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/porcelain-veneers.glb",
+        "manifest": "models/other/porcelain-veneers-manifest.json",
+        "validation": "models/other/porcelain-veneers-validation.json",
+        "preview": "models/other/porcelain-veneers-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 955.5,
+        "triangles": 26912,
+        "vertices": 13480,
+        "meshes": 12,
+        "materials": 5,
+        "textures": 4,
+        "boundingBoxDimensionsUnits": [
+          5.032,
+          2.802,
+          2.247
+        ],
+        "boundingBoxDimensionsMm": [
+          50.3,
+          28.0,
+          22.5
+        ],
+        "annotationCount": 2,
+        "meshTargetCount": 0,
+        "groupTargetCount": 2,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            1.4,
+            0.6,
+            6.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 41,
+      "slug": "gingival-recontouring",
+      "clinicalCode": "COSM-GNG-01",
+      "category": "other",
+      "titleEn": "Aesthetic Gingival Recontouring",
+      "titleTa": "ஈறு சீரமைப்பு அறுவை சிகிச்சை (Aesthetic Gingival Recontouring)",
+      "jawScope": "Anterior Maxillary Smile Sextant (#13–#23)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-41-gingival-recontouring.glb",
+        "manifest": "manifests/gingival-recontouring.manifest.json",
+        "preview": "previews/gingival-recontouring-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-41-gingival-recontouring.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/gingival-recontouring.glb",
+        "manifest": "models/other/gingival-recontouring-manifest.json",
+        "validation": "models/other/gingival-recontouring-validation.json",
+        "preview": "models/other/gingival-recontouring-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 866.18,
+        "triangles": 23988,
+        "vertices": 12014,
+        "meshes": 10,
+        "materials": 5,
+        "textures": 4,
+        "boundingBoxDimensionsUnits": [
+          5.032,
+          2.802,
+          2.811
+        ],
+        "boundingBoxDimensionsMm": [
+          50.3,
+          28.0,
+          28.1
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 3,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            0.8,
+            0.5,
+            7.6
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 42,
+      "slug": "knocked-out-tooth-avulsion",
+      "clinicalCode": "EMRG-AVL-01",
+      "category": "other",
+      "titleEn": "Knocked-Out Tooth Emergency Management",
+      "titleTa": "முழுமையாக விழுந்த பல் அவசர சிகிச்சை (Avulsed Permanent Tooth Management)",
+      "jawScope": "Anterior Maxillary Jaw Segment (#13–#23)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-42-knocked-out-tooth-avulsion.glb",
+        "manifest": "manifests/knocked-out-tooth-avulsion.manifest.json",
+        "preview": "previews/knocked-out-tooth-avulsion-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-42-knocked-out-tooth-avulsion.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/knocked-out-tooth-avulsion.glb",
+        "manifest": "models/other/knocked-out-tooth-avulsion-manifest.json",
+        "validation": "models/other/knocked-out-tooth-avulsion-validation.json",
+        "preview": "models/other/knocked-out-tooth-avulsion-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1307.54,
+        "triangles": 35280,
+        "vertices": 17676,
+        "meshes": 18,
+        "materials": 7,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          5.105,
+          3.598,
+          2.182
+        ],
+        "boundingBoxDimensionsMm": [
+          51.1,
+          36.0,
+          21.8
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 3,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            1.0,
+            0.5,
+            6.8
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 43,
+      "slug": "emergency-broken-tooth-repair",
+      "clinicalCode": "EMRG-BRK-01",
+      "category": "other",
+      "titleEn": "Emergency Broken Tooth Repair",
+      "titleTa": "உடைந்த பல் அவசர சிகிச்சை (Emergency Broken Tooth Repair)",
+      "jawScope": "Anterior Maxillary Jaw Segment (#12–#22)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-43-emergency-broken-tooth-repair.glb",
+        "manifest": "manifests/emergency-broken-tooth-repair.manifest.json",
+        "preview": "previews/emergency-broken-tooth-repair-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-43-emergency-broken-tooth-repair.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/emergency-broken-tooth-repair.glb",
+        "manifest": "models/other/emergency-broken-tooth-repair-manifest.json",
+        "validation": "models/other/emergency-broken-tooth-repair-validation.json",
+        "preview": "models/other/emergency-broken-tooth-repair-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1215.56,
+        "triangles": 31916,
+        "vertices": 15994,
+        "meshes": 18,
+        "materials": 8,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          5.105,
+          3.048,
+          2.182
+        ],
+        "boundingBoxDimensionsMm": [
+          51.1,
+          30.5,
+          21.8
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 3,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            1.0,
+            0.3,
+            7.0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 44,
+      "slug": "recement-dislodged-crown-bridge",
+      "clinicalCode": "EMRG-RCM-01",
+      "category": "other",
+      "titleEn": "Recementation of Dislodged Crown or Bridge",
+      "titleTa": "கழன்ற பற்காப்பு மூடியை மீண்டும் பொருத்துதல் (Crown or Bridge Recementation)",
+      "jawScope": "Posterior Partial Mandibular Jaw (4-tooth quadrant)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-44-recement-dislodged-crown-bridge.glb",
+        "manifest": "manifests/recement-dislodged-crown-bridge.manifest.json",
+        "preview": "previews/recement-dislodged-crown-bridge-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-44-recement-dislodged-crown-bridge.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/recement-dislodged-crown-bridge.glb",
+        "manifest": "models/other/recement-dislodged-crown-bridge-manifest.json",
+        "validation": "models/other/recement-dislodged-crown-bridge-validation.json",
+        "preview": "models/other/recement-dislodged-crown-bridge-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 1397.91,
+        "triangles": 38552,
+        "vertices": 19316,
+        "meshes": 19,
+        "materials": 7,
+        "textures": 5,
+        "boundingBoxDimensionsUnits": [
+          3.149,
+          3.867,
+          4.406
+        ],
+        "boundingBoxDimensionsMm": [
+          31.5,
+          38.7,
+          44.1
+        ],
+        "annotationCount": 3,
+        "meshTargetCount": 3,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            4.8,
+            2.4,
+            3.4
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 45,
+      "slug": "nitrous-oxide-inhalation-sedation",
+      "clinicalCode": "SEDA-N2O-01",
+      "category": "other",
+      "titleEn": "Nitrous Oxide Inhalation Sedation",
+      "titleTa": "நைட்ரஸ் ஆக்சைடு உள்ளிழுக்கும் மயக்க நிலை (Nitrous Oxide Inhalation Sedation)",
+      "jawScope": "Oral Cavity, Facial Profile & Upper Airway Context",
+      "phaseCGrade": "B",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-45-nitrous-oxide-inhalation-sedation.glb",
+        "manifest": "manifests/nitrous-oxide-inhalation-sedation.manifest.json",
+        "preview": "previews/nitrous-oxide-inhalation-sedation-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-45-nitrous-oxide-inhalation-sedation.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/nitrous-oxide-inhalation-sedation.glb",
+        "manifest": "models/other/nitrous-oxide-inhalation-sedation-manifest.json",
+        "validation": "models/other/nitrous-oxide-inhalation-sedation-validation.json",
+        "preview": "models/other/nitrous-oxide-inhalation-sedation-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 2140.68,
+        "triangles": 72380,
+        "vertices": 36266,
+        "meshes": 38,
+        "materials": 7,
+        "textures": 3,
+        "boundingBoxDimensionsUnits": [
+          7.98,
+          6.664,
+          6.625
+        ],
+        "boundingBoxDimensionsMm": [
+          79.8,
+          66.6,
+          66.3
+        ],
+        "annotationCount": 4,
+        "meshTargetCount": 3,
+        "groupTargetCount": 1,
+        "performanceTier": "HIGH_LOAD_MOBILE"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            4.2,
+            1.8,
+            13.5
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": true,
+        "blendMaterials": [
+          "Mat_Clear_Aligner_Polymer"
+        ],
+        "doubleSidedMaterials": [
+          "Mat_Clear_Aligner_Polymer"
+        ],
+        "requiresGroupTraversalForHighlights": true
+      }
+    },
+    {
+      "procedureNumber": 46,
+      "slug": "oral-sedation",
+      "clinicalCode": "SEDA-ORL-01",
+      "category": "other",
+      "titleEn": "Moderate Oral Conscious Sedation",
+      "titleTa": "வாய்வழி மயக்க மாத்திரை சிகிச்சை (Moderate Oral Conscious Sedation)",
+      "jawScope": "Patient Head/Airway & Dental Operatory Monitoring Context",
+      "phaseCGrade": "B",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-46-oral-sedation.glb",
+        "manifest": "manifests/oral-sedation.manifest.json",
+        "preview": "previews/oral-sedation-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-46-oral-sedation.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/oral-sedation.glb",
+        "manifest": "models/other/oral-sedation-manifest.json",
+        "validation": "models/other/oral-sedation-validation.json",
+        "preview": "models/other/oral-sedation-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 2159.85,
+        "triangles": 73032,
+        "vertices": 36594,
+        "meshes": 39,
+        "materials": 9,
+        "textures": 3,
+        "boundingBoxDimensionsUnits": [
+          9.654,
+          6.664,
+          6.625
+        ],
+        "boundingBoxDimensionsMm": [
+          96.5,
+          66.6,
+          66.3
+        ],
+        "annotationCount": 4,
+        "meshTargetCount": 4,
+        "groupTargetCount": 0,
+        "performanceTier": "HIGH_LOAD_MOBILE"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            3.2,
+            1.8,
+            14.5
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": true,
+        "blendMaterials": [
+          "Mat_Clear_Aligner_Polymer"
+        ],
+        "doubleSidedMaterials": [
+          "Mat_Clear_Aligner_Polymer"
+        ],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 47,
+      "slug": "intravenous-dental-sedation",
+      "clinicalCode": "SEDA-IVS-01",
+      "category": "other",
+      "titleEn": "Deep Intravenous Dental Sedation",
+      "titleTa": "நரம்பு வழி மயக்க சிகிச்சை (Deep Intravenous Dental Sedation)",
+      "jawScope": "Upper Torso, Venous Arm Cannulation & Oral Airway Context",
+      "phaseCGrade": "B",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-47-intravenous-dental-sedation.glb",
+        "manifest": "manifests/intravenous-dental-sedation.manifest.json",
+        "preview": "previews/intravenous-dental-sedation-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-47-intravenous-dental-sedation.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/intravenous-dental-sedation.glb",
+        "manifest": "models/other/intravenous-dental-sedation-manifest.json",
+        "validation": "models/other/intravenous-dental-sedation-validation.json",
+        "preview": "models/other/intravenous-dental-sedation-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 2164.75,
+        "triangles": 73168,
+        "vertices": 36664,
+        "meshes": 40,
+        "materials": 9,
+        "textures": 3,
+        "boundingBoxDimensionsUnits": [
+          9.479,
+          7.553,
+          6.625
+        ],
+        "boundingBoxDimensionsMm": [
+          94.8,
+          75.5,
+          66.3
+        ],
+        "annotationCount": 4,
+        "meshTargetCount": 4,
+        "groupTargetCount": 0,
+        "performanceTier": "HIGH_LOAD_MOBILE"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            3.8,
+            1.8,
+            15.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": true,
+        "blendMaterials": [
+          "Mat_Clear_Aligner_Polymer"
+        ],
+        "doubleSidedMaterials": [
+          "Mat_Clear_Aligner_Polymer"
+        ],
+        "requiresGroupTraversalForHighlights": false
+      }
+    },
+    {
+      "procedureNumber": 48,
+      "slug": "recurrent-aphthous-ulcer-care",
+      "clinicalCode": "ORAL-APU-01",
+      "category": "other",
+      "titleEn": "Recurrent Aphthous Stomatitis Management",
+      "titleTa": "தொடர் வாய் புண் சிகிச்சை (Recurrent Aphthous Stomatitis Management)",
+      "jawScope": "Oral Cavity Soft Tissue Segment (Labial Vestibule, Mucosa & Adjacent Teeth)",
+      "phaseCGrade": "A",
+      "technicalValidationPassed": true,
+      "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+      "clinicallyApproved": false,
+      "packagePaths": {
+        "glb": "models/procedure-48-recurrent-aphthous-ulcer-care.glb",
+        "manifest": "manifests/recurrent-aphthous-ulcer-care.manifest.json",
+        "preview": "previews/recurrent-aphthous-ulcer-care-preview.png",
+        "extraPreviews": []
+      },
+      "webPublicTargetPath": "/models/procedure-48-recurrent-aphthous-ulcer-care.glb",
+      "sourceLabPaths": {
+        "glb": "models/other/recurrent-aphthous-ulcer-care.glb",
+        "manifest": "models/other/recurrent-aphthous-ulcer-care-manifest.json",
+        "validation": "models/other/recurrent-aphthous-ulcer-care-validation.json",
+        "preview": "models/other/recurrent-aphthous-ulcer-care-preview.png"
+      },
+      "metrics": {
+        "fileSizeKB": 825.14,
+        "triangles": 22396,
+        "vertices": 11222,
+        "meshes": 12,
+        "materials": 7,
+        "textures": 4,
+        "boundingBoxDimensionsUnits": [
+          4.433,
+          2.779,
+          2.005
+        ],
+        "boundingBoxDimensionsMm": [
+          44.3,
+          27.8,
+          20.0
+        ],
+        "annotationCount": 4,
+        "meshTargetCount": 4,
+        "groupTargetCount": 0,
+        "performanceTier": "OPTIMAL"
+      },
+      "cameraPresets": {
+        "hero": {
+          "position": [
+            1.6,
+            1.2,
+            6.4
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "detail": {
+          "position": [
+            1.8,
+            0.9,
+            3.2
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "viewerCompatibility": {
+        "hasBlendMaterials": false,
+        "blendMaterials": [],
+        "doubleSidedMaterials": [],
+        "requiresGroupTraversalForHighlights": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 36,
+  "procedureSlug": "orthodontic-retainers",
+  "clinicalCode": "ORTH-RET-01",
+  "category": "orthodontics",
+  "department": "Orthodontics – Braces & Teeth Alignment",
+  "titleEn": "Orthodontic Retainers",
+  "titleTa": "பல் சீரமைப்பு தக்கவைக்கும் சாதனம் (Orthodontic Retainers)",
+  "jawScope": "Complete Maxillary & Mandibular Aligned Arches",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      7.98,
+      5.166,
+      5.264
+    ],
+    "boundingBoxDimensionsMm": [
+      79.8,
+      51.7,
+      52.6
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-36-orthodontic-retainers.glb",
+    "glbRelativePath": "models/procedure-36-orthodontic-retainers.glb",
+    "webPublicPath": "/models/procedure-36-orthodontic-retainers.glb",
+    "sourceLabGlbPath": "models/orthodontics/orthodontic-retainers.glb",
+    "previewImage": "previews/orthodontic-retainers-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        2.8,
+        1.4,
+        11.0
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Hawley_Palatal_Acrylic_Plate",
+      "targetType": "MESH",
+      "meshOrGroupName": "Hawley_Palatal_Acrylic_Plate",
+      "layerGroup": "dental_anatomy",
+      "procedure": "orthodontic-retainers",
+      "labelEn": "Hawley Acrylic Baseplate",
+      "labelTa": "ஹாலி அக்ரிலிக் தட்டு",
+      "descriptionEn": "Hawley Acrylic Baseplate within the Orthodontic Retainers anatomical scene (Complete Maxillary & Mandibular Aligned Arches).",
+      "descriptionTa": "பல் சீரமைப்பு தக்கவைக்கும் சாதனம் (Orthodontic Retainers) சிகிச்சை மாதிரியில் உள்ள ஹாலி அக்ரிலிக் தட்டு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.001,
+        0.911,
+        -0.693
+      ],
+      "cameraPosition": [
+        1.4,
+        1.71,
+        1.71
+      ],
+      "cameraTarget": [
+        -0.001,
+        0.911,
+        -0.693
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Hawley_Labial_Bow_Wire",
+      "targetType": "MESH",
+      "meshOrGroupName": "Hawley_Labial_Bow_Wire",
+      "layerGroup": "dental_anatomy",
+      "procedure": "orthodontic-retainers",
+      "labelEn": "Hawley Labial Bow Wire",
+      "labelTa": "முன்புற தக்கவைப்பு கம்பி",
+      "descriptionEn": "Hawley Labial Bow Wire within the Orthodontic Retainers anatomical scene (Complete Maxillary & Mandibular Aligned Arches).",
+      "descriptionTa": "பல் சீரமைப்பு தக்கவைக்கும் சாதனம் (Orthodontic Retainers) சிகிச்சை மாதிரியில் உள்ள முன்புற தக்கவைப்பு கம்பி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.004,
+        0.462,
+        1.668
+      ],
+      "cameraPosition": [
+        1.4,
+        1.26,
+        4.07
+      ],
+      "cameraTarget": [
+        0.004,
+        0.462,
+        1.668
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Fixed_Lingual_Bonded_Wire",
+      "targetType": "MESH",
+      "meshOrGroupName": "Fixed_Lingual_Bonded_Wire",
+      "layerGroup": "appliances_instruments",
+      "procedure": "orthodontic-retainers",
+      "labelEn": "Fixed Lingual Retainer Wire",
+      "labelTa": "உள்பக்க நிலையான கம்பி",
+      "descriptionEn": "Fixed Lingual Retainer Wire within the Orthodontic Retainers anatomical scene (Complete Maxillary & Mandibular Aligned Arches).",
+      "descriptionTa": "பல் சீரமைப்பு தக்கவைக்கும் சாதனம் (Orthodontic Retainers) சிகிச்சை மாதிரியில் உள்ள உள்பக்க நிலையான கம்பி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.003,
+        -0.612,
+        1.361
+      ],
+      "cameraPosition": [
+        1.4,
+        0.19,
+        3.76
+      ],
+      "cameraTarget": [
+        0.003,
+        -0.612,
+        1.361
+      ]
+    }
+  ]
+}

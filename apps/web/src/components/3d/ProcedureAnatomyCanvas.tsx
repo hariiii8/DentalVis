@@ -82,11 +82,13 @@ export function ProcedureAnatomyCanvas({
     [onModelLoaded]
   );
 
+  const isCompactViewport = typeof window !== 'undefined' && window.innerWidth < 768;
+
   return (
     <CanvasErrorBoundary onError={onModelError} key={config.procedureSlug}>
       <Canvas
         shadows
-        dpr={[1, 2]}
+        dpr={isCompactViewport ? [1, 1.5] : [1, 2]}
         camera={{
           position: config.defaultCameraPosition,
           fov: 40,

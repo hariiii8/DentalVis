@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 42,
+  "procedureSlug": "knocked-out-tooth-avulsion",
+  "clinicalCode": "EMRG-AVL-01",
+  "category": "other",
+  "department": "Dental Trauma & Emergency Treatments",
+  "titleEn": "Knocked-Out Tooth Emergency Management",
+  "titleTa": "முழுமையாக விழுந்த பல் அவசர சிகிச்சை (Avulsed Permanent Tooth Management)",
+  "jawScope": "Anterior Maxillary Jaw Segment (#13–#23)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      5.105,
+      3.598,
+      2.182
+    ],
+    "boundingBoxDimensionsMm": [
+      51.1,
+      36.0,
+      21.8
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      -0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-42-knocked-out-tooth-avulsion.glb",
+    "glbRelativePath": "models/procedure-42-knocked-out-tooth-avulsion.glb",
+    "webPublicPath": "/models/procedure-42-knocked-out-tooth-avulsion.glb",
+    "sourceLabGlbPath": "models/other/knocked-out-tooth-avulsion.glb",
+    "previewImage": "previews/knocked-out-tooth-avulsion-preview.png",
+    "extraPreviews": []
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        1.0,
+        0.5,
+        6.8
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        1.8,
+        0.9,
+        3.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Avulsed_Incisor_21_Crown_Enamel",
+      "targetType": "MESH",
+      "meshOrGroupName": "Avulsed_Incisor_21_Crown_Enamel",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "knocked-out-tooth-avulsion",
+      "labelEn": "Avulsed Central Incisor",
+      "labelTa": "விழுந்த முன் பல்",
+      "descriptionEn": "Avulsed Central Incisor within the Knocked-Out Tooth Emergency Management anatomical scene (Anterior Maxillary Jaw Segment (#13–#23)).",
+      "descriptionTa": "முழுமையாக விழுந்த பல் அவசர சிகிச்சை (Avulsed Permanent Tooth Management) சிகிச்சை மாதிரியில் உள்ள விழுந்த முன் பல் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.573,
+        -1.334,
+        0.388
+      ],
+      "cameraPosition": [
+        1.97,
+        -0.53,
+        2.79
+      ],
+      "cameraTarget": [
+        0.573,
+        -1.334,
+        0.388
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Empty_Alveolar_Socket_Clot",
+      "targetType": "MESH",
+      "meshOrGroupName": "Empty_Alveolar_Socket_Clot",
+      "layerGroup": "alveolar_bone",
+      "procedure": "knocked-out-tooth-avulsion",
+      "labelEn": "Empty Alveolar Socket",
+      "labelTa": "காலியான பல் குழி",
+      "descriptionEn": "Empty Alveolar Socket within the Knocked-Out Tooth Emergency Management anatomical scene (Anterior Maxillary Jaw Segment (#13–#23)).",
+      "descriptionTa": "முழுமையாக விழுந்த பல் அவசர சிகிச்சை (Avulsed Permanent Tooth Management) சிகிச்சை மாதிரியில் உள்ள காலியான பல் குழி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.45,
+        0.373,
+        0.462
+      ],
+      "cameraPosition": [
+        1.85,
+        1.17,
+        2.86
+      ],
+      "cameraTarget": [
+        0.45,
+        0.373,
+        0.462
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Flexible_Wire_Trauma_Splint",
+      "targetType": "MESH",
+      "meshOrGroupName": "Flexible_Wire_Trauma_Splint",
+      "layerGroup": "dental_anatomy",
+      "procedure": "knocked-out-tooth-avulsion",
+      "labelEn": "Flexible Wire Splint",
+      "labelTa": "நெகிழ்வான கம்பி தாங்கி",
+      "descriptionEn": "Flexible Wire Splint within the Knocked-Out Tooth Emergency Management anatomical scene (Anterior Maxillary Jaw Segment (#13–#23)).",
+      "descriptionTa": "முழுமையாக விழுந்த பல் அவசர சிகிச்சை (Avulsed Permanent Tooth Management) சிகிச்சை மாதிரியில் உள்ள நெகிழ்வான கம்பி தாங்கி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.001,
+        -0.475,
+        0.55
+      ],
+      "cameraPosition": [
+        1.4,
+        0.33,
+        2.95
+      ],
+      "cameraTarget": [
+        0.001,
+        -0.475,
+        0.55
+      ]
+    }
+  ]
+}
