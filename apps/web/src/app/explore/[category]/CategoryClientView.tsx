@@ -223,7 +223,7 @@ export default function DepartmentOrCategoryClientView(props: DepartmentOrCatego
                       ? 'பல் அதிர்ச்சி முதலுதவி வழிகாட்டி'
                       : 'Dental Trauma First Aid — Fractures and Knocked-Out Teeth'
                   }
-                  thumbnailUrl="/images/departments/dental-trauma-emergency.svg"
+                  thumbnailUrl="/images/departments/dental-trauma-emergency.jpg"
                   durationText="02:03"
                   lang={language}
                 />

@@ -146,23 +146,20 @@ describe('M6.7 Content & Catalogue Integrity Verification', () => {
     }
   });
 
-  it('should verify media and 3D model asset integrity across the 5 canonical 3D models', () => {
+  it('should verify media and 3D model asset integrity across all 48 canonical 3D models', () => {
     const modelsDir = path.resolve(__dirname, '../../../apps/web/public/models');
+    const imagesDir = path.resolve(__dirname, '../../../apps/web/public/images/procedures');
     expect(fs.existsSync(modelsDir)).toBe(true);
+    expect(fs.existsSync(imagesDir)).toBe(true);
 
-    const expected5Models = [
-      { slug: 'root-canal-treatment', modelAsset: 'molar-endodontic-anatomy.glb' },
-      { slug: 'dental-crowns', modelAsset: 'dental-crowns-prosthodontics.glb' },
-      { slug: 'deep-cleaning-scaling', modelAsset: 'deep-cleaning-periodontics.glb' },
-      { slug: 'single-dental-implant', modelAsset: 'single-dental-implant.glb' },
-      { slug: 'fixed-orthodontic-braces', modelAsset: 'orthodontic-braces-arch.glb' },
-    ];
+    for (const p of CANONICAL_PROCEDURES) {
+      const files = fs.readdirSync(modelsDir).filter((f) => f.endsWith(`-${p.slug}.glb`));
+      expect(files.length, `Missing GLB asset for ${p.slug}`).toBe(1);
+      const stat = fs.statSync(path.join(modelsDir, files[0]));
+      expect(stat.size).toBeGreaterThan(100000);
 
-    for (const item of expected5Models) {
-      const fullPath = path.join(modelsDir, item.modelAsset);
-      expect(fs.existsSync(fullPath)).toBe(true);
-      const stat = fs.statSync(fullPath);
-      expect(stat.size).toBeGreaterThan(10000);
+      const jpgPath = path.join(imagesDir, `${p.slug}.jpg`);
+      expect(fs.existsSync(jpgPath), `Missing JPEG illustration for ${p.slug}`).toBe(true);
     }
   });
 

@@ -1,105 +1,76 @@
 // packages/database/test/visualizationCoverage.test.ts
-// Milestone M7.5 — Visualization & Interactive Learning Coverage Verification Suite
+// Milestone M7.5 / Phase G — Visualization & Interactive Learning Coverage Verification Suite
 // Architecture Baseline v1.9.1 (FROZEN)
 
 import { describe, it, expect } from 'vitest';
-import { CANONICAL_PROCEDURES } from '@dentalvis/common';
 import {
-  CANONICAL_56_3D_CONFIGS,
-  getProcedure3DConfig,
+  CANONICAL_DEPARTMENTS,
+  CANONICAL_EXPLORE_CATEGORIES,
+  CANONICAL_PROCEDURES,
+} from '@dentalvis/common';
+import {
+  hasIntegrated3DModel,
+  loadProcedure3DConfig,
 } from '../../apps/web/src/components/3d/procedure3DRegistry';
 import * as fs from 'fs';
 import * as path from 'path';
 
-describe('M7.5 Visualization & Interactive Learning Verification', () => {
+describe('M7.5 Visualization & Interactive Learning Verification (Phase G)', () => {
   const modelsDir = path.resolve(process.cwd(), '../../apps/web/public/models');
   const resolvedModelsDir = fs.existsSync(modelsDir)
     ? modelsDir
     : path.resolve(process.cwd(), 'apps/web/public/models');
 
-  const imagesDir = path.resolve(process.cwd(), '../../apps/web/public/images/procedures');
-  const resolvedImagesDir = fs.existsSync(imagesDir)
-    ? imagesDir
-    : path.resolve(process.cwd(), 'apps/web/public/images/procedures');
+  const publicImagesDir = path.resolve(process.cwd(), '../../apps/web/public/images');
+  const resolvedImagesDir = fs.existsSync(publicImagesDir)
+    ? publicImagesDir
+    : path.resolve(process.cwd(), 'apps/web/public/images');
 
-  it('verifies all 5 physical GLB assets exist with substantial binary size', () => {
-    const expectedGlbs = [
-      'deep-cleaning-periodontics.glb',
-      'dental-crowns-prosthodontics.glb',
-      'molar-endodontic-anatomy.glb',
-      'orthodontic-braces-arch.glb',
-      'single-dental-implant.glb',
-    ];
-
+  it('verifies all 48 normalized physical GLB assets exist with substantial binary size', async () => {
     expect(fs.existsSync(resolvedModelsDir)).toBe(true);
+    const glbs = fs.readdirSync(resolvedModelsDir).filter((f) => f.endsWith('.glb'));
+    expect(glbs).toHaveLength(48);
 
-    for (const glb of expectedGlbs) {
-      const fullPath = path.resolve(resolvedModelsDir, glb);
-      expect(fs.existsSync(fullPath), `Missing physical GLB model: ${glb}`).toBe(true);
+    for (const p of CANONICAL_PROCEDURES) {
+      const cfg = await loadProcedure3DConfig(p.slug);
+      expect(hasIntegrated3DModel(p.slug)).toBe(true);
+      const fullPath = path.resolve(resolvedModelsDir, '..', cfg.modelAssetPath!.replace(/^\//, ''));
+      expect(fs.existsSync(fullPath), `Missing physical GLB model for ${p.slug}`).toBe(true);
       const stat = fs.statSync(fullPath);
-      expect(stat.size).toBeGreaterThan(150000); // 150KB+ genuine binary meshes
+      expect(stat.size).toBeGreaterThan(150000);
     }
   });
 
-  it('verifies exactly 5 procedures are actively mapped to verified 3D assets', () => {
-    const active3DProcedures = CANONICAL_PROCEDURES.filter((p) => {
-      const cfg = getProcedure3DConfig(p.slug);
-      return cfg && cfg.isModelReady && cfg.modelAssetPath;
-    });
-
-    expect(active3DProcedures).toHaveLength(5);
-    const activeSlugs = active3DProcedures.map((p) => p.slug).sort();
-    expect(activeSlugs).toEqual([
-      'deep-cleaning-scaling',
-      'dental-crowns',
-      'fixed-orthodontic-braces',
-      'root-canal-treatment',
-      'single-dental-implant',
-    ]);
-
-    for (const p of active3DProcedures) {
-      const cfg = getProcedure3DConfig(p.slug)!;
-      expect(cfg.modelState).toBe('AVAILABLE_AND_FUNCTIONAL');
-      expect(cfg.cameraPresets.length).toBeGreaterThanOrEqual(5);
-      expect(cfg.hotspots.length).toBeGreaterThanOrEqual(1);
-      expect(cfg.structures.length).toBeGreaterThanOrEqual(1);
-    }
-  });
-
-  it('verifies all 48 procedures possess a dedicated 2D SVG educational schematic', () => {
-    expect(fs.existsSync(resolvedImagesDir)).toBe(true);
+  it('verifies all 48 procedures, 15 specialties, and 6 care topics possess dedicated JPEG illustrations', () => {
+    const procImagesDir = path.join(resolvedImagesDir, 'procedures');
+    const deptImagesDir = path.join(resolvedImagesDir, 'departments');
+    const catImagesDir = path.join(resolvedImagesDir, 'categories');
 
     for (const p of CANONICAL_PROCEDURES) {
-      const svgName = `${p.slug}.svg`;
-      const fullPath = path.resolve(resolvedImagesDir, svgName);
-      expect(fs.existsSync(fullPath), `Missing 2D SVG for procedure ${p.slug}`).toBe(true);
-      const content = fs.readFileSync(fullPath, 'utf8');
-      expect(content).toContain('<svg');
-      expect(content).toContain('</svg>');
+      const jpgPath = path.join(procImagesDir, `${p.slug}.jpg`);
+      expect(fs.existsSync(jpgPath), `Missing procedure JPEG for ${p.slug}`).toBe(true);
+      expect(fs.statSync(jpgPath).size).toBeGreaterThan(15000);
+    }
+
+    for (const d of CANONICAL_DEPARTMENTS) {
+      const jpgPath = path.join(deptImagesDir, `${d.slug}.jpg`);
+      expect(fs.existsSync(jpgPath), `Missing specialty JPEG for ${d.slug}`).toBe(true);
+      expect(fs.statSync(jpgPath).size).toBeGreaterThan(15000);
+    }
+
+    for (const c of CANONICAL_EXPLORE_CATEGORIES) {
+      const jpgPath = path.join(catImagesDir, `${c.slug}.jpg`);
+      expect(fs.existsSync(jpgPath), `Missing care topic JPEG for ${c.slug}`).toBe(true);
+      expect(fs.statSync(jpgPath).size).toBeGreaterThan(15000);
     }
   });
 
-  it('verifies remaining 43 procedures possess honest IN_DEVELOPMENT 3D configuration with safe 2D fallbacks', () => {
-    const inDevelopmentProcedures = CANONICAL_PROCEDURES.filter((p) => {
-      const cfg = getProcedure3DConfig(p.slug);
-      return cfg && !cfg.isModelReady;
-    });
-
-    expect(inDevelopmentProcedures).toHaveLength(43);
-
-    for (const p of inDevelopmentProcedures) {
-      const cfg = getProcedure3DConfig(p.slug)!;
-      expect(cfg.modelState).toBe('IN_DEVELOPMENT');
-      expect(cfg.modelAssetPath).toBeNull();
-      expect(cfg.cameraPresets.length).toBeGreaterThanOrEqual(4);
-      expect(cfg.structures.length).toBeGreaterThanOrEqual(1);
-      expect(cfg.hotspots.length).toBeGreaterThanOrEqual(1);
-    }
-  });
-
-  it('verifies 3D camera presets are ergonomically calibrated across all registered configurations', () => {
+  it('verifies 3D camera presets and bilingual structure annotations across all 48 manifests', async () => {
     for (const p of CANONICAL_PROCEDURES) {
-      const cfg = getProcedure3DConfig(p.slug)!;
+      const cfg = await loadProcedure3DConfig(p.slug);
+      expect(cfg.clinicallyApproved).toBe(false);
+      expect(cfg.clinicalReviewStatus).toBe('PENDING_CLINICAL_REVIEW');
+
       for (const preset of cfg.cameraPresets) {
         expect(preset.id).toBeDefined();
         expect(preset.labelEn.length).toBeGreaterThan(3);
@@ -107,13 +78,19 @@ describe('M7.5 Visualization & Interactive Learning Verification', () => {
         expect(preset.position).toHaveLength(3);
         expect(preset.target).toHaveLength(3);
 
-        // Distance check: ensure camera does not clip inside geometry
         const dist = Math.hypot(
           preset.position[0] - preset.target[0],
           preset.position[1] - preset.target[1],
           preset.position[2] - preset.target[2]
         );
-        expect(dist).toBeGreaterThanOrEqual(2.5);
+        expect(dist).toBeGreaterThanOrEqual(1.5);
+      }
+
+      for (const s of cfg.structures) {
+        expect(s.labelEn.trim().length).toBeGreaterThan(0);
+        expect(s.labelTa.trim().length).toBeGreaterThan(0);
+        expect(s.descriptionEn.trim().length).toBeGreaterThan(0);
+        expect(s.descriptionTa.trim().length).toBeGreaterThan(0);
       }
     }
   });

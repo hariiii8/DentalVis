@@ -155,31 +155,28 @@ describe('M6.8 System Integration Verification Suite', () => {
       }
     });
 
-    it('verifies the 5 physical binary GLB assets exist in apps/web/public/models', () => {
+    it('verifies all 48 normalized binary GLB assets exist in apps/web/public/models', () => {
       const modelsDir = path.resolve(__dirname, '../../../apps/web/public/models');
       expect(fs.existsSync(modelsDir)).toBe(true);
 
-      const expected5Models = [
-        { slug: 'root-canal-treatment', modelAsset: 'molar-endodontic-anatomy.glb' },
-        { slug: 'dental-crowns', modelAsset: 'dental-crowns-prosthodontics.glb' },
-        { slug: 'deep-cleaning-scaling', modelAsset: 'deep-cleaning-periodontics.glb' },
-        { slug: 'single-dental-implant', modelAsset: 'single-dental-implant.glb' },
-        { slug: 'fixed-orthodontic-braces', modelAsset: 'orthodontic-braces-arch.glb' },
-      ];
+      const glbFiles = fs.readdirSync(modelsDir).filter((f) => /^procedure-\d{2}-.*\.glb$/.test(f));
+      expect(glbFiles).toHaveLength(48);
 
-      for (const item of expected5Models) {
-        const filePath = path.join(modelsDir, item.modelAsset);
-        expect(fs.existsSync(filePath), `Missing asset: ${item.modelAsset}`).toBe(true);
-        const stat = fs.statSync(filePath);
+      for (const p of CANONICAL_PROCEDURES) {
+        const match = glbFiles.find((f) => f.endsWith(`-${p.slug}.glb`));
+        expect(match, `Missing normalized GLB asset for ${p.slug}`).toBeDefined();
+        const stat = fs.statSync(path.join(modelsDir, match!));
         expect(stat.size).toBeGreaterThan(100000); // Binary GLB must be substantial (>100KB)
       }
     });
 
-    it('verifies procedures without dedicated 3D models are cleanly marked for fallback', () => {
-      const fallbackProc = getProcedure3DConfig('composite-dental-fillings');
-      expect(fallbackProc).toBeDefined();
-      expect(fallbackProc?.isModelReady).toBe(false);
-      expect(fallbackProc?.modelAssetPath).toBeNull();
+    it('verifies all 48 procedures retain pending clinical review status synchronously', () => {
+      for (const p of CANONICAL_PROCEDURES) {
+        const cfg = getProcedure3DConfig(p.slug);
+        expect(cfg).toBeDefined();
+        expect(cfg?.clinicallyApproved).toBe(false);
+        expect(cfg?.clinicalReviewStatus).toBe('PENDING_CLINICAL_REVIEW');
+      }
     });
   });
 

@@ -4,13 +4,14 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Container, Button, LiquidGlassSurface } from '@dentalvis/ui';
-import { Globe, Menu, X, Compass, HeartPulse, Home } from 'lucide-react';
+import { Menu, X, Compass, HeartPulse, Home } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 import { DentalVisLogo } from './DentalVisLogo';
+import { LanguageSwitch } from './LanguageSwitch';
 
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const { language, toggleLanguage } = useLanguage();
+  const { language } = useLanguage();
   const pathname = usePathname();
 
   // Root welcome page has strictly no navigation
@@ -35,14 +36,16 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 glass-nav transition-all duration-300">
       <Container>
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between gap-2 lg:gap-4 h-20">
           {/* Brand Logo */}
-          <DentalVisLogo variant="full" size="md" linkHref="/home" />
+          <div className="shrink-0">
+            <DentalVisLogo variant="full" size="md" linkHref="/home" />
+          </div>
 
           {/* Desktop Navigation Links (Floating Liquid Glass Lens Strip) */}
           <nav
             aria-label={isTamil ? 'முதன்மை வழிசெலுத்தல்' : 'Primary Navigation'}
-            className="hidden md:flex items-center gap-1.5 p-1.5 rounded-2xl liquid-glass-lens isolate relative"
+            className="hidden md:flex items-center gap-1 lg:gap-1.5 p-1 lg:p-1.5 rounded-2xl liquid-glass-lens isolate relative shrink-0"
           >
             <div aria-hidden="true" className="liquid-refractive-rim absolute inset-0 rounded-2xl pointer-events-none" />
             {navLinks.map((link) => {
@@ -53,13 +56,13 @@ export function Navbar() {
                   key={link.href}
                   href={link.href}
                   aria-current={isActive ? 'page' : undefined}
-                  className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-200 relative z-10 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#20B2AA] ${
+                  className={`flex items-center gap-1.5 lg:gap-2 px-2 lg:px-4 py-1.5 lg:py-2 rounded-xl text-xs lg:text-sm font-semibold whitespace-nowrap transition-all duration-200 relative z-10 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#20B2AA] ${
                     isActive
                       ? 'bg-gradient-to-r from-[#20B2AA] to-[#164B50] text-white shadow-[0_6px_18px_-4px_rgba(32,178,170,0.45)]'
                       : 'text-[#164B50] hover:bg-white/60 hover:text-[#247F83]'
                   }`}
                 >
-                  <Icon className="w-4 h-4 shrink-0" />
+                  <Icon className="w-3.5 h-3.5 lg:w-4 lg:h-4 shrink-0 hidden lg:inline" />
                   <span>{isTamil ? link.labelTa : link.labelEn}</span>
                 </Link>
               );
@@ -67,19 +70,10 @@ export function Navbar() {
           </nav>
 
           {/* Right Language Selector & Quick Browse */}
-          <div className="hidden md:flex items-center gap-3">
-            <Button
-              variant="glass"
-              size="sm"
-              onClick={toggleLanguage}
-              aria-label={isTamil ? 'Switch to English' : 'தமிழுக்கு மாறவும்'}
-              className="gap-2 font-bold liquid-glass-lens"
-            >
-              <Globe className="w-4 h-4 text-[#20B2AA]" />
-              <span>{isTamil ? 'English' : 'தமிழ்'}</span>
-            </Button>
+          <div className="hidden md:flex items-center gap-2 lg:gap-3 shrink-0">
+            <LanguageSwitch size="md" />
 
-            <Link href="/explore">
+            <Link href="/explore" className="hidden lg:inline-flex">
               <Button size="sm" variant="mint" className="font-bold text-[#164B50]">
                 {isTamil ? 'வழிகாட்டிகள்' : 'Explore'}
               </Button>
@@ -88,16 +82,7 @@ export function Navbar() {
 
           {/* Mobile Menu Controls */}
           <div className="flex md:hidden items-center gap-2">
-            <Button
-              variant="glass"
-              size="sm"
-              onClick={toggleLanguage}
-              aria-label={isTamil ? 'Switch to English' : 'தமிழுக்கு மாறவும்'}
-              className="px-2.5 py-1 text-xs gap-1 liquid-glass-lens font-bold"
-            >
-              <Globe className="w-3.5 h-3.5 text-[#20B2AA]" />
-              <span>{isTamil ? 'EN' : 'தமிழ்'}</span>
-            </Button>
+            <LanguageSwitch size="sm" />
 
             <button
               type="button"

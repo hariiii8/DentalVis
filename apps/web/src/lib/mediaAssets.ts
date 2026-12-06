@@ -1,21 +1,34 @@
-// Centralized mapping of verified local raster & SVG visual assets in apps/web/public/images/
+// Centralized mapping of verified local raster dental imagery across apps/web/public/images/
+// Phase G: 100% coverage for all 15 specialties, 6 care topics, and 48 procedures.
 
 const DEPARTMENT_JPG_SLUGS = new Set([
+  'preventive-dentistry',
   'restorative-dentistry',
-  'orthodontics',
-  'oral-maxillofacial-surgery',
-  'periodontics',
   'endodontics',
+  'periodontics',
+  'oral-maxillofacial-surgery',
+  'dental-implantology',
   'prosthodontics',
+  'orthodontics',
+  'pediatric-dentistry',
+  'cosmetic-dentistry',
+  'dental-trauma-emergency',
+  'sedation-anesthesia',
+  'oral-medicine',
+  'tmj-orofacial-pain',
+  'sleep-airway-dentistry',
+]);
+
+const CARE_TOPIC_JPG_SLUGS = new Set([
+  'pain-and-sensitivity',
+  'broken-or-chipped-teeth',
+  'gums-and-bleeding',
+  'missing-teeth',
+  'tooth-alignment',
+  'dental-appearance',
 ]);
 
 const PROCEDURE_JPG_SLUGS = new Set([
-  'root-canal-treatment',
-  'dental-crowns',
-  'single-dental-implant',
-]);
-
-const KNOWN_PROCEDURE_SVG_SLUGS = new Set([
   'root-canal-treatment',
   'dental-crowns',
   'deep-cleaning-scaling',
@@ -66,15 +79,6 @@ const KNOWN_PROCEDURE_SVG_SLUGS = new Set([
   'recurrent-aphthous-ulcer-care',
 ]);
 
-const CATEGORY_JPG_MAP: Record<string, string> = {
-  'pain-and-sensitivity': '/images/departments/endodontics.jpg',
-  'broken-or-chipped-teeth': '/images/departments/restorative-dentistry.jpg',
-  'gums-and-bleeding': '/images/departments/periodontics.jpg',
-  'missing-teeth': '/images/departments/prosthodontics.jpg',
-  'tooth-alignment': '/images/departments/orthodontics.jpg',
-  'dental-appearance': '/images/procedures/dental-crowns.jpg',
-};
-
 export function getDepartmentImageSrc(slug: string): string {
   if (DEPARTMENT_JPG_SLUGS.has(slug)) {
     return `/images/departments/${slug}.jpg`;
@@ -83,15 +87,15 @@ export function getDepartmentImageSrc(slug: string): string {
 }
 
 export function getCategoryImageSrc(slug: string): string {
-  return CATEGORY_JPG_MAP[slug] || `/images/categories/${slug}.svg`;
+  if (CARE_TOPIC_JPG_SLUGS.has(slug)) {
+    return `/images/categories/${slug}.jpg`;
+  }
+  return `/images/categories/${slug}.svg`;
 }
 
 export function getProcedureImageSrc(slug: string): string {
   if (PROCEDURE_JPG_SLUGS.has(slug)) {
     return `/images/procedures/${slug}.jpg`;
   }
-  if (KNOWN_PROCEDURE_SVG_SLUGS.has(slug)) {
-    return `/images/procedures/${slug}.svg`;
-  }
-  return '/images/procedures/default-procedure.svg';
+  return '/images/procedures/root-canal-treatment.jpg';
 }

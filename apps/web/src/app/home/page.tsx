@@ -504,8 +504,8 @@ export default function MainHomePage() {
             refractiveRim
             className="rounded-3xl p-5 sm:p-7"
           >
-            <div className="flex flex-col md:flex-row items-center justify-between gap-5">
-              <div className="flex items-center gap-4 w-full md:w-auto">
+            <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5">
+              <div className="flex items-center gap-4 w-full lg:w-auto">
                 <div className="relative w-14 h-14 shrink-0">
                   <Image
                     src="/images/dashboard/continue-compass.svg"
@@ -527,7 +527,7 @@ export default function MainHomePage() {
                 </div>
               </div>
 
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full md:w-auto shrink-0">
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full lg:w-auto shrink-0">
                 <Link href="/symptoms" className="w-full sm:w-auto">
                   <Button
                     variant="glass"

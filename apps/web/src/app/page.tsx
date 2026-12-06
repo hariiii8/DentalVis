@@ -4,12 +4,13 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Button, Badge, LiquidGlassSurface } from '@dentalvis/ui';
-import { Sparkles, ShieldCheck, Globe } from 'lucide-react';
+import { Sparkles, ShieldCheck } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 import { DentalVisLogo } from '@/components/DentalVisLogo';
+import { LanguageSwitch } from '@/components/LanguageSwitch';
 
 export default function WelcomePage() {
-  const { language, toggleLanguage } = useLanguage();
+  const { language } = useLanguage();
   const isTamil = language === 'ta';
 
   return (
@@ -28,16 +29,7 @@ export default function WelcomePage() {
           tagline={isTamil ? 'தெளிவான பல் மருத்துவக் கல்வி' : 'Visual Dental Education'}
         />
 
-        <Button
-          variant="glass"
-          size="sm"
-          onClick={toggleLanguage}
-          aria-label={isTamil ? 'Switch to English' : 'தமிழுக்கு மாறவும்'}
-          className="gap-2 font-bold px-4 py-2 rounded-xl text-xs liquid-glass-lens shadow-xs border-none"
-        >
-          <Globe className="w-3.5 h-3.5 text-[#20B2AA]" />
-          <span>{isTamil ? 'English' : 'தமிழ்'}</span>
-        </Button>
+        <LanguageSwitch size="md" />
       </header>
 
       {/* 3. MAIN HERO COMPOSITION (Clean, spacious, uncompressed 2-column layout) */}

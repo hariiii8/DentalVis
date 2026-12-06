@@ -19,7 +19,7 @@ export default function SymptomsPage() {
       categorySlug: 'pain-and-sensitivity',
       categoryNameEn: 'Pain & Sensitivity',
       categoryNameTa: 'பல் வலி & கூச்சம்',
-      imageSrc: '/images/departments/endodontics.jpg',
+      imageSrc: '/images/procedures/endodontic-retreatment.jpg',
       descEn: 'May indicate a cracked tooth, deep decay reaching the pulp, or a loose filling requiring structural sealing.',
       descTa: 'பல்லில் ஏற்பட்ட விரிசல், நரம்பை எட்டிய ஆழமான சொத்தை அல்லது பழைய அடைப்பு தளர்ந்துள்ளதைக் குறிக்கலாம்.',
     },
@@ -29,7 +29,7 @@ export default function SymptomsPage() {
       categorySlug: 'pain-and-sensitivity',
       categoryNameEn: 'Pain & Sensitivity',
       categoryNameTa: 'பல் வலி & கூச்சம்',
-      imageSrc: '/images/procedures/root-canal-treatment.jpg',
+      imageSrc: '/images/categories/pain-and-sensitivity.jpg',
       descEn: 'Often points to exposed dentin, enamel micro-wear, or inflammation within the root pulp chamber.',
       descTa: 'வெளிப்படும் எனாமல் தேய்மானம், டென்டின் அல்லது பல்லின் உள்பகுதியில் நரம்பு அழற்சியினால் ஏற்படலாம்.',
     },
@@ -39,7 +39,7 @@ export default function SymptomsPage() {
       categorySlug: 'gums-and-bleeding',
       categoryNameEn: 'Gums & Bleeding',
       categoryNameTa: 'ஈறுகள் & இரத்தக் கசிவு',
-      imageSrc: '/images/departments/periodontics.jpg',
+      imageSrc: '/images/procedures/deep-cleaning-scaling.jpg',
       descEn: 'An early sign of gingivitis or hardened tartar accumulation beneath the gumline requiring gentle scaling.',
       descTa: 'ஈறு வீக்கம் அல்லது ஈறுகளுக்கு அடியில் படிந்துள்ள காரையின் அறிகுறி; இதற்கு ஆழமான சுத்தம் தேவைப்படுகிறது.',
     },
@@ -49,7 +49,7 @@ export default function SymptomsPage() {
       categorySlug: 'broken-or-chipped-teeth',
       categoryNameEn: 'Broken or Chipped Teeth',
       categoryNameTa: 'உடைந்த & விரிசல் பற்கள்',
-      imageSrc: '/images/procedures/dental-crowns.jpg',
+      imageSrc: '/images/categories/broken-or-chipped-teeth.jpg',
       descEn: 'Can be smoothed, bonded with aesthetic composite resin, or protected with a custom ceramic dental crown.',
       descTa: 'காஸ்மெட்டிக் பிணைப்பு அல்லது வலுவான செராமிக் பல் தொப்பி மூலம் எளிதில் சீரமைக்க முடியும்.',
     },
@@ -59,7 +59,7 @@ export default function SymptomsPage() {
       categorySlug: 'missing-teeth',
       categoryNameEn: 'Missing Teeth',
       categoryNameTa: 'இழந்த பற்கள் & இம்ப்ளான்ட்',
-      imageSrc: '/images/procedures/single-dental-implant.jpg',
+      imageSrc: '/images/categories/missing-teeth.jpg',
       descEn: 'Understanding modern implants, fixed bridges, and how tooth replacement preserves healthy jawbone density.',
       descTa: 'நவீன டைட்டானியம் இம்ப்ளான்ட் அல்லது பிரிட்ஜ் மூலம் தாடை எலும்பைப் பாதுகாத்து பற்களை நிரப்புதல்.',
     },
@@ -152,7 +152,7 @@ export default function SymptomsPage() {
                       ? 'பல் அவசரநிலைகள் மற்றும் பொதுவான அறிகுறிகள்'
                       : 'Recognizing Dental Emergencies vs. Routine Discomfort'
                   }
-                  thumbnailUrl="/images/procedures/root-canal-treatment.jpg"
+                  thumbnailUrl="/images/departments/dental-trauma-emergency.jpg"
                   durationText="06:33"
                   lang={language}
                 />
