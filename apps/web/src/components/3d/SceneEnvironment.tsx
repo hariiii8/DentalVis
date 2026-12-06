@@ -9,9 +9,13 @@ import type { ModelBoundsInfo } from './types';
 
 interface SceneEnvironmentProps {
   bounds?: ModelBoundsInfo | null;
+  enableDynamicShadows?: boolean;
 }
 
-export function SceneEnvironment({ bounds }: SceneEnvironmentProps) {
+export function SceneEnvironment({
+  bounds,
+  enableDynamicShadows = true,
+}: SceneEnvironmentProps) {
   const shadowY = bounds ? bounds.minY - 0.06 : -1.85;
   const shadowScale = bounds ? Math.max(8, Math.ceil(bounds.radius * 3.2)) : 12;
 
@@ -25,7 +29,7 @@ export function SceneEnvironment({ bounds }: SceneEnvironmentProps) {
         position={[5, 9, 6]}
         intensity={1.35}
         color="#ffffff"
-        castShadow
+        castShadow={enableDynamicShadows}
         shadow-mapSize={[1024, 1024]}
         shadow-bias={-0.0004}
       />

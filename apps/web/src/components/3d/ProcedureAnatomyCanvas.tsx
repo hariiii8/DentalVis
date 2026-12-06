@@ -87,7 +87,7 @@ export function ProcedureAnatomyCanvas({
   return (
     <CanvasErrorBoundary onError={onModelError} key={config.procedureSlug}>
       <Canvas
-        shadows
+        shadows={!isCompactViewport}
         dpr={isCompactViewport ? [1, 1.5] : [1, 2]}
         camera={{
           position: config.defaultCameraPosition,
@@ -106,7 +106,7 @@ export function ProcedureAnatomyCanvas({
       >
         <color attach="background" args={['#eef7f9']} />
 
-        <SceneEnvironment bounds={bounds} />
+        <SceneEnvironment bounds={bounds} enableDynamicShadows={!isCompactViewport} />
 
         <CameraManager
           activePreset={activePreset}

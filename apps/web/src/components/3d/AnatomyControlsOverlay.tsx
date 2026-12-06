@@ -193,7 +193,10 @@ export function AnatomyControlsOverlay({
         )}
 
         {selectedStruct && (
-          <div className="pointer-events-auto max-w-xs sm:max-w-sm rounded-2xl border border-white/80 bg-white/90 p-3.5 shadow-xl backdrop-blur-xl">
+          <div
+            data-testid="structure-info-card"
+            className="pointer-events-auto max-w-xs sm:max-w-sm rounded-2xl border border-white/80 bg-white/90 p-3.5 shadow-xl backdrop-blur-xl"
+          >
             <div className="flex items-start justify-between gap-2">
               <div>
                 <span className="inline-block rounded-full bg-[#20B2AA]/15 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#145B59]">

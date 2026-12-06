@@ -51,6 +51,11 @@ export function YouTubeClickToLoadPlayer({
   const playerContainerRef = useRef<HTMLDivElement>(null);
   const playerInstanceRef = useRef<any>(null);
 
+  useEffect(() => {
+    setIsPlaying(false);
+    setLiveDuration(durationText || null);
+  }, [videoId, durationText]);
+
   const handleStartPlay = () => {
     setIsPlaying(true);
   };

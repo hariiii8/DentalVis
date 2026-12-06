@@ -196,6 +196,7 @@ export function ProcedureAnatomy3D({
       {/* Viewer Viewport Stage */}
       <div
         ref={stageRef}
+        data-testid="anatomy-3d-stage"
         className={`relative w-full overflow-hidden rounded-2xl border border-teal-100/80 bg-gradient-to-br from-[#eef7f9] via-[#f6fbfc] to-[#e4f3f6] ${
           isFullscreen ? 'h-screen rounded-none' : 'h-[420px] sm:h-[500px] lg:h-[540px]'
         }`}
