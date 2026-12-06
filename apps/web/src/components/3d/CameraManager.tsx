@@ -1,54 +1,104 @@
 // apps/web/src/components/3d/CameraManager.tsx
-// OrbitControls with camera tweening, touch dampening, and preset orientation support
+// Full orbit + zoom + pan + smooth preset/structure focus with instant user-drag yield.
 
 'use client';
 
-import React, { useEffect, useRef, ComponentRef } from 'react';
-import { useThree, useFrame } from '@react-three/fiber';
+import React, { useRef, useEffect, useMemo, type ComponentRef } from 'react';
+import { useFrame, useThree } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
 import * as THREE from 'three';
-import { CameraPresetType, CameraPresetConfig } from './types';
-
-type OrbitControlsRef = ComponentRef<typeof OrbitControls>;
+import type { AnatomicalStructure, CameraPresetConfig, ModelBoundsInfo } from './types';
 
 interface CameraManagerProps {
-  activePreset: CameraPresetType;
-  presets: CameraPresetConfig[];
-  isAutoRotating?: boolean;
+  activePreset: CameraPresetConfig;
+  selectedStructure: AnatomicalStructure | null;
+  focusSelectedCamera: boolean;
+  transitionNonce: number;
+  isAutoRotating: boolean;
+  bounds?: ModelBoundsInfo | null;
 }
 
-export function CameraManager({ activePreset, presets, isAutoRotating = false }: CameraManagerProps) {
-  const controlsRef = useRef<OrbitControlsRef>(null);
+export function CameraManager({
+  activePreset,
+  selectedStructure,
+  focusSelectedCamera,
+  transitionNonce,
+  isAutoRotating,
+  bounds,
+}: CameraManagerProps) {
+  const controlsRef = useRef<ComponentRef<typeof OrbitControls>>(null);
   const { camera } = useThree();
 
-  const targetPosition = useRef<THREE.Vector3>(new THREE.Vector3(0, 1.2, 4.5));
-  const targetLookAt = useRef<THREE.Vector3>(new THREE.Vector3(0, 0, 0));
-  const isTransitioning = useRef<boolean>(false);
+  const desiredPosition = useRef(new THREE.Vector3(...activePreset.position));
+  const desiredTarget = useRef(new THREE.Vector3(...activePreset.target));
+  const isTransitioning = useRef(false);
+  const hasInitialized = useRef(false);
 
-  // Update target coordinates when activePreset changes
+  // Compute safe zoom bounds relative to preset camera distance and model size
+  const { minDistance, maxDistance } = useMemo(() => {
+    const presetVec = new THREE.Vector3(...activePreset.position);
+    const targetVec = new THREE.Vector3(...activePreset.target);
+    const heroDistance = presetVec.distanceTo(targetVec);
+    const modelRadius = bounds?.radius || heroDistance * 0.45;
+    return {
+      minDistance: Math.max(0.75, Math.min(heroDistance * 0.25, modelRadius * 0.5)),
+      maxDistance: Math.max(16, heroDistance * 3.2, modelRadius * 6),
+    };
+  }, [activePreset.position, activePreset.target, bounds?.radius]);
+
+  // Snap immediately on first mount, smooth lerp on subsequent transitions
   useEffect(() => {
-    const preset = presets.find((p) => p.id === activePreset);
-    if (preset) {
-      targetPosition.current.set(...preset.position);
-      targetLookAt.current.set(...preset.target);
-      isTransitioning.current = true;
-    }
-  }, [activePreset, presets]);
+    const useStructFocus =
+      focusSelectedCamera &&
+      selectedStructure?.cameraPosition &&
+      selectedStructure?.cameraTarget;
 
-  // Smooth lerp camera movement
+    const nextPos = useStructFocus
+      ? (selectedStructure.cameraPosition as [number, number, number])
+      : activePreset.position;
+    const nextTgt = useStructFocus
+      ? (selectedStructure.cameraTarget as [number, number, number])
+      : activePreset.target;
+
+    desiredPosition.current.set(...nextPos);
+    desiredTarget.current.set(...nextTgt);
+
+    if (!hasInitialized.current) {
+      camera.position.set(...nextPos);
+      if (controlsRef.current) {
+        controlsRef.current.target.set(...nextTgt);
+        controlsRef.current.update();
+      }
+      hasInitialized.current = true;
+      isTransitioning.current = false;
+      return;
+    }
+
+    isTransitioning.current = true;
+  }, [
+    activePreset,
+    selectedStructure,
+    focusSelectedCamera,
+    transitionNonce,
+    camera,
+  ]);
+
   useFrame((_, delta) => {
     if (!controlsRef.current) return;
 
     if (isTransitioning.current) {
-      // Smooth damp factor
-      const step = Math.min(delta * 4.5, 1.0);
-      camera.position.lerp(targetPosition.current, step);
-      controlsRef.current.target.lerp(targetLookAt.current, step);
+      const alpha = 1 - Math.exp(-7 * Math.min(delta, 0.05));
+      camera.position.lerp(desiredPosition.current, alpha);
+      controlsRef.current.target.lerp(desiredTarget.current, alpha);
       controlsRef.current.update();
 
-      if (camera.position.distanceTo(targetPosition.current) < 0.02) {
-        camera.position.copy(targetPosition.current);
-        controlsRef.current.target.copy(targetLookAt.current);
+      if (
+        camera.position.distanceTo(desiredPosition.current) < 0.025 &&
+        controlsRef.current.target.distanceTo(desiredTarget.current) < 0.025
+      ) {
+        camera.position.copy(desiredPosition.current);
+        controlsRef.current.target.copy(desiredTarget.current);
+        controlsRef.current.update();
         isTransitioning.current = false;
       }
     }
@@ -59,17 +109,23 @@ export function CameraManager({ activePreset, presets, isAutoRotating = false }:
       ref={controlsRef}
       makeDefault
       enableDamping
-      dampingFactor={0.06}
-      rotateSpeed={0.7}
-      panSpeed={0.7}
-      zoomSpeed={0.8}
-      minDistance={2.5}
-      maxDistance={12.0}
-      enableZoom={false}
+      dampingFactor={0.07}
+      rotateSpeed={0.75}
+      panSpeed={0.75}
+      zoomSpeed={0.9}
+      enableZoom
+      enablePan
+      enableRotate
+      minDistance={minDistance}
+      maxDistance={maxDistance}
+      maxPolarAngle={Math.PI * 0.92}
+      minPolarAngle={Math.PI * 0.06}
       autoRotate={isAutoRotating}
-      autoRotateSpeed={1.0}
-      maxPolarAngle={Math.PI * 0.95}
-      minPolarAngle={0.05}
+      autoRotateSpeed={1.2}
+      onStart={() => {
+        // Yield immediately when the user drags, pinches, or scrolls
+        isTransitioning.current = false;
+      }}
     />
   );
 }

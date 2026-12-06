@@ -1,88 +1,145 @@
 // apps/web/src/components/3d/ProcedureAnatomyCanvas.tsx
-// Pure browser-only React Three Fiber Canvas with graceful WebGL error handling
+// Isolated client-side R3F Canvas with WebGL ErrorBoundary, Suspense lifecycle hooks, and dynamic bounds.
 
 'use client';
 
-import React, { Suspense } from 'react';
+import React, { Component, Suspense, useCallback, useEffect, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
+import * as THREE from 'three';
 import { SceneEnvironment } from './SceneEnvironment';
 import { CameraManager } from './CameraManager';
-import { AnatomyHotspots } from './AnatomyHotspots';
 import { ModelHost } from './ModelHost';
-import { Procedure3DConfig, SpatialHotspot } from './types';
-import { AnatomyViewerState } from './hooks/useAnatomyViewerState';
+import { AnatomyHotspots, type ProjectedHotspotPosition } from './AnatomyHotspots';
+import type { AnatomyViewerState } from './hooks/useAnatomyViewerState';
+import type { ModelBoundsInfo, Procedure3DConfig } from './types';
 
 interface ProcedureAnatomyCanvasProps {
   config: Procedure3DConfig;
-  state: AnatomyViewerState;
-  lang?: 'en' | 'ta';
-  onError?: (err: Error) => void;
-  onHoverHotspot?: (hotspot: SpatialHotspot | null) => void;
-  onProjectedPositionsChange?: (positions: Record<string, { x: number; y: number; visible: boolean }>) => void;
+  viewerState: AnatomyViewerState;
+  onScreenPositions: (positions: ProjectedHotspotPosition[]) => void;
+  onModelLoaded: () => void;
+  onModelError: (message: string) => void;
+}
+
+interface ErrorBoundaryState {
+  hasError: boolean;
+  message: string;
+}
+
+class CanvasErrorBoundary extends Component<
+  { children: React.ReactNode; onError: (msg: string) => void },
+  ErrorBoundaryState
+> {
+  state: ErrorBoundaryState = { hasError: false, message: '' };
+
+  static getDerivedStateFromError(error: Error): ErrorBoundaryState {
+    return { hasError: true, message: error?.message || 'Failed to load 3D model.' };
+  }
+
+  componentDidCatch(error: Error) {
+    this.props.onError(error?.message || 'Failed to initialize 3D scene.');
+  }
+
+  render() {
+    if (this.state.hasError) {
+      return null;
+    }
+    return this.props.children;
+  }
 }
 
 export function ProcedureAnatomyCanvas({
   config,
-  state,
-  lang = 'en',
-  onError,
-  onHoverHotspot,
-  onProjectedPositionsChange,
+  viewerState,
+  onScreenPositions,
+  onModelLoaded,
+  onModelError,
 }: ProcedureAnatomyCanvasProps) {
-  return (
-    <Canvas
-      camera={{
-        position: config.defaultCameraPosition,
-        fov: 42,
-        near: 0.1,
-        far: 50,
-      }}
-      gl={{
-        antialias: true,
-        alpha: false,
-        powerPreference: 'high-performance',
-      }}
-      dpr={[1, 2]} // High-DPI support on retina/mobile
-      onCreated={({ gl }) => {
-        // Enforce sRGB color mapping and clean pixel ratio
-        try {
-          gl.setClearColor('#F5FAF9', 1);
-        } catch (e) {
-          if (onError && e instanceof Error) onError(e);
-        }
-      }}
-      className="w-full h-full touch-none select-none"
-    >
-      <Suspense fallback={null}>
-        {/* Studio Lighting & Ambience */}
-        <SceneEnvironment />
+  const [bounds, setBounds] = useState<ModelBoundsInfo | null>(null);
 
-        {/* Camera Orchestration */}
+  const activePreset =
+    config.cameraPresets.find((p) => p.id === viewerState.activeCameraPreset) ||
+    config.cameraPresets[0] || {
+      id: 'hero',
+      labelEn: 'Overview',
+      labelTa: 'முழுப் பார்வை',
+      position: config.defaultCameraPosition,
+      target: config.defaultCameraTarget,
+    };
+
+  const selectedStructure =
+    config.structures.find((s) => s.id === viewerState.selectedStructureId) || null;
+
+  useEffect(() => {
+    setBounds(null);
+  }, [config.procedureSlug, config.modelAssetPath]);
+
+  const handleBoundsReady = useCallback(
+    (nextBounds: ModelBoundsInfo) => {
+      setBounds(nextBounds);
+      onModelLoaded();
+    },
+    [onModelLoaded]
+  );
+
+  return (
+    <CanvasErrorBoundary onError={onModelError} key={config.procedureSlug}>
+      <Canvas
+        shadows
+        dpr={[1, 2]}
+        camera={{
+          position: config.defaultCameraPosition,
+          fov: 40,
+          near: 0.05,
+          far: 200,
+        }}
+        gl={{
+          antialias: true,
+          powerPreference: 'high-performance',
+          toneMapping: THREE.ACESFilmicToneMapping,
+          toneMappingExposure: 1.08,
+        }}
+        onPointerMissed={() => viewerState.selectStructure(null, false)}
+        className="w-full h-full touch-none select-none cursor-grab active:cursor-grabbing"
+      >
+        <color attach="background" args={['#eef7f9']} />
+
+        <SceneEnvironment bounds={bounds} />
+
         <CameraManager
-          activePreset={state.activeCameraPreset}
-          presets={config.cameraPresets}
-          isAutoRotating={state.isAutoRotating}
+          activePreset={activePreset}
+          selectedStructure={selectedStructure}
+          focusSelectedCamera={viewerState.focusSelectedCamera}
+          transitionNonce={viewerState.cameraTransitionNonce}
+          isAutoRotating={viewerState.isAutoRotating}
+          bounds={bounds}
         />
 
-        {/* Anatomy Hotspots Spatial Callout Markers */}
+        {config.modelAssetPath && config.isModelReady ? (
+          <Suspense fallback={null}>
+            <ModelHost
+              key={config.modelAssetPath}
+              modelAssetPath={config.modelAssetPath}
+              structures={config.structures}
+              viewerHints={config.viewerHints}
+              selectedStructureId={viewerState.selectedStructureId}
+              hoveredStructureId={viewerState.hoveredStructureId}
+              visibleLayers={viewerState.visibleLayers}
+              onSelectStructure={(id) => viewerState.selectStructure(id, true)}
+              onHoverStructure={viewerState.setHoveredStructure}
+              onLoaded={handleBoundsReady}
+            />
+          </Suspense>
+        ) : null}
+
         <AnatomyHotspots
           hotspots={config.hotspots}
-          activeHotspotId={state.activeHotspotId}
-          onSelectHotspot={state.selectHotspot}
-          lang={lang}
-          onHoverHotspot={onHoverHotspot}
-          onProjectedPositionsChange={onProjectedPositionsChange}
+          structures={config.structures}
+          visibleLayers={viewerState.visibleLayers}
+          showHotspots={viewerState.showHotspots}
+          onScreenPositions={onScreenPositions}
         />
-
-        {/* Model Host Slot: Mounts genuine GLB model when assetPath is ready */}
-        {config.modelAssetPath && config.isModelReady && (
-          <ModelHost
-            modelAssetPath={config.modelAssetPath}
-            config={config}
-            state={state}
-          />
-        )}
-      </Suspense>
-    </Canvas>
+      </Canvas>
+    </CanvasErrorBoundary>
   );
 }

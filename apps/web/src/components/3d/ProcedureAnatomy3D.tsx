@@ -1,201 +1,278 @@
 // apps/web/src/components/3d/ProcedureAnatomy3D.tsx
-// Public entry point for procedure 3D anatomy viewer with WebGL check, loading state, and 2D fallback
+// Top-level interactive 3D anatomy viewer container with lazy manifest loading,
+// WebGL capability detection, 3D/2D switch, fullscreen mode, loading & error fallback.
 
 'use client';
 
-import React, { useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
-import { Badge, LiquidGlassSurface } from '@dentalvis/ui';
-import { ShieldAlert, Sparkles, AlertCircle, Eye } from 'lucide-react';
+import Image from 'next/image';
+import { Box, Image as ImageIcon, Loader2, ShieldAlert } from 'lucide-react';
+import { LiquidGlassSurface, Badge } from '@dentalvis/ui';
 import { useLanguage } from '@/context/LanguageContext';
 import { useWebGLSupport } from './hooks/useWebGLSupport';
 import { useAnatomyViewerState } from './hooks/useAnatomyViewerState';
-import { getProcedure3DConfig } from './procedure3DRegistry';
-import { Procedure3DConfig, SpatialHotspot } from './types';
+import {
+  buildFallback3DConfig,
+  hasIntegrated3DModel,
+  loadProcedure3DConfig,
+} from './procedure3DRegistry';
 import { AnatomyControlsOverlay } from './AnatomyControlsOverlay';
-import { ProcedureAnatomyViewer } from '../ProcedureAnatomyViewer';
+import type { ProjectedHotspotPosition } from './AnatomyHotspots';
+import type { Procedure3DConfig } from './types';
 
-// Dynamic browser-only import of R3F Canvas to prevent SSR hydration mismatches
 const ProcedureAnatomyCanvas = dynamic(
-  () => import('./ProcedureAnatomyCanvas').then((mod) => mod.ProcedureAnatomyCanvas),
-  {
-    ssr: false,
-    loading: () => <CanvasLoadingSkeleton />,
-  }
+  () => import('./ProcedureAnatomyCanvas').then((m) => m.ProcedureAnatomyCanvas),
+  { ssr: false }
 );
-
-function CanvasLoadingSkeleton() {
-  return (
-    <div className="w-full h-full min-h-[460px] flex flex-col items-center justify-center p-8 bg-gradient-to-br from-[#F5FAF9] via-[#E8F7F6]/60 to-[#DCEFF5]/50 rounded-3xl animate-pulse">
-      <div className="w-12 h-12 rounded-2xl liquid-glass-lens flex items-center justify-center text-[#20B2AA] mb-4 shadow-sm">
-        <Sparkles className="w-6 h-6 animate-spin" />
-      </div>
-      <p className="text-sm font-bold text-[#145B59]">Initializing 3D Anatomy Engine...</p>
-      <p className="text-xs text-[#587477] mt-1">Calibrating WebGL Shaders & Studio Lights</p>
-    </div>
-  );
-}
 
 interface ProcedureAnatomy3DProps {
   procedureSlug: string;
-  imageSrc?: string;
+  imageSrc: string;
 }
 
-export function ProcedureAnatomy3D({ procedureSlug, imageSrc }: ProcedureAnatomy3DProps) {
+export function ProcedureAnatomy3D({
+  procedureSlug,
+  imageSrc,
+}: ProcedureAnatomy3DProps) {
   const { language } = useLanguage();
   const isTamil = language === 'ta';
-
-  const resolvedImageSrc = imageSrc || `/images/procedures/${procedureSlug}.svg`;
-
   const webgl = useWebGLSupport();
-  const config: Procedure3DConfig | null = getProcedure3DConfig(procedureSlug);
-  const state = useAnatomyViewerState(config);
 
-  const [viewMode, setViewMode] = useState<'3d' | '2d'>('3d');
-  const [runtimeError, setRuntimeError] = useState<string | null>(null);
-  const [hoveredHotspot, setHoveredHotspot] = useState<SpatialHotspot | null>(null);
-  const [projectedPositions, setProjectedPositions] = useState<Record<string, { x: number; y: number; visible: boolean }>>({});
+  const [config, setConfig] = useState<Procedure3DConfig>(() =>
+    buildFallback3DConfig(procedureSlug)
+  );
+  const [isManifestLoading, setIsManifestLoading] = useState<boolean>(() =>
+    hasIntegrated3DModel(procedureSlug)
+  );
+  const [isModelLoaded, setIsModelLoaded] = useState<boolean>(false);
+  const [loadError, setLoadError] = useState<string | null>(null);
+  const [viewMode, setViewMode] = useState<'3d' | '2d'>(() =>
+    hasIntegrated3DModel(procedureSlug) ? '3d' : '2d'
+  );
+  const [projectedHotspots, setProjectedHotspots] = useState<ProjectedHotspotPosition[]>([]);
+  const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
 
-  // If no 3D configuration exists for this procedure, render the existing 2D viewer safely
-  if (!config) {
-    return <ProcedureAnatomyViewer procedureSlug={procedureSlug} imageSrc={resolvedImageSrc} lang={language} />;
-  }
+  const stageRef = useRef<HTMLDivElement>(null);
 
-  // If WebGL is unsupported or runtime WebGL failure occurred, fall back to 2D viewer with clear indicator
-  const hasWebGLFailure = !webgl.isChecking && !webgl.isSupported;
-  const isShowing2DFallback = hasWebGLFailure || runtimeError !== null || (viewMode as string) === '2d';
+  // Lazy-load the manifest JSON only for this active procedureSlug
+  useEffect(() => {
+    let cancelled = false;
+    const hasModel = hasIntegrated3DModel(procedureSlug);
 
-  if (isShowing2DFallback) {
-    return (
-      <div className="space-y-4">
-        {hasWebGLFailure && (
-          <div className="p-3.5 rounded-2xl liquid-glass-secondary border border-amber-200/80 flex items-center gap-3 text-xs text-[#587477]">
-            <AlertCircle className="w-4 h-4 text-amber-500 shrink-0" />
-            <span>
-              {isTamil
-                ? 'உங்கள் உலாவியில் 3D வன்பொருள் முடுக்கம் முடக்கப்பட்டுள்ளது. 2D கல்வி வரைபடம் காட்டப்படுகிறது.'
-                : '3D WebGL acceleration is not available in your browser. Standard 2D educational illustration is displayed below.'}
-            </span>
-          </div>
-        )}
+    setIsModelLoaded(false);
+    setLoadError(null);
+    setProjectedHotspots([]);
+    setViewMode(hasModel ? '3d' : '2d');
 
-        <div className="flex items-center justify-between pb-2">
-          <Badge variant="mint" className="text-xs font-semibold liquid-glass-lens">
-            {isTamil ? '2D உடற்கூறியல் பார்வை (மாற்று முறை)' : '2D Educational Illustration (Active Fallback)'}
-          </Badge>
-          {webgl.isSupported && (
-            <button
-              type="button"
-              onClick={() => setViewMode('3d')}
-              className="text-xs font-bold text-[#20B2AA] hover:underline flex items-center gap-1"
-            >
-              <Eye className="w-3.5 h-3.5" />
-              <span>{isTamil ? '3D பார்வைக்கு மாறு' : 'Switch to 3D View'}</span>
-            </button>
-          )}
-        </div>
+    if (!hasModel) {
+      setConfig(buildFallback3DConfig(procedureSlug));
+      setIsManifestLoading(false);
+      return;
+    }
 
-        <ProcedureAnatomyViewer procedureSlug={procedureSlug} imageSrc={resolvedImageSrc} lang={language} />
-      </div>
-    );
-  }
+    setIsManifestLoading(true);
+    loadProcedure3DConfig(procedureSlug)
+      .then((loadedConfig) => {
+        if (cancelled) return;
+        setConfig(loadedConfig);
+        setIsManifestLoading(false);
+        if (!loadedConfig.isModelReady) {
+          setViewMode('2d');
+        }
+      })
+      .catch((err) => {
+        if (cancelled) return;
+        setLoadError(err?.message || 'Unable to load 3D configuration.');
+        setIsManifestLoading(false);
+        setViewMode('2d');
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [procedureSlug]);
+
+  // Keep fullscreen state synced with Escape key or browser chrome exit
+  useEffect(() => {
+    const onFsChange = () => {
+      setIsFullscreen(Boolean(document.fullscreenElement));
+    };
+    document.addEventListener('fullscreenchange', onFsChange);
+    return () => document.removeEventListener('fullscreenchange', onFsChange);
+  }, []);
+
+  const handleToggleFullscreen = useCallback(async () => {
+    try {
+      if (!document.fullscreenElement && stageRef.current) {
+        await stageRef.current.requestFullscreen();
+      } else if (document.fullscreenElement) {
+        await document.exitFullscreen();
+      }
+    } catch {
+      // Ignore fullscreen denial in restricted iframes gracefully
+    }
+  }, []);
+
+  const handleModelLoaded = useCallback(() => {
+    setIsModelLoaded(true);
+    setLoadError(null);
+  }, []);
+
+  const handleModelError = useCallback((msg: string) => {
+    setLoadError(msg);
+    setIsModelLoaded(false);
+  }, []);
+
+  const viewerState = useAnatomyViewerState(config);
+  const canRenderWebGL = webgl.isChecking || webgl.isSupported;
+  const show3DCanvas =
+    viewMode === '3d' &&
+    canRenderWebGL &&
+    config.isModelReady &&
+    Boolean(config.modelAssetPath) &&
+    !loadError;
 
   return (
-    <div className="space-y-4">
-      {/* View Mode Pill Switcher (3D vs 2D Fallback) */}
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <Badge variant="mint" className="gap-1.5 text-xs font-semibold liquid-glass-lens">
-            <Sparkles className="w-3.5 h-3.5 text-[#20B2AA]" />
-            <span>{isTamil ? 'ஊடாடும் 3D உடற்கூறியல்' : 'Interactive 3D Anatomy'}</span>
-          </Badge>
-          {!config.isModelReady && (
-            <span className="px-2.5 py-0.5 rounded-lg liquid-glass-lens text-[11px] font-bold text-[#145B59] border border-[#20B2AA]/30">
-              {isTamil ? 'கட்டமைப்பு தயார் · மாதிரி இணைப்பு நிலுவை' : '3D Engine Online · Asset Pending'}
+    <LiquidGlassSurface
+      variant="primary"
+      className="rounded-3xl p-4 sm:p-6 overflow-hidden border border-white/70"
+    >
+      {/* Section Header */}
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="text-xs font-extrabold uppercase tracking-wider text-[#20B2AA]">
+              {isTamil ? 'ஊடாடும் 3D உடற்கூறியல்' : 'Interactive 3D Anatomy'}
             </span>
+            {config.isModelReady && (
+              <Badge variant="outline" className="border-teal-200 bg-teal-50/70 text-[10px] font-bold text-[#145B59]">
+                {isTamil
+                  ? 'கல்வி 3D குறிப்பு • மருத்துவ மதிப்பாய்வில் உள்ளது'
+                  : 'Educational 3D Reference • Pending Clinical Review'}
+              </Badge>
+            )}
+          </div>
+          <h2 className="mt-0.5 text-xl sm:text-2xl font-extrabold text-[#145B59] tracking-tight">
+            {isTamil ? 'சிகிச்சை உடற்கூறியல் பார்வை' : 'Procedure Anatomy Explorer'}
+          </h2>
+          {!isTamil && config.provenance.jawScope && (
+            <p className="text-xs text-[#587477] mt-0.5">
+              {config.provenance.jawScope}
+            </p>
           )}
         </div>
 
-        <div className="flex items-center gap-1.5 p-1 rounded-2xl liquid-glass-lens">
+        {/* 3D / 2D Illustration Toggle */}
+        <div className="inline-flex items-center rounded-2xl border border-teal-100 bg-white/80 p-1 shadow-sm">
           <button
             type="button"
+            disabled={!config.isModelReady || !webgl.isSupported}
             onClick={() => setViewMode('3d')}
-            className={`px-3 py-1 rounded-xl text-xs font-bold transition-all ${
-              viewMode === '3d'
-                ? 'bg-[#145B59] text-white shadow-xs'
-                : 'text-[#145B59] hover:bg-white/60'
+            className={`flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition-all ${
+              viewMode === '3d' && config.isModelReady
+                ? 'bg-[#145B59] text-white shadow-sm'
+                : 'text-[#145B59] hover:bg-teal-50 disabled:opacity-45 disabled:cursor-not-allowed'
             }`}
           >
-            3D
+            <Box className="h-3.5 w-3.5" />
+            <span>{isTamil ? '3D மாதிரி' : '3D Interactive'}</span>
           </button>
           <button
             type="button"
             onClick={() => setViewMode('2d')}
-            className={`px-3 py-1 rounded-xl text-xs font-bold transition-all ${
-              (viewMode as string) === '2d'
-                ? 'bg-[#145B59] text-white shadow-xs'
-                : 'text-[#145B59] hover:bg-white/60'
+            className={`flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition-all ${
+              viewMode === '2d' || !config.isModelReady
+                ? 'bg-[#145B59] text-white shadow-sm'
+                : 'text-[#145B59] hover:bg-teal-50'
             }`}
           >
-            2D
+            <ImageIcon className="h-3.5 w-3.5" />
+            <span>{isTamil ? '2D வரைபடம்' : '2D Illustration'}</span>
           </button>
         </div>
       </div>
 
-      {/* 3D Canvas Container with Liquid Glass Frame */}
-      <LiquidGlassSurface
-        variant="primary"
-        specular
-        refractiveRim
-        className="relative aspect-[16/11] sm:aspect-[16/10] w-full rounded-3xl overflow-hidden shadow-lg border border-white/80 isolate min-h-[460px]"
+      {/* Viewer Viewport Stage */}
+      <div
+        ref={stageRef}
+        className={`relative w-full overflow-hidden rounded-2xl border border-teal-100/80 bg-gradient-to-br from-[#eef7f9] via-[#f6fbfc] to-[#e4f3f6] ${
+          isFullscreen ? 'h-screen rounded-none' : 'h-[420px] sm:h-[500px] lg:h-[540px]'
+        }`}
       >
-        {/* React Three Fiber Canvas */}
-        <ProcedureAnatomyCanvas
-          config={config}
-          state={state}
-          lang={language}
-          onError={(err) => setRuntimeError(err.message)}
-          onHoverHotspot={setHoveredHotspot}
-          onProjectedPositionsChange={setProjectedPositions}
-        />
+        {show3DCanvas ? (
+          <>
+            <ProcedureAnatomyCanvas
+              config={config}
+              viewerState={viewerState}
+              onScreenPositions={setProjectedHotspots}
+              onModelLoaded={handleModelLoaded}
+              onModelError={handleModelError}
+            />
 
-        {/* Liquid Glass HUD Overlay Controls */}
-        <AnatomyControlsOverlay
-          config={config}
-          state={state}
-          lang={language}
-          hoveredHotspot={hoveredHotspot}
-          projectedPositions={projectedPositions}
-        />
+            {(isManifestLoading || !isModelLoaded) && (
+              <div className="pointer-events-none absolute inset-0 z-20 flex flex-col items-center justify-center bg-[#eef7f9]/75 backdrop-blur-sm">
+                <Loader2 className="h-8 w-8 animate-spin text-[#20B2AA]" />
+                <p className="mt-2.5 text-xs sm:text-sm font-bold text-[#145B59]">
+                  {isTamil ? '3D உடற்கூறியல் மாதிரி ஏற்றப்படுகிறது...' : 'Loading 3D anatomical model...'}
+                </p>
+              </div>
+            )}
 
-        {/* Honest Model Preparation Banner (When GLB model is being authored) */}
-        {!config.isModelReady && (
-          <div className="absolute inset-x-4 bottom-16 sm:bottom-14 z-20 pointer-events-none">
-            <div className="max-w-md mx-auto p-3.5 rounded-2xl liquid-glass-secondary border border-[#20B2AA]/40 text-center shadow-md pointer-events-auto">
-              <p className="text-xs font-bold text-[#145B59]">
-                {isTamil
-                  ? '3D உடற்கூறியல் கட்டமைப்பு வெற்றிகரமாக இணைக்கப்பட்டுள்ளது'
-                  : '3D Anatomy Engine & Controls Online'}
-              </p>
-              <p className="text-[11px] text-[#587477] mt-0.5">
-                {isTamil
-                  ? 'இதற்குரிய பிரத்யேக 3D மாதிரி (GLB) மருத்துவ தயாரிப்பில் உள்ளது. உடற்கூறியல் விளக்கத்தைக் காண மேலே உள்ள "2D" பொத்தானை அழுத்தவும்.'
-                  : 'Specialty 3D anatomical asset (GLB) is undergoing clinical calibration. Click "2D" above to inspect the cross-sectional illustration.'}
-              </p>
+            {isModelLoaded && (
+              <AnatomyControlsOverlay
+                config={config}
+                viewerState={viewerState}
+                projectedHotspots={projectedHotspots}
+                isTamil={isTamil}
+                isFullscreen={isFullscreen}
+                onToggleFullscreen={handleToggleFullscreen}
+              />
+            )}
+          </>
+        ) : (
+          <div className="relative h-full w-full">
+            <Image
+              src={imageSrc}
+              alt={config.titleEn || procedureSlug}
+              fill
+              className="object-cover"
+              sizes="(max-width: 768px) 100vw, 1024px"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#145B59]/75 via-transparent to-transparent" />
+            <div className="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-white/40 bg-white/85 px-4 py-3 backdrop-blur-md">
+              <div className="flex items-center gap-2 text-xs font-semibold text-[#145B59]">
+                <ShieldAlert className="h-4 w-4 text-[#20B2AA] shrink-0" />
+                <span>
+                  {loadError
+                    ? isTamil
+                      ? '3D மாதிரி ஏற்ற முடியவில்லை. 2D கல்விப் படம் காட்டப்படுகிறது.'
+                      : `3D model unavailable (${loadError}). Showing 2D reference illustration.`
+                    : !webgl.isChecking && !webgl.isSupported
+                    ? isTamil
+                      ? 'உங்கள் உலாவியில் WebGL 3D ஆதரிக்கப்படவில்லை. 2D படம் காட்டப்படுகிறது.'
+                      : 'WebGL is unavailable in this browser. Showing 2D reference illustration.'
+                    : isTamil
+                    ? 'இந்த சிகிச்சைக்கான 3D மாதிரி ஒருங்கிணைப்பு செயலாக்கத்தில் உள்ளது. சரிபார்க்கப்பட்ட 2D வரைபடம் காட்டப்படுகிறது.'
+                    : 'Interactive 3D asset is currently being calibrated for this procedure. Showing 2D reference illustration.'}
+                </span>
+              </div>
+              {config.isModelReady && webgl.isSupported && viewMode === '2d' && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setLoadError(null);
+                    setViewMode('3d');
+                  }}
+                  className="rounded-xl bg-[#145B59] px-3 py-1.5 text-xs font-bold text-white hover:bg-[#0f4745]"
+                >
+                  {isTamil ? '3D-க்கு மாறு' : 'Switch to 3D'}
+                </button>
+              )}
             </div>
           </div>
         )}
-      </LiquidGlassSurface>
-
-      {/* Clinical Reference Disclaimer */}
-      <div className="p-3.5 rounded-2xl liquid-glass-secondary border border-[#C8E7E3]/60 flex items-start gap-2.5 text-xs text-[#587477]">
-        <ShieldAlert className="w-4 h-4 text-[#20B2AA] shrink-0 mt-0.5" />
-        <p className="leading-relaxed">
-          {isTamil
-            ? 'கல்வி உடற்கூறியல் மாதிரி: இந்த 3D கட்டமைப்பு பொது நோயாளி புரிதலுக்காக மட்டுமே வடிவமைக்கப்பட்டுள்ளது. இது மருத்துவ நோயறிதல் அல்லது அறுவை சிகிச்சை வழிகாட்டி அல்ல. உங்கள் மருத்துவரிடம் தனிப்பட்ட ஆலோசனை பெறவும்.'
-            : 'Educational 3D Anatomical Reference: This interactive system is designed to support patient understanding of general dental anatomy and procedural concepts. It is not diagnostic. Consult a licensed dental professional for personal clinical advice.'}
-        </p>
       </div>
-    </div>
+    </LiquidGlassSurface>
   );
 }

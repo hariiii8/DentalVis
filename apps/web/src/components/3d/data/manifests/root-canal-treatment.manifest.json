@@ -1,0 +1,308 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 1,
+  "procedureSlug": "root-canal-treatment",
+  "clinicalCode": "ENDO-RCT-01",
+  "category": "endodontics",
+  "department": "Endodontics – Root Canal Treatments",
+  "titleEn": "Root Canal Treatment",
+  "titleTa": "வேர் கால்வாய் சிகிச்சை (Root Canal)",
+  "jawScope": "Posterior Partial Mandibular Jaw (4-tooth quadrant)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      3.149,
+      3.323,
+      4.406
+    ],
+    "boundingBoxDimensionsMm": [
+      31.5,
+      33.2,
+      44.1
+    ],
+    "boundingBoxCenter": [
+      -0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-01-root-canal-treatment.glb",
+    "glbRelativePath": "models/procedure-01-root-canal-treatment.glb",
+    "webPublicPath": "/models/procedure-01-root-canal-treatment.glb",
+    "sourceLabGlbPath": "models/endodontics/root-canal-treatment.glb",
+    "previewImage": "previews/root-canal-treatment-preview.png",
+    "extraPreviews": [
+      "previews/root-canal-treatment-detail.png"
+    ]
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        5.2,
+        1.8,
+        2.2
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        3.0,
+        0.2,
+        1.3
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": false,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Target_36_Enamel_Cutaway",
+      "targetType": "MESH",
+      "meshOrGroupName": "Target_36_Enamel_Cutaway",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "root-canal-treatment",
+      "labelEn": "Crown Enamel Cutaway",
+      "labelTa": "பல் எனாமல் குறுக்குவெட்டு",
+      "descriptionEn": "Crown Enamel Cutaway within the Root Canal Treatment anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "வேர் கால்வாய் சிகிச்சை (Root Canal) சிகிச்சை மாதிரியில் உள்ள பல் எனாமல் குறுக்குவெட்டு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.318,
+        0.72,
+        -0.652
+      ],
+      "cameraPosition": [
+        1.72,
+        1.52,
+        1.75
+      ],
+      "cameraTarget": [
+        0.318,
+        0.72,
+        -0.652
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Target_36_Dentin_Cutaway",
+      "targetType": "MESH",
+      "meshOrGroupName": "Target_36_Dentin_Cutaway",
+      "layerGroup": "dental_anatomy",
+      "procedure": "root-canal-treatment",
+      "labelEn": "Internal Dentin",
+      "labelTa": "உட்புற டென்டின்",
+      "descriptionEn": "Internal Dentin within the Root Canal Treatment anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "வேர் கால்வாய் சிகிச்சை (Root Canal) சிகிச்சை மாதிரியில் உள்ள உட்புற டென்டின் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.413,
+        0.62,
+        -0.608
+      ],
+      "cameraPosition": [
+        1.81,
+        1.42,
+        1.79
+      ],
+      "cameraTarget": [
+        0.413,
+        0.62,
+        -0.608
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Target_36_Pulp_Chamber",
+      "targetType": "MESH",
+      "meshOrGroupName": "Target_36_Pulp_Chamber",
+      "layerGroup": "pulp_neurovascular_pathology",
+      "procedure": "root-canal-treatment",
+      "labelEn": "Infected Pulp Chamber",
+      "labelTa": "பாதிக்கப்பட்ட பல் கூழ் அறை",
+      "descriptionEn": "Infected Pulp Chamber within the Root Canal Treatment anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "வேர் கால்வாய் சிகிச்சை (Root Canal) சிகிச்சை மாதிரியில் உள்ள பாதிக்கப்பட்ட பல் கூழ் அறை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.546,
+        0.579,
+        -0.548
+      ],
+      "cameraPosition": [
+        1.95,
+        1.38,
+        1.85
+      ],
+      "cameraTarget": [
+        0.546,
+        0.579,
+        -0.548
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Endodontic_Rotary_File_NiTi",
+      "targetType": "MESH",
+      "meshOrGroupName": "Endodontic_Rotary_File_NiTi",
+      "layerGroup": "appliances_instruments",
+      "procedure": "root-canal-treatment",
+      "labelEn": "NiTi Rotary File",
+      "labelTa": "நிக்கல்-டைட்டானியம் சுழல் கருவி",
+      "descriptionEn": "NiTi Rotary File within the Root Canal Treatment anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "வேர் கால்வாய் சிகிச்சை (Root Canal) சிகிச்சை மாதிரியில் உள்ள நிக்கல்-டைட்டானியம் சுழல் கருவி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.633,
+        0.366,
+        -0.716
+      ],
+      "cameraPosition": [
+        2.03,
+        1.17,
+        1.68
+      ],
+      "cameraTarget": [
+        0.633,
+        0.366,
+        -0.716
+      ]
+    },
+    {
+      "id": "struct-05",
+      "order": 5,
+      "highlightTarget": "Obturation_Gutta_Percha",
+      "targetType": "MESH",
+      "meshOrGroupName": "Obturation_Gutta_Percha",
+      "layerGroup": "restoration_prosthetics",
+      "procedure": "root-canal-treatment",
+      "labelEn": "Gutta-Percha Root Filling",
+      "labelTa": "கட்டா-பெர்ச்சா வேர் நிரப்புதல்",
+      "descriptionEn": "Gutta-Percha Root Filling within the Root Canal Treatment anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "வேர் கால்வாய் சிகிச்சை (Root Canal) சிகிச்சை மாதிரியில் உள்ள கட்டா-பெர்ச்சா வேர் நிரப்புதல் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.447,
+        -0.211,
+        -0.306
+      ],
+      "cameraPosition": [
+        1.85,
+        0.59,
+        2.09
+      ],
+      "cameraTarget": [
+        0.447,
+        -0.211,
+        -0.306
+      ]
+    },
+    {
+      "id": "struct-06",
+      "order": 6,
+      "highlightTarget": "Periapical_Inflammatory_Lesion",
+      "targetType": "MESH",
+      "meshOrGroupName": "Periapical_Inflammatory_Lesion",
+      "layerGroup": "pulp_neurovascular_pathology",
+      "procedure": "root-canal-treatment",
+      "labelEn": "Periapical Lesion",
+      "labelTa": "வேர் முனை அழற்சி கட்டி",
+      "descriptionEn": "Periapical Lesion within the Root Canal Treatment anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "வேர் கால்வாய் சிகிச்சை (Root Canal) சிகிச்சை மாதிரியில் உள்ள வேர் முனை அழற்சி கட்டி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.424,
+        -0.984,
+        -0.232
+      ],
+      "cameraPosition": [
+        1.82,
+        -0.18,
+        2.17
+      ],
+      "cameraTarget": [
+        0.424,
+        -0.984,
+        -0.232
+      ]
+    },
+    {
+      "id": "struct-07",
+      "order": 7,
+      "highlightTarget": "Alveolar_Bone_Cortical",
+      "targetType": "MESH",
+      "meshOrGroupName": "Alveolar_Bone_Cortical",
+      "layerGroup": "alveolar_bone",
+      "procedure": "root-canal-treatment",
+      "labelEn": "Cortical Jawbone",
+      "labelTa": "புற எலும்புத் தட்டு",
+      "descriptionEn": "Cortical Jawbone within the Root Canal Treatment anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "வேர் கால்வாய் சிகிச்சை (Root Canal) சிகிச்சை மாதிரியில் உள்ள புற எலும்புத் தட்டு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.055,
+        -0.705,
+        -0.086
+      ],
+      "cameraPosition": [
+        1.46,
+        0.09,
+        2.31
+      ],
+      "cameraTarget": [
+        0.055,
+        -0.705,
+        -0.086
+      ]
+    },
+    {
+      "id": "struct-08",
+      "order": 8,
+      "highlightTarget": "Inferior_Alveolar_Nerve",
+      "targetType": "MESH",
+      "meshOrGroupName": "Inferior_Alveolar_Nerve",
+      "layerGroup": "pulp_neurovascular_pathology",
+      "procedure": "root-canal-treatment",
+      "labelEn": "Inferior Alveolar Nerve",
+      "labelTa": "கீழ்த்தாடை நரம்பு",
+      "descriptionEn": "Inferior Alveolar Nerve within the Root Canal Treatment anatomical scene (Posterior Partial Mandibular Jaw (4-tooth quadrant)).",
+      "descriptionTa": "வேர் கால்வாய் சிகிச்சை (Root Canal) சிகிச்சை மாதிரியில் உள்ள கீழ்த்தாடை நரம்பு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.16,
+        -1.2,
+        -0.015
+      ],
+      "cameraPosition": [
+        1.56,
+        -0.4,
+        2.39
+      ],
+      "cameraTarget": [
+        0.16,
+        -1.2,
+        -0.015
+      ]
+    }
+  ]
+}

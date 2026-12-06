@@ -1,0 +1,252 @@
+{
+  "schemaVersion": "1.0.0",
+  "procedureNumber": 9,
+  "procedureSlug": "fixed-orthodontic-braces",
+  "clinicalCode": "ORTH-BRC-01",
+  "category": "orthodontics",
+  "department": "Orthodontics – Braces & Teeth Alignment",
+  "titleEn": "Fixed Metal & Ceramic Braces",
+  "titleTa": "பல் கிளிப் சிகிச்சை (Fixed Braces)",
+  "jawScope": "Complete Dual Dental Arches (Upper Maxilla & Lower Mandible, 28 teeth)",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "anteriorAxis": "+Z",
+    "rightAxis": "-X",
+    "unitScaleToMm": 10.0,
+    "boundingBoxMin": null,
+    "boundingBoxDimensionsUnits": [
+      7.98,
+      5.106,
+      5.268
+    ],
+    "boundingBoxDimensionsMm": [
+      79.8,
+      51.1,
+      52.7
+    ],
+    "boundingBoxCenter": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "assets": {
+    "glbFile": "procedure-09-fixed-orthodontic-braces.glb",
+    "glbRelativePath": "models/procedure-09-fixed-orthodontic-braces.glb",
+    "webPublicPath": "/models/procedure-09-fixed-orthodontic-braces.glb",
+    "sourceLabGlbPath": "models/orthodontics/fixed-orthodontic-braces.glb",
+    "previewImage": "previews/fixed-orthodontic-braces-preview.png",
+    "extraPreviews": [
+      "previews/fixed-orthodontic-braces-detail.png"
+    ]
+  },
+  "status": {
+    "phaseCVisualGrade": "A",
+    "technicalValidationPassed": true,
+    "clinicalApprovalStatus": "PENDING_CLINICAL_REVIEW",
+    "clinicallyApproved": false
+  },
+  "cameraPresets": {
+    "hero": {
+      "position": [
+        2.6,
+        1.4,
+        11.4
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "detail": {
+      "position": [
+        0.0,
+        0.3,
+        5.6
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "viewerHints": {
+    "hasBlendTransparency": false,
+    "blendMaterials": [],
+    "requiresDeepGroupHighlightTraversal": true,
+    "requiresMaterialCloneBeforeHighlight": true,
+    "recommendedEnvironmentLighting": "studio_hdri"
+  },
+  "structures": [
+    {
+      "id": "struct-01",
+      "order": 1,
+      "highlightTarget": "Upper_Maxillary_Jaw",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Upper_Maxillary_Jaw",
+      "layerGroup": "dental_anatomy",
+      "procedure": "fixed-orthodontic-braces",
+      "labelEn": "Maxillary Dental Arch",
+      "labelTa": "மேல் தாடை பல் வரிசை",
+      "descriptionEn": "Maxillary Dental Arch within the Fixed Metal & Ceramic Braces anatomical scene (Complete Dual Dental Arches (Upper Maxilla & Lower Mandible, 28 teeth)).",
+      "descriptionTa": "பல் கிளிப் சிகிச்சை (Fixed Braces) சிகிச்சை மாதிரியில் உள்ள மேல் தாடை பல் வரிசை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        0.633,
+        0.391
+      ],
+      "cameraPosition": [
+        1.4,
+        1.43,
+        2.79
+      ],
+      "cameraTarget": [
+        0.002,
+        0.633,
+        0.391
+      ]
+    },
+    {
+      "id": "struct-02",
+      "order": 2,
+      "highlightTarget": "Lower_Mandibular_Jaw",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Lower_Mandibular_Jaw",
+      "layerGroup": "dental_anatomy",
+      "procedure": "fixed-orthodontic-braces",
+      "labelEn": "Mandibular Dental Arch",
+      "labelTa": "கீழ் தாடை பல் வரிசை",
+      "descriptionEn": "Mandibular Dental Arch within the Fixed Metal & Ceramic Braces anatomical scene (Complete Dual Dental Arches (Upper Maxilla & Lower Mandible, 28 teeth)).",
+      "descriptionTa": "பல் கிளிப் சிகிச்சை (Fixed Braces) சிகிச்சை மாதிரியில் உள்ள கீழ் தாடை பல் வரிசை உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.002,
+        -0.699,
+        0.442
+      ],
+      "cameraPosition": [
+        1.4,
+        0.1,
+        2.84
+      ],
+      "cameraTarget": [
+        0.002,
+        -0.699,
+        0.442
+      ]
+    },
+    {
+      "id": "struct-03",
+      "order": 3,
+      "highlightTarget": "Upper_NiTi_Archwire",
+      "targetType": "MESH",
+      "meshOrGroupName": "Upper_NiTi_Archwire",
+      "layerGroup": "dental_anatomy",
+      "procedure": "fixed-orthodontic-braces",
+      "labelEn": "Upper NiTi Archwire",
+      "labelTa": "மேல் நிக்கல்-டைட்டானியம் கம்பி",
+      "descriptionEn": "Upper NiTi Archwire within the Fixed Metal & Ceramic Braces anatomical scene (Complete Dual Dental Arches (Upper Maxilla & Lower Mandible, 28 teeth)).",
+      "descriptionTa": "பல் கிளிப் சிகிச்சை (Fixed Braces) சிகிச்சை மாதிரியில் உள்ள மேல் நிக்கல்-டைட்டானியம் கம்பி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.003,
+        0.473,
+        1.081
+      ],
+      "cameraPosition": [
+        1.4,
+        1.27,
+        3.48
+      ],
+      "cameraTarget": [
+        0.003,
+        0.473,
+        1.081
+      ]
+    },
+    {
+      "id": "struct-04",
+      "order": 4,
+      "highlightTarget": "Lower_NiTi_Archwire",
+      "targetType": "MESH",
+      "meshOrGroupName": "Lower_NiTi_Archwire",
+      "layerGroup": "dental_anatomy",
+      "procedure": "fixed-orthodontic-braces",
+      "labelEn": "Lower NiTi Archwire",
+      "labelTa": "கீழ் நிக்கல்-டைட்டானியம் கம்பி",
+      "descriptionEn": "Lower NiTi Archwire within the Fixed Metal & Ceramic Braces anatomical scene (Complete Dual Dental Arches (Upper Maxilla & Lower Mandible, 28 teeth)).",
+      "descriptionTa": "பல் கிளிப் சிகிச்சை (Fixed Braces) சிகிச்சை மாதிரியில் உள்ள கீழ் நிக்கல்-டைட்டானியம் கம்பி உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.003,
+        -0.58,
+        1.157
+      ],
+      "cameraPosition": [
+        1.4,
+        0.22,
+        3.56
+      ],
+      "cameraTarget": [
+        0.003,
+        -0.58,
+        1.157
+      ]
+    },
+    {
+      "id": "struct-05",
+      "order": 5,
+      "highlightTarget": "Orthodontic_Appliances",
+      "targetType": "GROUP",
+      "meshOrGroupName": "Orthodontic_Appliances",
+      "layerGroup": "pulp_neurovascular_pathology",
+      "procedure": "fixed-orthodontic-braces",
+      "labelEn": "Brackets & Ligatures",
+      "labelTa": "பிராக்கெட்டுகள் மற்றும் பட்டைகள்",
+      "descriptionEn": "Brackets & Ligatures within the Fixed Metal & Ceramic Braces anatomical scene (Complete Dual Dental Arches (Upper Maxilla & Lower Mandible, 28 teeth)).",
+      "descriptionTa": "பல் கிளிப் சிகிச்சை (Fixed Braces) சிகிச்சை மாதிரியில் உள்ள பிராக்கெட்டுகள் மற்றும் பட்டைகள் உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        0.003,
+        -0.054,
+        1.114
+      ],
+      "cameraPosition": [
+        1.4,
+        0.75,
+        3.51
+      ],
+      "cameraTarget": [
+        0.003,
+        -0.054,
+        1.114
+      ]
+    },
+    {
+      "id": "struct-06",
+      "order": 6,
+      "highlightTarget": "Anatomical_Tongue",
+      "targetType": "MESH",
+      "meshOrGroupName": "Anatomical_Tongue",
+      "layerGroup": "dental_anatomy",
+      "procedure": "fixed-orthodontic-braces",
+      "labelEn": "Tongue",
+      "labelTa": "நாக்கு",
+      "descriptionEn": "Tongue within the Fixed Metal & Ceramic Braces anatomical scene (Complete Dual Dental Arches (Upper Maxilla & Lower Mandible, 28 teeth)).",
+      "descriptionTa": "பல் கிளிப் சிகிச்சை (Fixed Braces) சிகிச்சை மாதிரியில் உள்ள நாக்கு உடற்கூறியல் பகுதி.",
+      "targetCentroid": [
+        -0.001,
+        -0.789,
+        -0.641
+      ],
+      "cameraPosition": [
+        1.4,
+        0.01,
+        1.76
+      ],
+      "cameraTarget": [
+        -0.001,
+        -0.789,
+        -0.641
+      ]
+    }
+  ]
+}

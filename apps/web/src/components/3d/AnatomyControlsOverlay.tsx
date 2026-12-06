@@ -1,228 +1,320 @@
 // apps/web/src/components/3d/AnatomyControlsOverlay.tsx
-// Responsive Liquid Glass overlay HUD with Camera presets, layer toggles, reset, and structure inspection
+// Liquid Glass interactive controls HUD: view presets, pins, auto-rotate, reset,
+// fullscreen toggle, bilingual structure chips & info card, and layer visibility drawer.
 
 'use client';
 
 import React, { useState } from 'react';
-import { Badge } from '@dentalvis/ui';
 import {
-  RotateCcw,
-  Play,
-  Pause,
+  RotateCw,
+  RefreshCw,
   Layers,
   Eye,
   EyeOff,
-  Crosshair,
+  Maximize2,
+  Minimize2,
+  MapPin,
+  X,
   ChevronDown,
   ChevronUp,
-  X,
 } from 'lucide-react';
-import { Procedure3DConfig, SpatialHotspot } from './types';
-import { AnatomyViewerState } from './hooks/useAnatomyViewerState';
+import type { AnatomyViewerState } from './hooks/useAnatomyViewerState';
+import type { ProjectedHotspotPosition } from './AnatomyHotspots';
+import type { Procedure3DConfig } from './types';
 
 interface AnatomyControlsOverlayProps {
   config: Procedure3DConfig;
-  state: AnatomyViewerState;
-  lang?: 'en' | 'ta';
-  hoveredHotspot?: SpatialHotspot | null;
-  projectedPositions?: Record<string, { x: number; y: number; visible: boolean }>;
+  viewerState: AnatomyViewerState;
+  projectedHotspots: ProjectedHotspotPosition[];
+  isTamil: boolean;
+  isFullscreen: boolean;
+  onToggleFullscreen: () => void;
 }
 
 export function AnatomyControlsOverlay({
   config,
-  state,
-  lang = 'en',
-  hoveredHotspot,
-  projectedPositions,
+  viewerState,
+  projectedHotspots,
+  isTamil,
+  isFullscreen,
+  onToggleFullscreen,
 }: AnatomyControlsOverlayProps) {
-  const isTamil = lang === 'ta';
-  const [layersMenuOpen, setLayersMenuOpen] = useState(false);
+  const [drawerTab, setDrawerTab] = useState<'structures' | 'layers' | null>('structures');
 
-  const selectedStructure = config.structures.find((s) => s.id === state.selectedStructureId);
-  const activeHotspot = config.hotspots.find((h) => h.id === state.activeHotspotId);
+  const selectedStruct =
+    config.structures.find((s) => s.id === viewerState.selectedStructureId) || null;
+  const hoveredStruct =
+    config.structures.find((s) => s.id === viewerState.hoveredStructureId) || null;
 
   return (
-    <div className="absolute inset-0 pointer-events-none z-10 flex flex-col justify-between p-4 sm:p-5">
-      {/* Top Bar: Camera Presets & Reset */}
-      <div className="flex flex-wrap items-center justify-between gap-2 pointer-events-auto">
-        {/* Preset View Pills */}
-        <div className="flex items-center gap-1.5 p-1 rounded-2xl liquid-glass-lens backdrop-blur-md shadow-xs overflow-x-auto max-w-full">
-          <span className="text-[11px] font-bold text-[#145B59] px-2 hidden sm:inline">
+    <div className="pointer-events-none absolute inset-0 z-10 flex flex-col justify-between p-3 sm:p-4">
+      {/* Projected Spatial Hotspot Pins */}
+      {viewerState.showHotspots &&
+        projectedHotspots.map((hp) => {
+          if (!hp.isVisible) return null;
+          const isSelected = viewerState.selectedStructureId === hp.structureId;
+          const label = isTamil ? hp.titleTa : hp.titleEn;
+
+          return (
+            <button
+              key={hp.id}
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                viewerState.selectHotspot(hp.id);
+              }}
+              style={{
+                left: `${hp.xPercent}%`,
+                top: `${hp.yPercent}%`,
+              }}
+              aria-label={label}
+              title={label}
+              className={`pointer-events-auto absolute -translate-x-1/2 -translate-y-1/2 flex items-center justify-center rounded-full transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#20B2AA]/50 ${
+                isSelected
+                  ? 'z-10 bg-[#145B59] text-white p-2 shadow-lg scale-125 ring-4 ring-[#5EEAD4]/60'
+                  : 'z-10 bg-white/85 hover:bg-white text-[#145B59] p-1.5 shadow-md border border-teal-200/80 hover:scale-110'
+              }`}
+            >
+              <span
+                className={`block h-2.5 w-2.5 rounded-full ${
+                  isSelected ? 'bg-[#5EEAD4]' : 'bg-[#20B2AA]'
+                }`}
+              />
+            </button>
+          );
+        })}
+
+      {/* TOP BAR: Camera Presets + Utility Actions */}
+      <div className="relative z-30 flex flex-wrap items-center justify-between gap-2">
+        <div className="pointer-events-auto flex flex-wrap items-center gap-1.5 rounded-2xl border border-white/75 bg-white/80 px-2.5 py-1.5 shadow-sm backdrop-blur-md">
+          <span className="hidden sm:inline px-1 text-[11px] font-bold uppercase tracking-wider text-[#20B2AA]">
             {isTamil ? 'பார்வை:' : 'View:'}
           </span>
           {config.cameraPresets.map((preset) => {
-            const isActive = state.activeCameraPreset === preset.id;
-            const label = isTamil ? preset.labelTa : preset.labelEn;
+            const active =
+              viewerState.activeCameraPreset === preset.id && !viewerState.focusSelectedCamera;
             return (
               <button
                 key={preset.id}
                 type="button"
-                onClick={() => state.setCameraPreset(preset.id)}
-                className={`px-2.5 py-1 rounded-xl text-xs font-bold transition-all ${
-                  isActive
-                    ? 'bg-[#145B59] text-white shadow-xs'
-                    : 'text-[#145B59] hover:bg-white/60'
+                onClick={() => viewerState.selectCameraPreset(preset.id)}
+                className={`rounded-xl px-2.5 py-1 text-xs font-bold transition-all ${
+                  active
+                    ? 'bg-[#145B59] text-white shadow-sm'
+                    : 'text-[#145B59] hover:bg-teal-50/90'
                 }`}
               >
-                {label}
+                {isTamil ? preset.labelTa : preset.labelEn}
               </button>
             );
           })}
         </div>
 
-        {/* Global Controls: Auto-Rotate & Reset */}
-        <div className="flex items-center gap-1.5 p-1 rounded-2xl liquid-glass-lens backdrop-blur-md shadow-xs">
+        <div className="pointer-events-auto flex items-center gap-1.5 rounded-2xl border border-white/75 bg-white/80 p-1.5 shadow-sm backdrop-blur-md">
           <button
             type="button"
-            onClick={state.toggleAutoRotate}
-            className={`p-2 rounded-xl transition-all ${
-              state.isAutoRotating
-                ? 'bg-[#20B2AA] text-white'
-                : 'text-[#145B59] hover:bg-white/60'
+            onClick={viewerState.toggleHotspots}
+            title={isTamil ? 'குறியீடுகளைக் காட்டு/மறை' : 'Toggle anatomy pins'}
+            aria-label={isTamil ? 'குறியீடுகள்' : 'Toggle pins'}
+            className={`flex items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-bold transition-colors ${
+              viewerState.showHotspots
+                ? 'bg-[#20B2AA]/15 text-[#145B59]'
+                : 'text-[#587477] hover:bg-white/90'
             }`}
-            title={
-              state.isAutoRotating
-                ? isTamil ? 'சுழற்சியை நிறுத்து' : 'Pause Auto-Rotation'
-                : isTamil ? 'சுழற்சியைத் தொடங்கு' : 'Start Auto-Rotation'
-            }
-            aria-label={state.isAutoRotating ? 'Pause Rotation' : 'Auto Rotate'}
           >
-            {state.isAutoRotating ? (
-              <Pause className="w-3.5 h-3.5" />
-            ) : (
-              <Play className="w-3.5 h-3.5" />
-            )}
+            <MapPin className="h-3.5 w-3.5" />
+            <span className="hidden md:inline">{isTamil ? 'குறிகள்' : 'Pins'}</span>
           </button>
 
           <button
             type="button"
-            onClick={state.resetAll}
-            className="flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-xs font-bold text-[#145B59] hover:bg-white/60 transition-all"
-            title={isTamil ? 'தொடக்க நிலைக்குத் திரும்பு' : 'Reset Camera & Layers'}
+            onClick={viewerState.toggleAutoRotate}
+            title={isTamil ? 'தானியங்கி சுழற்சி' : 'Toggle auto-rotate'}
+            aria-label={isTamil ? 'சுழற்று' : 'Auto-rotate'}
+            className={`flex items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-bold transition-colors ${
+              viewerState.isAutoRotating
+                ? 'bg-[#145B59] text-white'
+                : 'text-[#145B59] hover:bg-teal-50/90'
+            }`}
           >
-            <RotateCcw className="w-3.5 h-3.5 text-[#20B2AA]" />
-            <span className="hidden sm:inline">{isTamil ? 'மீட்டமை' : 'Reset'}</span>
+            <RotateCw className={`h-3.5 w-3.5 ${viewerState.isAutoRotating ? 'animate-spin' : ''}`} />
+            <span className="hidden md:inline">{isTamil ? 'சுழற்று' : 'Orbit'}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={viewerState.resetAll}
+            title={isTamil ? 'பார்வையை மீட்டமை' : 'Reset camera and layers'}
+            aria-label={isTamil ? 'மீட்டமை' : 'Reset view'}
+            className="flex items-center gap-1 rounded-xl px-2.5 py-1 text-xs font-bold text-[#145B59] hover:bg-teal-50/90 transition-colors"
+          >
+            <RefreshCw className="h-3.5 w-3.5" />
+            <span className="hidden md:inline">{isTamil ? 'மீட்டமை' : 'Reset'}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={onToggleFullscreen}
+            title={
+              isTamil
+                ? isFullscreen
+                  ? 'முழுத்திரையிலிருந்து வெளியேறு'
+                  : 'முழுத்திரை'
+                : isFullscreen
+                ? 'Exit fullscreen'
+                : 'Fullscreen'
+            }
+            aria-label={
+              isTamil
+                ? isFullscreen
+                  ? 'முழுத்திரையிலிருந்து வெளியேறு'
+                  : 'முழுத்திரை'
+                : isFullscreen
+                ? 'Exit fullscreen'
+                : 'Fullscreen'
+            }
+            className="flex items-center justify-center rounded-xl p-1.5 text-[#145B59] hover:bg-teal-50/90 transition-colors"
+          >
+            {isFullscreen ? (
+              <Minimize2 className="h-4 w-4" />
+            ) : (
+              <Maximize2 className="h-4 w-4" />
+            )}
           </button>
         </div>
       </div>
 
-      {/* Middle Floating Inspector: When a structure or hotspot is selected */}
-      {(selectedStructure || activeHotspot) && (
-        <div className="self-start max-w-sm w-full pointer-events-auto mt-auto mb-3 sm:mb-4">
-          <div className="liquid-glass-primary rounded-2xl p-4 shadow-lg border border-white/80 relative isolate">
-            <button
-              type="button"
-              onClick={() => {
-                state.selectStructure(null);
-                state.selectHotspot(null);
-              }}
-              className="absolute top-3 right-3 w-6 h-6 rounded-lg liquid-glass-lens flex items-center justify-center text-[#587477] hover:text-[#145B59]"
-              aria-label="Close details"
-            >
-              <X className="w-3.5 h-3.5" />
-            </button>
+      {/* MIDDLE AREA: Hover Pill & Selected Structure Info Card */}
+      <div className="relative z-40 my-auto flex flex-col items-start gap-2">
+        {hoveredStruct && hoveredStruct.id !== selectedStruct?.id && (
+          <div className="rounded-xl border border-teal-200/70 bg-white/90 px-3 py-1.5 text-xs font-bold text-[#145B59] shadow-md backdrop-blur-md">
+            {isTamil ? hoveredStruct.labelTa : hoveredStruct.labelEn}
+          </div>
+        )}
 
-            <div className="flex items-center gap-2 mb-2">
-              <Badge variant="mint" className="text-[10px] font-bold liquid-glass-lens">
-                {activeHotspot
-                  ? isTamil ? 'அவதானிப்பு புள்ளி' : 'Anatomy Hotspot'
-                  : isTamil ? 'தேர்ந்தெடுக்கப்பட்ட பகுதி' : 'Selected Structure'}
-              </Badge>
-              {selectedStructure?.colorHint && (
-                <div
-                  className="w-3 h-3 rounded-full border border-white shadow-xs"
-                  style={{ backgroundColor: selectedStructure.colorHint }}
-                />
-              )}
+        {selectedStruct && (
+          <div className="pointer-events-auto max-w-xs sm:max-w-sm rounded-2xl border border-white/80 bg-white/90 p-3.5 shadow-xl backdrop-blur-xl">
+            <div className="flex items-start justify-between gap-2">
+              <div>
+                <span className="inline-block rounded-full bg-[#20B2AA]/15 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#145B59]">
+                  {config.layerGroups.find((l) => l.id === selectedStruct.layerGroup)?.[
+                    isTamil ? 'labelTa' : 'labelEn'
+                  ] || selectedStruct.layerGroup}
+                </span>
+                <h4 className="mt-1 text-sm font-extrabold text-[#145B59]">
+                  {isTamil ? selectedStruct.labelTa : selectedStruct.labelEn}
+                </h4>
+              </div>
+              <button
+                type="button"
+                onClick={() => viewerState.selectStructure(null, false)}
+                aria-label={isTamil ? 'மூடு' : 'Clear selection'}
+                className="rounded-lg p-1 text-[#587477] hover:bg-teal-50 hover:text-[#145B59]"
+              >
+                <X className="h-4 w-4" />
+              </button>
             </div>
-
-            <h4 className="text-base font-bold text-[#145B59] mb-1">
-              {activeHotspot
-                ? isTamil ? activeHotspot.titleTa : activeHotspot.titleEn
-                : isTamil ? selectedStructure?.labelTa : selectedStructure?.labelEn}
-            </h4>
-
-            <p className="text-xs text-[#587477] leading-relaxed">
-              {activeHotspot
-                ? isTamil ? activeHotspot.contentTa : activeHotspot.contentEn
-                : isTamil ? selectedStructure?.descriptionTa : selectedStructure?.descriptionEn}
+            <p className="mt-1.5 text-xs leading-relaxed text-[#466366]">
+              {isTamil ? selectedStruct.descriptionTa : selectedStruct.descriptionEn}
             </p>
           </div>
-        </div>
-      )}
+        )}
+      </div>
 
-      {/* Floating 2D Tooltip for Hovered Hotspot (Rendered safely on Single Overlay Root) */}
-      {hoveredHotspot && projectedPositions?.[hoveredHotspot.id]?.visible && (
-        <div
-          className="absolute pointer-events-none transform -translate-x-1/2 -translate-y-full transition-transform duration-75 z-20"
-          style={{
-            left: `${projectedPositions[hoveredHotspot.id].x}px`,
-            top: `${projectedPositions[hoveredHotspot.id].y - 12}px`,
-          }}
-        >
-          <div className="px-2.5 py-1 rounded-lg liquid-glass-lens text-[11px] font-bold text-[#145B59] shadow-md whitespace-nowrap border border-[#20B2AA]/40 bg-white/90">
-            {isTamil ? hoveredHotspot.titleTa : hoveredHotspot.titleEn}
+      {/* BOTTOM BAR: Collapsible Structures & Layers Inspector + Interaction Hint */}
+      <div className="relative z-30 flex flex-col gap-2">
+        <div className="pointer-events-auto flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-1.5 rounded-2xl border border-white/75 bg-white/85 p-1 shadow-sm backdrop-blur-md">
+            <button
+              type="button"
+              onClick={() => setDrawerTab((t) => (t === 'structures' ? null : 'structures'))}
+              className={`flex items-center gap-1.5 rounded-xl px-2.5 py-1 text-xs font-bold transition-colors ${
+                drawerTab === 'structures'
+                  ? 'bg-[#145B59] text-white'
+                  : 'text-[#145B59] hover:bg-teal-50'
+              }`}
+            >
+              <span>
+                {isTamil ? `பாகங்கள் (${config.structures.length})` : `Structures (${config.structures.length})`}
+              </span>
+              {drawerTab === 'structures' ? (
+                <ChevronDown className="h-3.5 w-3.5" />
+              ) : (
+                <ChevronUp className="h-3.5 w-3.5" />
+              )}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setDrawerTab((t) => (t === 'layers' ? null : 'layers'))}
+              className={`flex items-center gap-1.5 rounded-xl px-2.5 py-1 text-xs font-bold transition-colors ${
+                drawerTab === 'layers'
+                  ? 'bg-[#145B59] text-white'
+                  : 'text-[#145B59] hover:bg-teal-50'
+              }`}
+            >
+              <Layers className="h-3.5 w-3.5" />
+              <span>{isTamil ? 'அடுக்குகள்' : 'Layers'}</span>
+            </button>
           </div>
-        </div>
-      )}
 
-      {/* Bottom Bar: Layer Visibility Bar */}
-      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 pointer-events-auto">
-        {/* Layer Groups Popover/Bar */}
-        <div className="relative">
-          <button
-            type="button"
-            onClick={() => setLayersMenuOpen((prev) => !prev)}
-            className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl liquid-glass-lens text-xs font-bold text-[#145B59] shadow-xs hover:bg-white/70 transition-all"
-          >
-            <Layers className="w-3.5 h-3.5 text-[#20B2AA]" />
-            <span>{isTamil ? 'உடற்கூறு அடுக்குகள்' : 'Anatomy Layers'}</span>
-            {layersMenuOpen ? (
-              <ChevronDown className="w-3.5 h-3.5" />
-            ) : (
-              <ChevronUp className="w-3.5 h-3.5" />
-            )}
-          </button>
-
-          {/* Expanded Layers Drawer */}
-          {layersMenuOpen && (
-            <div className="absolute left-0 bottom-full mb-2 w-64 liquid-glass-primary rounded-2xl p-3 shadow-xl border border-white/80 space-y-2 z-20">
-              <div className="text-[11px] font-black uppercase tracking-wider text-[#145B59] mb-1">
-                {isTamil ? 'அடுக்கு பார்வை கட்டுப்பாடு' : 'Layer Visibility'}
-              </div>
-
-              {config.layerGroups.map((layer) => {
-                const isVisible = state.visibleLayers[layer.id] ?? true;
-                const label = isTamil ? layer.labelTa : layer.labelEn;
-                return (
-                  <button
-                    key={layer.id}
-                    type="button"
-                    onClick={() => state.toggleLayer(layer.id)}
-                    className="w-full flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs font-semibold hover:bg-white/60 transition-all text-[#145B59]"
-                  >
-                    <span>{label}</span>
-                    {isVisible ? (
-                      <Eye className="w-4 h-4 text-[#20B2AA]" />
-                    ) : (
-                      <EyeOff className="w-4 h-4 text-[#587477]/50" />
-                    )}
-                  </button>
-                );
-              })}
-            </div>
-          )}
-        </div>
-
-        {/* Gesture Orientation Guide Pill */}
-        <div className="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-xl liquid-glass-lens text-[11px] font-medium text-[#587477] shadow-xs">
-          <Crosshair className="w-3 h-3 text-[#20B2AA]" />
-          <span>
+          <span className="hidden lg:inline-flex items-center rounded-full border border-white/75 bg-white/75 px-3 py-1 text-[11px] font-medium text-[#466366] backdrop-blur-md">
             {isTamil
-              ? 'சுழற்ற இழுக்கவும் · ஆய்வு செய்ய பின்களை அழுத்தவும்'
-              : 'Drag to rotate · Click aspect pills or pins to inspect'}
+              ? 'சுழற்ற இழுக்கவும் • பெரிதாக்க ஸ்க்ரோல் செய்யவும் • பாகத்தைத் தொடவும்'
+              : 'Drag to orbit • Scroll/pinch to zoom • Right-drag to pan • Click anatomy'}
           </span>
         </div>
+
+        {drawerTab === 'structures' && config.structures.length > 0 && (
+          <div className="pointer-events-auto flex items-center gap-1.5 overflow-x-auto rounded-2xl border border-white/75 bg-white/85 p-2 shadow-sm backdrop-blur-md">
+            {config.structures.map((struct) => {
+              const selected = viewerState.selectedStructureId === struct.id;
+              return (
+                <button
+                  key={struct.id}
+                  type="button"
+                  onClick={() =>
+                    viewerState.selectStructure(selected ? null : struct.id, !selected)
+                  }
+                  className={`shrink-0 flex items-center gap-1.5 rounded-xl border px-2.5 py-1 text-xs font-semibold transition-all ${
+                    selected
+                      ? 'border-[#145B59] bg-[#145B59] text-white shadow-sm'
+                      : 'border-teal-100 bg-white/90 text-[#145B59] hover:border-[#20B2AA] hover:bg-teal-50/70'
+                  }`}
+                >
+                  <span
+                    className="h-2 w-2 rounded-full shrink-0"
+                    style={{ backgroundColor: selected ? '#5EEAD4' : struct.colorHint || '#20B2AA' }}
+                  />
+                  <span>{isTamil ? struct.labelTa : struct.labelEn}</span>
+                </button>
+              );
+            })}
+          </div>
+        )}
+
+        {drawerTab === 'layers' && config.layerGroups.length > 0 && (
+          <div className="pointer-events-auto flex flex-wrap items-center gap-1.5 rounded-2xl border border-white/75 bg-white/85 p-2 shadow-sm backdrop-blur-md">
+            {config.layerGroups.map((layer) => {
+              const visible = viewerState.visibleLayers[layer.id] ?? true;
+              return (
+                <button
+                  key={layer.id}
+                  type="button"
+                  onClick={() => viewerState.toggleLayer(layer.id)}
+                  className={`flex items-center gap-1.5 rounded-xl border px-2.5 py-1 text-xs font-semibold transition-colors ${
+                    visible
+                      ? 'border-teal-200 bg-teal-50/80 text-[#145B59]'
+                      : 'border-slate-200 bg-slate-100/70 text-slate-400 line-through'
+                  }`}
+                >
+                  {visible ? <Eye className="h-3.5 w-3.5 text-[#20B2AA]" /> : <EyeOff className="h-3.5 w-3.5" />}
+                  <span>{isTamil ? layer.labelTa : layer.labelEn}</span>
+                </button>
+              );
+            })}
+          </div>
+        )}
       </div>
     </div>
   );

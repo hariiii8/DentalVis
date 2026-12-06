@@ -7,5 +7,14 @@ export { AnatomyControlsOverlay } from './AnatomyControlsOverlay';
 export { AnatomyHotspots } from './AnatomyHotspots';
 export { CameraManager } from './CameraManager';
 export { SceneEnvironment } from './SceneEnvironment';
-export { getProcedure3DConfig, getAllCanonical3DConfigs, CANONICAL_56_3D_CONFIGS } from './procedure3DRegistry';
+export { ModelHost } from './ModelHost';
+export { adaptManifestToProcedure3DConfig } from './manifestAdapter';
+export {
+  getProcedure3DConfig,
+  getAllCanonical3DConfigs,
+  CANONICAL_56_3D_CONFIGS,
+  loadProcedure3DConfig,
+  hasIntegrated3DModel,
+  getProcedureModelMapping,
+} from './procedure3DRegistry';
 export * from './types';

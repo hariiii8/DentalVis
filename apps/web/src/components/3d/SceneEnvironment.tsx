@@ -1,51 +1,96 @@
 // apps/web/src/components/3d/SceneEnvironment.tsx
-// Studio lighting, neutral ground shadows, and clean clinical ambience
+// Self-contained clinical studio HDRI reflection rig + lighting + ground shadow for dental materials.
 
 'use client';
 
 import React from 'react';
-import { ContactShadows } from '@react-three/drei';
+import { Environment, Lightformer, ContactShadows } from '@react-three/drei';
+import type { ModelBoundsInfo } from './types';
 
-export function SceneEnvironment() {
+interface SceneEnvironmentProps {
+  bounds?: ModelBoundsInfo | null;
+}
+
+export function SceneEnvironment({ bounds }: SceneEnvironmentProps) {
+  const shadowY = bounds ? bounds.minY - 0.06 : -1.85;
+  const shadowScale = bounds ? Math.max(8, Math.ceil(bounds.radius * 3.2)) : 12;
+
   return (
     <>
-      {/* Background Soft Color within Canvas */}
-      <color attach="background" args={['#F5FAF9']} />
+      {/* Clean clinical backdrop gradient feel via subtle fog & ambient */}
+      <ambientLight intensity={0.45} color="#f8fcfd" />
 
-      {/* Ambient Lighting for base tissue visibility */}
-      <ambientLight intensity={0.75} color="#F5FAF9" />
-
-      {/* Main Studio Key Light (5000K Soft Daylight) */}
+      {/* Main clinical overhead key light */}
       <directionalLight
-        position={[5, 8, 5]}
-        intensity={1.2}
+        position={[5, 9, 6]}
+        intensity={1.35}
+        color="#ffffff"
         castShadow
         shadow-mapSize={[1024, 1024]}
-        shadow-bias={-0.0001}
-        color="#FFFFFF"
+        shadow-bias={-0.0004}
       />
 
-      {/* Secondary Fill Light in soft Mint/Cyan to illuminate undercut margins */}
-      <directionalLight
-        position={[-5, 3, -2]}
-        intensity={0.65}
-        color="#DCEFF5"
-      />
+      {/* Cool dental operatory fill light */}
+      <directionalLight position={[-6, 4, 5]} intensity={0.65} color="#e2f7fb" />
 
-      {/* Rim/Backlight to highlight fine enamel edges */}
-      <directionalLight
-        position={[0, -4, -5]}
-        intensity={0.4}
-        color="#BFE9E2"
-      />
+      {/* Warm anatomical rim separation light */}
+      <directionalLight position={[0, 4, -7]} intensity={0.7} color="#fff5ee" />
 
-      {/* Subtle Ground Ambient Soft Shadows */}
+      {/* Self-contained procedural Studio HDRI (zero external network fetches) */}
+      <Environment resolution={256} frames={1}>
+        {/* Overhead surgical softbox */}
+        <Lightformer
+          form="rect"
+          intensity={2.4}
+          position={[0, 8, 3]}
+          rotation-x={Math.PI / 2}
+          scale={[12, 6, 1]}
+          color="#ffffff"
+        />
+        {/* Primary metallic specular key panel (right front) */}
+        <Lightformer
+          form="rect"
+          intensity={2.0}
+          position={[8, 3, 6]}
+          rotation-y={-Math.PI / 3}
+          scale={[8, 6, 1]}
+          color="#f4fbff"
+        />
+        {/* Cool teal-white secondary fill panel (left) */}
+        <Lightformer
+          form="rect"
+          intensity={1.5}
+          position={[-8, 3, 4]}
+          rotation-y={Math.PI / 3}
+          scale={[8, 6, 1]}
+          color="#e4fffa"
+        />
+        {/* Back halo ring to catch titanium/NiTi edges */}
+        <Lightformer
+          form="ring"
+          intensity={1.2}
+          position={[0, 4, -8]}
+          scale={10}
+          color="#d2f2ff"
+        />
+        {/* Gentle bottom bounce fill */}
+        <Lightformer
+          form="rect"
+          intensity={0.75}
+          position={[0, -6, 0]}
+          rotation-x={-Math.PI / 2}
+          scale={[14, 14, 1]}
+          color="#eef7f8"
+        />
+      </Environment>
+
+      {/* Soft grounding shadow scaled to model bounds */}
       <ContactShadows
-        position={[0, -1.8, 0]}
-        opacity={0.35}
-        scale={8}
+        position={[0, shadowY, 0]}
+        opacity={0.28}
+        scale={shadowScale}
         blur={2.4}
-        far={4.0}
+        far={Math.max(6, shadowScale * 0.6)}
         color="#145B59"
       />
     </>

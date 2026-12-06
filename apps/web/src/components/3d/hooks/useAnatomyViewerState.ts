@@ -1,59 +1,77 @@
 // apps/web/src/components/3d/hooks/useAnatomyViewerState.ts
-// Reusable state management for 3D camera presets, layer visibility, and structure selection
+// Centralized interactive state for the DentalVis 3D viewer.
 
 'use client';
 
-import { useState, useCallback, useMemo } from 'react';
-import { Procedure3DConfig, CameraPresetType } from '../types';
+import { useState, useCallback, useEffect } from 'react';
+import { Procedure3DConfig } from '../types';
 
 export interface AnatomyViewerState {
-  activeCameraPreset: CameraPresetType;
+  activeCameraPreset: string;
+  cameraTransitionNonce: number;
   visibleLayers: Record<string, boolean>;
   selectedStructureId: string | null;
+  hoveredStructureId: string | null;
   activeHotspotId: string | null;
-  explodedAmount: number; // 0 to 1
+  focusSelectedCamera: boolean;
   isAutoRotating: boolean;
-  activeSequenceStep: number | null;
-  // Actions
-  setCameraPreset: (preset: CameraPresetType) => void;
+  showHotspots: boolean;
+  selectCameraPreset: (presetId: string) => void;
   toggleLayer: (layerId: string) => void;
   setLayerVisibility: (layerId: string, visible: boolean) => void;
-  selectStructure: (structureId: string | null) => void;
+  selectStructure: (structureId: string | null, focusCamera?: boolean) => void;
+  setHoveredStructure: (structureId: string | null) => void;
   selectHotspot: (hotspotId: string | null) => void;
-  setExplodedAmount: (amount: number) => void;
   toggleAutoRotate: () => void;
-  setSequenceStep: (step: number | null) => void;
+  toggleHotspots: () => void;
   resetAll: () => void;
 }
 
-export function useAnatomyViewerState(config: Procedure3DConfig | null): AnatomyViewerState {
-  // Initial layer visibility dictionary
-  const initialLayers = useMemo(() => {
-    const layers: Record<string, boolean> = {};
-    if (config?.layerGroups) {
-      for (const group of config.layerGroups) {
-        layers[group.id] = group.defaultVisible;
-      }
+function buildDefaultVisibility(config: Procedure3DConfig | null): Record<string, boolean> {
+  const initial: Record<string, boolean> = {};
+  if (config?.layerGroups) {
+    for (const lg of config.layerGroups) {
+      initial[lg.id] = lg.defaultVisible !== false;
     }
-    return layers;
-  }, [config?.layerGroups]);
+  }
+  return initial;
+}
 
-  const [activeCameraPreset, setActiveCameraPreset] = useState<CameraPresetType>('front');
-  const [visibleLayers, setVisibleLayers] = useState<Record<string, boolean>>(initialLayers);
+export function useAnatomyViewerState(config: Procedure3DConfig | null): AnatomyViewerState {
+  const defaultPreset = config?.cameraPresets?.[0]?.id || 'hero';
+
+  const [activeCameraPreset, setActiveCameraPreset] = useState<string>(defaultPreset);
+  const [cameraTransitionNonce, setCameraTransitionNonce] = useState<number>(0);
+  const [visibleLayers, setVisibleLayers] = useState<Record<string, boolean>>(() =>
+    buildDefaultVisibility(config)
+  );
   const [selectedStructureId, setSelectedStructureId] = useState<string | null>(null);
+  const [hoveredStructureId, setHoveredStructureId] = useState<string | null>(null);
   const [activeHotspotId, setActiveHotspotId] = useState<string | null>(null);
-  const [explodedAmount, setExplodedAmount] = useState<number>(0);
+  const [focusSelectedCamera, setFocusSelectedCamera] = useState<boolean>(false);
   const [isAutoRotating, setIsAutoRotating] = useState<boolean>(false);
-  const [activeSequenceStep, setActiveSequenceStep] = useState<number | null>(null);
+  const [showHotspots, setShowHotspots] = useState<boolean>(false);
 
-  const setCameraPreset = useCallback((preset: CameraPresetType) => {
-    setActiveCameraPreset(preset);
+  useEffect(() => {
+    setActiveCameraPreset(config?.cameraPresets?.[0]?.id || 'hero');
+    setVisibleLayers(buildDefaultVisibility(config));
+    setSelectedStructureId(null);
+    setHoveredStructureId(null);
+    setActiveHotspotId(null);
+    setFocusSelectedCamera(false);
+    setCameraTransitionNonce((n) => n + 1);
+  }, [config?.procedureSlug, config?.isModelReady, config?.layerGroups?.length]);
+
+  const selectCameraPreset = useCallback((presetId: string) => {
+    setActiveCameraPreset(presetId);
+    setFocusSelectedCamera(false);
+    setCameraTransitionNonce((n) => n + 1);
   }, []);
 
   const toggleLayer = useCallback((layerId: string) => {
     setVisibleLayers((prev) => ({
       ...prev,
-      [layerId]: !prev[layerId],
+      [layerId]: !(prev[layerId] ?? true),
     }));
   }, []);
 
@@ -64,69 +82,92 @@ export function useAnatomyViewerState(config: Procedure3DConfig | null): Anatomy
     }));
   }, []);
 
-  const selectStructure = useCallback((structureId: string | null) => {
-    setSelectedStructureId(structureId);
-  }, []);
-
-  const selectHotspot = useCallback((hotspotId: string | null) => {
-    setActiveHotspotId(hotspotId);
-    if (hotspotId && config?.hotspots) {
-      const hp = config.hotspots.find((h) => h.id === hotspotId);
-      if (hp) {
-        setSelectedStructureId(hp.structureId);
+  const selectStructure = useCallback(
+    (structureId: string | null, focusCamera = true) => {
+      setSelectedStructureId(structureId);
+      setFocusSelectedCamera(Boolean(structureId && focusCamera));
+      if (!structureId) {
+        setActiveHotspotId(null);
+        return;
       }
-    }
-  }, [config?.hotspots]);
+
+      if (config) {
+        const matchedStruct = config.structures.find((s) => s.id === structureId);
+        if (matchedStruct) {
+          setVisibleLayers((prev) => ({
+            ...prev,
+            [matchedStruct.layerGroup]: true,
+          }));
+        }
+        const matchedHotspot = config.hotspots.find((h) => h.structureId === structureId);
+        setActiveHotspotId(matchedHotspot ? matchedHotspot.id : null);
+      }
+      if (focusCamera) {
+        setCameraTransitionNonce((n) => n + 1);
+      }
+    },
+    [config]
+  );
+
+  const selectHotspot = useCallback(
+    (hotspotId: string | null) => {
+      setActiveHotspotId(hotspotId);
+      if (hotspotId && config) {
+        const hp = config.hotspots.find((h) => h.id === hotspotId);
+        if (hp) {
+          setSelectedStructureId(hp.structureId);
+          const matchedStruct = config.structures.find((s) => s.id === hp.structureId);
+          if (matchedStruct) {
+            setVisibleLayers((prev) => ({
+              ...prev,
+              [matchedStruct.layerGroup]: true,
+            }));
+          }
+          setFocusSelectedCamera(true);
+          setCameraTransitionNonce((n) => n + 1);
+        }
+      }
+    },
+    [config]
+  );
 
   const toggleAutoRotate = useCallback(() => {
     setIsAutoRotating((prev) => !prev);
   }, []);
 
-  const setSequenceStep = useCallback((step: number | null) => {
-    setActiveSequenceStep(step);
-    if (step !== null && config?.educationalSequences) {
-      const seq = config.educationalSequences.find((s) => s.stepNumber === step);
-      if (seq?.cameraPreset) {
-        setActiveCameraPreset(seq.cameraPreset);
-      }
-      if (seq?.activeLayers) {
-        setVisibleLayers((prev) => {
-          const next = { ...prev };
-          for (const key of Object.keys(next)) {
-            next[key] = seq.activeLayers?.includes(key) ?? false;
-          }
-          return next;
-        });
-      }
-    }
-  }, [config?.educationalSequences]);
+  const toggleHotspots = useCallback(() => {
+    setShowHotspots((prev) => !prev);
+  }, []);
 
   const resetAll = useCallback(() => {
-    setActiveCameraPreset('front');
-    setVisibleLayers(initialLayers);
+    setActiveCameraPreset(config?.cameraPresets?.[0]?.id || 'hero');
+    setVisibleLayers(buildDefaultVisibility(config));
     setSelectedStructureId(null);
+    setHoveredStructureId(null);
     setActiveHotspotId(null);
-    setExplodedAmount(0);
+    setFocusSelectedCamera(false);
     setIsAutoRotating(false);
-    setActiveSequenceStep(null);
-  }, [initialLayers]);
+    setCameraTransitionNonce((n) => n + 1);
+  }, [config]);
 
   return {
     activeCameraPreset,
+    cameraTransitionNonce,
     visibleLayers,
     selectedStructureId,
+    hoveredStructureId,
     activeHotspotId,
-    explodedAmount,
+    focusSelectedCamera,
     isAutoRotating,
-    activeSequenceStep,
-    setCameraPreset,
+    showHotspots,
+    selectCameraPreset,
     toggleLayer,
     setLayerVisibility,
     selectStructure,
+    setHoveredStructure: setHoveredStructureId,
     selectHotspot,
-    setExplodedAmount,
     toggleAutoRotate,
-    setSequenceStep,
+    toggleHotspots,
     resetAll,
   };
 }
