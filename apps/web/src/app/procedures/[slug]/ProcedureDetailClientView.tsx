@@ -11,6 +11,11 @@ import { YouTubeClickToLoadPlayer } from '@/components/YouTubeClickToLoadPlayer'
 import { ProcedureCard } from '@/components/ProcedureCard';
 import { ProcedureAnatomy3D } from '@/components/3d';
 import { getProcedureImageSrc } from '@/lib/mediaAssets';
+import {
+  formatTamilDisplayText,
+  getLocalizedAnesthesiaType,
+  getLocalizedDepartmentName,
+} from '@/lib/localization';
 
 interface ProcedureDetailClientViewProps {
   procedure: ProcedureDetail;
@@ -24,10 +29,15 @@ export default function ProcedureDetailClientView({
   const { language } = useLanguage();
   const isTamil = language === 'ta';
 
-  const title = isTamil ? procedure.titleTa : procedure.titleEn;
-  const secondaryTitle = isTamil ? procedure.titleEn : procedure.titleTa;
+  const title = isTamil ? formatTamilDisplayText(procedure.titleTa) : procedure.titleEn;
   const summary = isTamil ? procedure.summaryTa : procedure.summaryEn;
   const overviewHtml = isTamil ? procedure.overviewHtmlTa : procedure.overviewHtmlEn;
+  const departmentLabel = getLocalizedDepartmentName(
+    procedure.primaryDepartmentCode || procedure.primaryDepartmentName,
+    isTamil,
+    procedure.primaryDepartmentName
+  );
+  const anesthesiaLabel = getLocalizedAnesthesiaType(procedure.anesthesiaType, isTamil);
   const coverImageSrc = getProcedureImageSrc(procedure.slug);
 
   // Curated clinical step breakdowns per procedure
@@ -1478,8 +1488,8 @@ export default function ProcedureDetailClientView({
     {
       qEn: 'Will I feel any pain during this procedure?',
       qTa: 'சிகிச்சையின் போது எனக்கு வலி தெரியுமா?',
-      aEn: `With modern local anesthesia (${procedure.anesthesiaType}), the treatment area is thoroughly numbed. Most patients report feeling only mild pressure, comparable to having a routine filling.`,
-      aTa: `நவீன மயக்க மருந்து முறைகள் (${procedure.anesthesiaType}) மூலம் சிகிச்சை பெறும் பகுதி மரத்துப்போவதால், நீங்கள் வலியை உணர மாட்டீர்கள். வெறும் லேசான அழுத்தம் மட்டுமே உணரக்கூடும்.`,
+      aEn: `With modern local anesthesia (${anesthesiaLabel}), the treatment area is thoroughly numbed. Most patients report feeling only mild pressure, comparable to having a routine filling.`,
+      aTa: `நவீன மயக்க மருந்து முறைகள் (${anesthesiaLabel}) மூலம் சிகிச்சை பெறும் பகுதி மரத்துப்போவதால், நீங்கள் வலியை உணர மாட்டீர்கள். வெறும் லேசான அழுத்தம் மட்டுமே உணரக்கூடும்.`,
     },
     {
       qEn: 'How long does recovery typically take?',
@@ -1528,7 +1538,7 @@ export default function ProcedureDetailClientView({
                 href={`/explore?dept=${procedure.primaryDepartmentCode}`}
                 className="hover:text-[#20B2AA] transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-[#20B2AA] rounded"
               >
-                {procedure.primaryDepartmentName}
+                {departmentLabel}
               </Link>
               <span aria-hidden="true" className="text-[#C8E7E3] font-bold">/</span>
             </>
@@ -1638,20 +1648,17 @@ export default function ProcedureDetailClientView({
               <div className="space-y-4 relative z-10">
                 <div className="flex flex-wrap items-center gap-2">
                   <Badge variant="mint" className="text-xs font-bold uppercase tracking-wider liquid-glass-lens">
-                    {procedure.primaryDepartmentName}
+                    {departmentLabel}
                   </Badge>
                   <Badge variant="outline" className="text-xs font-mono bg-[#F5FAF9]/75">
                     {procedure.code}
                   </Badge>
                 </div>
 
-                <div className="space-y-1">
+                <div>
                   <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#145B59] tracking-tight leading-tight">
                     {title}
                   </h1>
-                  <p className="text-base font-semibold text-[#20B2AA]">
-                    {secondaryTitle}
-                  </p>
                 </div>
 
                 <p className="text-sm sm:text-base text-[#587477] leading-relaxed">
@@ -1676,7 +1683,7 @@ export default function ProcedureDetailClientView({
                       <span>{isTamil ? 'மயக்க மருந்து / வசதி' : 'Comfort / Numbing'}</span>
                     </div>
                     <p className="text-sm font-extrabold text-[#145B59] line-clamp-1">
-                      {procedure.anesthesiaType}
+                      {anesthesiaLabel}
                     </p>
                   </div>
                 </div>
@@ -1758,7 +1765,7 @@ export default function ProcedureDetailClientView({
           {/* Section 3: Step-by-Step Breakdown */}
           <section className="space-y-6">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-[#145B59] tracking-tight">
-              {isTamil ? '3. சிகிச்சை நிலைகள் (Step-by-Step)' : '3. Procedure Steps'}
+              {isTamil ? '3. சிகிச்சை நிலைகள்' : '3. Procedure Steps'}
             </h2>
             <div className="space-y-4">
               {steps.map((step) => (

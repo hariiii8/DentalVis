@@ -47,7 +47,8 @@ export function DentalVisLogo({
           {BRAND_CONFIG.hasImageLogo ? (
             <Image
               src={BRAND_CONFIG.logoMarkSrc}
-              alt="DentalVis Logo Mark"
+              alt=""
+              aria-hidden="true"
               fill
               priority
               className="object-contain drop-shadow-[0_4px_12px_rgba(32,178,170,0.28)]"
@@ -67,7 +68,8 @@ export function DentalVisLogo({
             {BRAND_CONFIG.hasImageLogo ? (
               <Image
                 src={BRAND_CONFIG.logoMarkSrc}
-                alt="DentalVis Mark"
+                alt=""
+                aria-hidden="true"
                 fill
                 priority
                 className="object-contain drop-shadow-[0_4px_12px_rgba(32,178,170,0.28)]"

@@ -2,12 +2,12 @@
 
 import React from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
-import { Button, Badge, LiquidGlassSurface } from '@dentalvis/ui';
+import { Button } from '@dentalvis/ui';
 import { Sparkles, ShieldCheck } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 import { DentalVisLogo } from '@/components/DentalVisLogo';
 import { LanguageSwitch } from '@/components/LanguageSwitch';
+import { WelcomePhotoGallery } from '@/components/WelcomePhotoGallery';
 
 export default function WelcomePage() {
   const { language } = useLanguage();
@@ -42,8 +42,8 @@ export default function WelcomePage() {
               <Sparkles className="w-3.5 h-3.5 text-[#20B2AA]" />
               <span>
                 {isTamil
-                  ? 'நோயாளி கல்வி தளம் (English & தமிழ்)'
-                  : 'Bilingual Patient Education (English & தமிழ்)'}
+                  ? 'நோயாளி கல்வித் தளம்'
+                  : 'Visual Patient Education'}
               </span>
             </div>
 
@@ -91,73 +91,12 @@ export default function WelcomePage() {
             </div>
           </div>
 
-          {/* RIGHT COLUMN: Dedicated Liquid Glass Artwork Card (rAF pointer-responsive) */}
+          {/* RIGHT COLUMN: Interactive Layered Liquid Glass Photo Collage */}
           <div className="lg:col-span-5 relative flex justify-center lg:justify-end">
-            {/* Ambient depth glow */}
-            <div className="absolute inset-0 bg-gradient-to-tr from-[#BFE9E2]/50 via-[#20B2AA]/20 to-[#DCEFF5]/70 rounded-3xl blur-2xl transform -rotate-2 scale-95" />
-
-            {/* Elegant Floating Liquid Glass Presentation Panel */}
-            <LiquidGlassSurface
-              variant="floating"
-              specular
-              refractiveRim
-              className="p-5 sm:p-6 space-y-3.5 isolate w-full max-w-sm lg:max-w-md"
-            >
-              {/* Card Header inside glass */}
-              <div className="flex items-center justify-between pb-2.5 border-b border-[#C8E7E3]/60 relative z-10">
-                <div className="flex items-center gap-2.5">
-                  <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#20B2AA] to-[#145B59] p-1.5 flex items-center justify-center shadow-xs">
-                    <Image
-                      src="/brand/logo-mark.svg"
-                      alt="DentalVis Mark"
-                      width={24}
-                      height={24}
-                      className="object-contain"
-                    />
-                  </div>
-                  <div>
-                    <h3 className="text-xs sm:text-sm font-extrabold text-[#145B59]">
-                      {isTamil ? 'காட்சி ஆய்வு' : 'Visual Inspection'}
-                    </h3>
-                    <p className="text-[10px] sm:text-[11px] text-[#587477]">
-                      {isTamil ? 'பல் அடுக்குகள் & நரம்பு பாதை' : 'Enamel, Dentin & Pulp Chamber'}
-                    </p>
-                  </div>
-                </div>
-
-                <Badge variant="mint" className="text-[10px] sm:text-[11px] font-bold liquid-glass-lens">
-                  {isTamil ? 'கல்வி மாதிரி' : 'Interactive'}
-                </Badge>
-              </div>
-
-              {/* Real Anatomical 3D Artwork Viewport */}
-              <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-gradient-to-br from-[#EAF5F8] to-[#DCEAEC]/70 border border-white/90 shadow-inner relative z-10">
-                <Image
-                  src="/images/procedures/root-canal-treatment.jpg"
-                  alt={
-                    isTamil
-                      ? 'பல் உடற்கூறியல் குறுக்குவெட்டு - எனாமல், டென்டின் மற்றும் நரம்பு'
-                      : 'Anatomical Tooth Cross-Section showing Enamel, Dentin & Pulp Chamber'
-                  }
-                  fill
-                  priority
-                  className="object-cover hover:scale-105 transition-transform duration-700"
-                  sizes="(max-width: 1024px) 100vw, 40vw"
-                />
-              </div>
-
-              {/* Informative Footer Banner */}
-              <div className="p-3 rounded-2xl liquid-glass-secondary flex items-center justify-between relative z-10">
-                <div className="space-y-0.5">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#20B2AA]">
-                    {isTamil ? 'நோயாளி அமைதி' : 'Calm Preparation'}
-                  </span>
-                  <p className="text-[11px] sm:text-xs font-semibold text-[#145B59]">
-                    {isTamil ? 'சிகிச்சையை முன்கூட்டியே அறியலாம்' : 'Preview step-by-step care before you go'}
-                  </p>
-                </div>
-              </div>
-            </LiquidGlassSurface>
+            <div className="absolute inset-0 bg-gradient-to-tr from-[#BFE9E2]/45 via-[#20B2AA]/18 to-[#DCEFF5]/65 rounded-3xl blur-2xl transform -rotate-2 scale-95 pointer-events-none" />
+            <div className="relative z-10 w-full flex justify-center">
+              <WelcomePhotoGallery isTamil={isTamil} />
+            </div>
           </div>
 
         </div>
@@ -165,7 +104,11 @@ export default function WelcomePage() {
 
       {/* 4. CLEAN MINIMAL FOOTER (Strictly no navigation links) */}
       <footer className="relative z-10 w-full max-w-7xl mx-auto px-6 sm:px-10 py-3 text-center text-xs text-[#587477] shrink-0">
-        <p>© {new Date().getFullYear()} DentalVis. Visual dental guides are strictly educational.</p>
+        <p>
+          {isTamil
+            ? `© ${new Date().getFullYear()} டென்டல்விஸ். காட்சி பல் மருத்துவ வழிகாட்டிகள் கல்வி நோக்கத்திற்கானது மட்டுமே.`
+            : `© ${new Date().getFullYear()} DentalVis. Visual dental guides are strictly educational.`}
+        </p>
       </footer>
     </div>
   );

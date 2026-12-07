@@ -61,7 +61,7 @@ export function LanguageSwitch({ size = 'md', className = '' }: LanguageSwitchPr
       <span
         aria-hidden="true"
         data-testid="language-switch-thumb"
-        className={`pointer-events-none absolute top-1 bottom-1 left-1 w-[calc(50%-4px)] rounded-full bg-gradient-to-r from-[#20B2AA] to-[#164B50] shadow-[0_4px_14px_-2px_rgba(32,178,170,0.55),inset_0_1px_0_rgba(255,255,255,0.35)] transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
+        className={`pointer-events-none absolute top-1 bottom-1 left-1 w-[calc(50%-4px)] rounded-full bg-gradient-to-r from-[#20B2AA] to-[#164B50] shadow-[0_4px_14px_-2px_rgba(32,178,170,0.55),inset_0_1px_0_rgba(255,255,255,0.45)] transition-transform duration-[360ms] ease-[cubic-bezier(0.22,1.12,0.36,1)] motion-reduce:transition-none will-change-transform ${
           isTamil ? 'translate-x-full' : 'translate-x-0'
         }`}
       />

@@ -15,6 +15,7 @@ import { Search, ArrowRight, Play, X, Sparkles } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 import { getDepartmentImageSrc, getProcedureImageSrc } from '@/lib/mediaAssets';
 import { searchProcedures, normalizeSearchQuery } from '@/lib/procedureSearch';
+import { formatTamilDisplayText, getLocalizedDepartmentName } from '@/lib/localization';
 
 interface PopularSpecialtyConfig {
   code: string;
@@ -262,7 +263,7 @@ export default function MainHomePage() {
                                 <div className="relative w-12 h-9 rounded-lg overflow-hidden shrink-0 border border-white bg-white shadow-xs">
                                   <Image
                                     src={getProcedureImageSrc(proc.slug)}
-                                    alt={isTamil ? proc.titleTa : proc.titleEn}
+                                    alt={isTamil ? formatTamilDisplayText(proc.titleTa) : proc.titleEn}
                                     fill
                                     className="object-cover"
                                     sizes="48px"
@@ -270,10 +271,14 @@ export default function MainHomePage() {
                                 </div>
                                 <div className="min-w-0 flex-1">
                                   <p className="text-sm font-bold text-[#164B50] truncate">
-                                    {isTamil ? proc.titleTa : proc.titleEn}
+                                    {isTamil ? formatTamilDisplayText(proc.titleTa) : proc.titleEn}
                                   </p>
                                   <p className="text-[11px] text-[#587477] truncate">
-                                    {isTamil ? proc.titleEn : proc.primaryDepartmentName}
+                                    {getLocalizedDepartmentName(
+                                      proc.primaryDepartmentCode || proc.primaryDepartmentName,
+                                      isTamil,
+                                      proc.primaryDepartmentName
+                                    )}
                                   </p>
                                 </div>
                                 <ArrowRight className="w-3.5 h-3.5 text-[#20B2AA] shrink-0" />
@@ -394,7 +399,7 @@ export default function MainHomePage() {
               >
                 <Image
                   src={getDepartmentImageSrc(dept.slug)}
-                  alt={isTamil ? dept.nameTa : dept.nameEn}
+                  alt={isTamil ? formatTamilDisplayText(dept.nameTa) : dept.nameEn}
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 18vw"
@@ -453,7 +458,7 @@ export default function MainHomePage() {
                     <div className="relative h-full w-full">
                       <Image
                         src={imageSrc}
-                        alt={isTamil ? procedure.titleTa : procedure.titleEn}
+                        alt={isTamil ? formatTamilDisplayText(procedure.titleTa) : procedure.titleEn}
                         fill
                         className="object-cover object-left group-hover:scale-105 transition-transform duration-500"
                         sizes="(max-width: 768px) 100vw, 33vw"
@@ -464,7 +469,7 @@ export default function MainHomePage() {
                         <div className="w-[58%] sm:w-[56%] flex flex-col items-start justify-center gap-2 text-left">
                           <div>
                             <h3 className="text-base font-extrabold text-[#164B50] group-hover:text-[#247F83] transition-colors leading-snug line-clamp-2">
-                              {isTamil ? procedure.titleTa : procedure.titleEn}
+                              {isTamil ? formatTamilDisplayText(procedure.titleTa) : procedure.titleEn}
                             </h3>
                             <p className="text-xs text-[#587477] mt-0.5 line-clamp-2">
                               {isTamil ? subtitleTa : subtitleEn}

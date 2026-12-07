@@ -21,6 +21,7 @@ import { ProcedureCard } from '@/components/ProcedureCard';
 import { YouTubeClickToLoadPlayer } from '@/components/YouTubeClickToLoadPlayer';
 import { getDepartmentImageSrc, getCategoryImageSrc } from '@/lib/mediaAssets';
 import { searchProcedures, normalizeSearchQuery } from '@/lib/procedureSearch';
+import { formatTamilDisplayText } from '@/lib/localization';
 
 interface DepartmentViewProps {
   itemType: 'department';
@@ -45,22 +46,19 @@ export default function DepartmentOrCategoryClientView(props: DepartmentOrCatego
   const searchInputRef = useRef<HTMLInputElement>(null);
 
   let title = '';
-  let secondaryTitle = '';
   let description = '';
   let imageSrc = '';
   let code: string | null = null;
 
   if (props.itemType === 'department') {
     const { department } = props;
-    title = isTamil ? department.nameTa : department.nameEn;
-    secondaryTitle = isTamil ? department.nameEn : department.nameTa;
+    title = isTamil ? formatTamilDisplayText(department.nameTa) : department.nameEn;
     description = isTamil ? department.descriptionTa : department.descriptionEn;
     imageSrc = getDepartmentImageSrc(department.slug);
     code = department.code;
   } else {
     const { category } = props;
-    title = isTamil ? category.titleTa : category.titleEn;
-    secondaryTitle = isTamil ? category.titleEn : category.titleTa;
+    title = isTamil ? formatTamilDisplayText(category.titleTa) : category.titleEn;
     description = isTamil ? category.descriptionTa : category.descriptionEn;
     imageSrc = getCategoryImageSrc(category.slug);
   }
@@ -150,9 +148,6 @@ export default function DepartmentOrCategoryClientView(props: DepartmentOrCatego
               <h1 className="text-3xl sm:text-5xl font-black text-[#164B50] tracking-tight">
                 {title}
               </h1>
-              <p className="text-sm font-semibold text-[#20B2AA]">
-                {secondaryTitle}
-              </p>
 
               <p className="text-base sm:text-lg text-[#587477] leading-relaxed max-w-xl">
                 {description}

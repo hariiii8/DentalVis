@@ -19,7 +19,7 @@ export default function SymptomsPage() {
       categorySlug: 'pain-and-sensitivity',
       categoryNameEn: 'Pain & Sensitivity',
       categoryNameTa: 'பல் வலி & கூச்சம்',
-      imageSrc: '/images/procedures/endodontic-retreatment.jpg',
+      imageSrc: '/images/procedures/pulp-capping.jpg',
       descEn: 'May indicate a cracked tooth, deep decay reaching the pulp, or a loose filling requiring structural sealing.',
       descTa: 'பல்லில் ஏற்பட்ட விரிசல், நரம்பை எட்டிய ஆழமான சொத்தை அல்லது பழைய அடைப்பு தளர்ந்துள்ளதைக் குறிக்கலாம்.',
     },
@@ -192,9 +192,6 @@ export default function SymptomsPage() {
                     <h3 className="text-xl font-bold text-[#164B50] group-hover:text-[#247F83] transition-colors">
                       {isTamil ? sym.titleTa : sym.titleEn}
                     </h3>
-                    <p className="text-xs font-semibold text-[#20B2AA]">
-                      {isTamil ? sym.titleEn : sym.titleTa}
-                    </p>
                     <p className="text-sm text-[#587477] leading-relaxed">
                       {isTamil ? sym.descTa : sym.descEn}
                     </p>

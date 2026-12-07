@@ -23,6 +23,10 @@
     --color-accent: #BFE9E2;
     --color-text: #164B50;
     --color-text-muted: #587477;
+
+    /* Unified Fluid Liquid Glass Motion Curves */
+    --liquid-ease: cubic-bezier(0.22, 1.12, 0.36, 1);
+    --liquid-ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   body {
@@ -52,7 +56,7 @@
   }
 
   .animate-page-enter {
-    animation: pageEnter 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    animation: pageEnter 0.32s var(--liquid-ease-smooth, cubic-bezier(0.22, 1, 0.36, 1)) forwards;
     will-change: opacity, transform;
   }
 
@@ -97,7 +101,7 @@
     0 24px 56px -14px rgba(22, 75, 80, 0.14),
     0 8px 24px -4px rgba(32, 178, 170, 0.08),
     inset 0 1.5px 0 0 rgba(255, 255, 255, 0.96);
-  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.36s var(--liquid-ease, cubic-bezier(0.22, 1.12, 0.36, 1)), box-shadow 0.34s var(--liquid-ease-smooth, cubic-bezier(0.22, 1, 0.36, 1));
 }
 
 /* 2. Secondary Liquid Glass (Cards, content units, category blocks) */
@@ -116,7 +120,7 @@
     0 16px 38px -10px rgba(22, 75, 80, 0.10),
     0 4px 14px -2px rgba(32, 178, 170, 0.06),
     inset 0 1px 0 0 rgba(255, 255, 255, 0.94);
-  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+  transition: transform 0.36s var(--liquid-ease, cubic-bezier(0.22, 1.12, 0.36, 1)), box-shadow 0.34s var(--liquid-ease-smooth, cubic-bezier(0.22, 1, 0.36, 1)), border-color 0.28s ease;
 }
 
 /* 3. Floating Liquid Glass (Elevated optical surfaces with dramatic depth) */
@@ -156,7 +160,7 @@
     0 6px 18px -3px rgba(32, 178, 170, 0.07),
     inset 0 1px 0 0 rgba(255, 255, 255, 0.96);
   cursor: pointer;
-  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+  transition: transform 0.38s var(--liquid-ease, cubic-bezier(0.22, 1.12, 0.36, 1)), box-shadow 0.34s var(--liquid-ease-smooth, cubic-bezier(0.22, 1, 0.36, 1)), border-color 0.28s ease;
 }
 
 .liquid-glass-interactive:hover {

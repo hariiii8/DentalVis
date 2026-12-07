@@ -235,7 +235,7 @@ export function ProcedureAnatomy3D({
           <div className="relative h-full w-full">
             <Image
               src={imageSrc}
-              alt={config.titleEn || procedureSlug}
+              alt={isTamil ? (config.titleTa || procedureSlug) : (config.titleEn || procedureSlug)}
               fill
               className="object-cover"
               sizes="(max-width: 768px) 100vw, 1024px"

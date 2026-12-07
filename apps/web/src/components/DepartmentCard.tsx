@@ -5,6 +5,7 @@ import { DepartmentDto } from '@dentalvis/common';
 import { LiquidGlassSurface, Badge } from '@dentalvis/ui';
 import { ArrowRight, Stethoscope } from 'lucide-react';
 import { getDepartmentImageSrc } from '@/lib/mediaAssets';
+import { formatTamilDisplayText } from '@/lib/localization';
 
 interface DepartmentCardProps {
   department: DepartmentDto;
@@ -14,8 +15,7 @@ interface DepartmentCardProps {
 
 export function DepartmentCard({ department, procedureCount, lang = 'en' }: DepartmentCardProps) {
   const isTamil = lang === 'ta';
-  const title = isTamil ? department.nameTa : department.nameEn;
-  const secondaryTitle = isTamil ? department.nameEn : department.nameTa;
+  const title = isTamil ? formatTamilDisplayText(department.nameTa) : department.nameEn;
   const description = isTamil ? department.descriptionTa : department.descriptionEn;
   const imageSrc = getDepartmentImageSrc(department.slug);
 
@@ -35,7 +35,7 @@ export function DepartmentCard({ department, procedureCount, lang = 'en' }: Depa
         <div className="relative aspect-[16/10] w-full overflow-hidden bg-gradient-to-br from-[#F5FAF9] via-[#DDF5F1]/70 to-[#DCEFF5]/60 border-b border-[#C8E7E3]/60">
           <Image
             src={imageSrc}
-            alt={isTamil ? `${department.nameTa} விளக்கப்படம்` : `${department.nameEn} department illustration`}
+            alt={isTamil ? `${title} விளக்கப்படம்` : `${title} department illustration`}
             fill
             className="object-cover group-hover:scale-105 transition-transform duration-500"
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
@@ -63,12 +63,9 @@ export function DepartmentCard({ department, procedureCount, lang = 'en' }: Depa
 
         {/* Content Section */}
         <div className="p-6 sm:p-7 pb-4 pt-5 flex-1 relative z-10">
-          <h3 className="text-xl font-bold tracking-tight text-[#145B59] group-hover:text-[#20B2AA] transition-colors leading-snug">
+          <h3 className="text-xl font-bold tracking-tight text-[#145B59] group-hover:text-[#20B2AA] transition-colors leading-snug mb-2">
             {title}
           </h3>
-          <p className="text-xs font-semibold text-[#20B2AA]/90 mb-2 mt-0.5 line-clamp-1">
-            {secondaryTitle}
-          </p>
           <p className="line-clamp-3 text-[#587477] text-sm leading-relaxed">
             {description}
           </p>

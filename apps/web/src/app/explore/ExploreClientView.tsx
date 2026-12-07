@@ -4,13 +4,13 @@
 'use client';
 
 import React, { useState } from 'react';
-import Image from 'next/image';
 import { Container, Badge, LiquidGlassSurface } from '@dentalvis/ui';
 import { DepartmentDto, ExploreCategory } from '@dentalvis/common';
 import { Stethoscope, Compass, Layers } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 import { DepartmentCard } from '@/components/DepartmentCard';
 import { CategoryCard } from '@/components/CategoryCard';
+import { ExploreHeroShowcase } from '@/components/ExploreHeroShowcase';
 
 export interface ExploreClientViewProps {
   departments: DepartmentDto[];
@@ -67,16 +67,7 @@ export default function ExploreClientView({
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-white/90 shadow-md bg-[#EAF5F8]">
-                <Image
-                  src="/images/departments/restorative-dentistry.jpg"
-                  alt={isTamil ? 'பல் சிகிச்சை பிரிவுகள் காட்சி வழிகாட்டி' : 'Restorative dental procedure visual reference'}
-                  fill
-                  priority
-                  className="object-cover"
-                  sizes="(max-width: 1024px) 100vw, 40vw"
-                />
-              </div>
+              <ExploreHeroShowcase isTamil={isTamil} />
             </div>
           </div>
         </LiquidGlassSurface>
@@ -122,7 +113,7 @@ export default function ExploreClientView({
                   role="tab"
                   aria-selected={activeGrouping === 'specialties'}
                   onClick={() => setActiveGrouping('specialties')}
-                  className={`inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#20B2AA] ${
+                  className={`inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all duration-300 ease-[cubic-bezier(0.22,1.12,0.36,1)] motion-reduce:transition-none cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#20B2AA] ${
                     activeGrouping === 'specialties'
                       ? 'bg-gradient-to-r from-[#20B2AA] to-[#164B50] text-white shadow-sm'
                       : 'text-[#164B50] hover:bg-white/60'
@@ -136,7 +127,7 @@ export default function ExploreClientView({
                   role="tab"
                   aria-selected={activeGrouping === 'needs'}
                   onClick={() => setActiveGrouping('needs')}
-                  className={`inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#20B2AA] ${
+                  className={`inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all duration-300 ease-[cubic-bezier(0.22,1.12,0.36,1)] motion-reduce:transition-none cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#20B2AA] ${
                     activeGrouping === 'needs'
                       ? 'bg-gradient-to-r from-[#20B2AA] to-[#164B50] text-white shadow-sm'
                       : 'text-[#164B50] hover:bg-white/60'

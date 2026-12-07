@@ -97,7 +97,11 @@ export function Footer() {
         </div>
 
         <div className="text-center text-xs text-[#64777C] pt-4 border-t border-[#DCEAEC]">
-          <p>© {new Date().getFullYear()} DentalVis. Visual dental guides are strictly educational.</p>
+          <p>
+            {isTamil
+              ? `© ${new Date().getFullYear()} டென்டல்விஸ். காட்சி பல் மருத்துவ வழிகாட்டிகள் கல்வி நோக்கத்திற்கானது மட்டுமே.`
+              : `© ${new Date().getFullYear()} DentalVis. Visual dental guides are strictly educational.`}
+          </p>
         </div>
       </Container>
     </footer>

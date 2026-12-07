@@ -5,6 +5,7 @@ import { ExploreCategory } from '@dentalvis/common';
 import { LiquidGlassSurface, Badge } from '@dentalvis/ui';
 import { ArrowRight, Compass } from 'lucide-react';
 import { getCategoryImageSrc } from '@/lib/mediaAssets';
+import { formatTamilDisplayText } from '@/lib/localization';
 
 interface CategoryCardProps {
   category: ExploreCategory;
@@ -14,8 +15,7 @@ interface CategoryCardProps {
 
 export function CategoryCard({ category, procedureCount, lang = 'en' }: CategoryCardProps) {
   const isTamil = lang === 'ta';
-  const title = isTamil ? category.titleTa : category.titleEn;
-  const secondaryTitle = isTamil ? category.titleEn : category.titleTa;
+  const title = isTamil ? formatTamilDisplayText(category.titleTa) : category.titleEn;
   const description = isTamil ? category.descriptionTa : category.descriptionEn;
   const imageSrc = getCategoryImageSrc(category.slug);
 
@@ -37,7 +37,7 @@ export function CategoryCard({ category, procedureCount, lang = 'en' }: Category
             <div className="relative aspect-[16/10] w-full overflow-hidden bg-gradient-to-br from-[#F5FAF9] via-[#DDF5F1]/70 to-[#DCEFF5]/60 border-b border-[#C8E7E3]/60">
               <Image
                 src={imageSrc}
-                alt={isTamil ? `${category.titleTa} விளக்கப்படம்` : `${category.titleEn} category visual`}
+                alt={isTamil ? `${title} விளக்கப்படம்` : `${title} category visual`}
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
@@ -59,12 +59,9 @@ export function CategoryCard({ category, procedureCount, lang = 'en' }: Category
             </div>
 
             <div className="p-6 sm:p-7 pb-4 pt-5 relative z-10">
-              <h3 className="text-xl font-bold tracking-tight text-[#164B50] group-hover:text-[#247F83] transition-colors leading-snug">
+              <h3 className="text-xl font-bold tracking-tight text-[#164B50] group-hover:text-[#247F83] transition-colors leading-snug mb-2">
                 {title}
               </h3>
-              <p className="text-xs font-semibold text-[#20B2AA]/90 mb-2 mt-0.5 line-clamp-1">
-                {secondaryTitle}
-              </p>
               <p className="line-clamp-3 text-[#587477] text-sm leading-relaxed">
                 {description}
               </p>
